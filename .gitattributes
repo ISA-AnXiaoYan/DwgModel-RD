@@ -4,3 +4,8 @@
 *.json text eol=lf
 baseline/2026-12-01/code/** -text -whitespace
 baseline/2026-12-01/evidence/** -text -whitespace
+prototypes/web-showcase/assets/model/** -text -whitespace
+prototypes/web-showcase/assets/sources/*.js -text -whitespace
+prototypes/web-showcase/assets/sources/**/*.json -text -whitespace
+prototypes/web-showcase/assets/sources/**/*.svg -text -diff -whitespace
+prototypes/web-showcase/assets/sources/**/*.pdf binary

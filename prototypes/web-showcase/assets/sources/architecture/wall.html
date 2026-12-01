@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light">
+<title>建筑墙体 R2 · P02 图纸依据</title>
+<style>
+*{box-sizing:border-box}html,body{height:100%;margin:0}body{font:15px/1.55 system-ui,"Microsoft YaHei UI",sans-serif;color:#333831;background:#f3f3ef}.page{max-width:1040px;margin:auto;padding:24px 24px 35px}header,footer,.tools,.detail{background:#fff;border:1px solid #d6d8ce;padding:13px 16px}header{display:flex;align-items:center;gap:16px;justify-content:space-between}h1{font-size:22px;line-height:1.4;margin:2px 0;font-weight:650}.eyebrow,.meta{font-size:12px;color:#63695d}.stamp{font:600 14px/1.3 Consolas,monospace;color:#755039}header .stamp{text-align:right}.tools{display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;border-block:0;padding-block:6px}.switch,.zoom{display:flex;align-items:center;gap:4px}.tools button{background:white;color:#434b43;border:1px solid #c9cdc5;border-radius:3px;min-width:29px;min-height:28px;font:inherit;font-size:13px;cursor:pointer;padding:3px 8px}.tools button[aria-pressed=true]{background:#473d34;color:#fff;border-color:#473d34}.tools button:disabled{opacity:.4;cursor:default}.tools output{font:12px/1.5 Consolas,monospace;text-align:center;min-width:25px}.figure{position:relative;height:clamp(240px,53vh,600px);min-height:180px;border:1px solid #d6d8ce;border-block:0;overflow:hidden;background:#e9ebe4;touch-action:none;user-select:none;cursor:grab}.figure:active{cursor:grabbing}.figure svg{width:100%;height:100%;display:block;outline:none}.figure:focus-within{outline:2px solid #9d7042;outline-offset:-2px}polygon{vector-effect:non-scaling-stroke}.legend{display:inline-flex;align-items:center;gap:7px}.legend i{display:inline-block;width:11px;height:11px;border:1.5px solid #b14909;background:#f5ab3059}a{color:#484e40;text-decoration:underline;text-underline-offset:3px}a:hover{color:#98472b}footer{display:flex;gap:8px 16px;flex-wrap:wrap;align-items:center;justify-content:space-between;font-size:12px}footer nav{display:flex;gap:12px;flex-wrap:wrap}.detail{border-top:0;padding:14px 16px}.detail p{margin:0 0 7px;line-height:1.6}.detail p:last-child{margin-bottom:0}details{margin-top:9px;font-size:13px}summary{cursor:pointer}.dim{color:#656b61;font-size:13px}.embed .page{height:100%;max-width:none;padding:0;display:grid;grid-template-rows:auto auto minmax(138px,1fr) auto}.embed header,.embed .tools,.embed footer{border-inline:0}.embed header{padding:6px 10px}.embed h1{font-size:15px}.embed .stamp{font-size:12px}.embed .figure{height:auto;min-height:0}.embed .tools,.embed footer{padding-inline:8px}.embed .detail{display:none}.embed footer{gap:3px 9px;padding-block:6px}.embed .tools button{font-size:12px}.embed .eyebrow{font-size:11px}.embed .page nav{gap:8px}@media(max-width:500px){.page{padding:0}.tools{padding-inline:8px}.tools button{padding-inline:5px}header,.detail,footer{padding-inline:10px}h1{font-size:17px}.figure{height:43vh}.embed .stamp{display:none}}
+</style>
+<script src="../architecture-findings.js"></script>
+</head>
+<body><main class="page">
+<header><div><div class="eyebrow">建筑代表区 · P02 一层平面图</div><h1 id="title">墙底未定的二维墙域</h1></div><span class="stamp" id="stamp"></span></header>
+<div class="tools"><div class="switch" aria-label="图纸标记"><button id="mark" aria-pressed="true">二维墙域</button><button id="original" aria-pressed="false">仅看原图</button></div><div class="zoom" aria-label="图纸缩放"><button id="minus" aria-label="缩小">−</button><output id="ratio">1×</output><button id="plus" aria-label="放大">＋</button><button id="fit">适应</button></div></div>
+<section class="figure"><svg id="paper" tabindex="0" role="img" aria-label="冻结建筑 DWG 局部实出图、已登记的二维墙域范围。拖动平移，滚轮或加减键缩放。" viewBox="130 40 932 762"><rect width="1191" height="842" fill="white"/><image id="drawing" width="1191" height="842"/><g id="built-footprints" fill="#57ac80" fill-opacity=".34" stroke="#186d45" stroke-width="2.1"></g><polygon id="outline" stroke="#b14909" fill="#f5ab30" fill-opacity=".34" stroke-width="2.3"/></svg></section>
+<footer><span class="legend"><i></i><span id="legend"></span><span id="built-key" hidden style="color:#186d45">绿色为同墙已建部位</span></span><nav><a id="source-pdf" href="P02-arch.pdf" target="_blank" rel="noopener">截窗 PDF</a><a href="P02-full.pdf" target="_blank" rel="noopener">整张 P02</a><a id="trace" href="" target="_blank" rel="noopener">核对记录</a></nav></footer>
+<div class="detail"><p id="detail"></p><p id="basis"></p><p id="needed"></p><p class="dim" id="coordinates"></p><details><summary>来源与配准</summary><p id="source"></p><p>建筑平面来自冻结的 1#楼_t9.dwg 副本。局部以 <span id="anchor-count"></span> 处原生线端点核对配准，整图使用 14 处。橙色墙域取自建筑墙体 R2 的二维待定范围，平面端部仍待人工核对。</p></details></div>
+</main>
+<script>
+(() => {
+  const q=new URLSearchParams(location.search);
+  if(q.get('embed')==='1')document.body.classList.add('embed');
+  const entry=ArchitectureFindings.records.find(r=>r.routeKey===q.get('wall'))||ArchitectureFindings.records[0];
+  const get=id=>document.getElementById(id), paper=get('paper'), frame=paper.parentElement;
+  get('title').textContent=entry.title;document.title=entry.title+' · 建筑 P02';get('stamp').textContent=entry.chain;
+  get('legend').textContent='待定墙域 '+(entry.areaMm2/1e6).toFixed(3)+' m²';
+  get('detail').textContent=entry.detail;get('basis').textContent=entry.basis;get('anchor-count').textContent=entry.anchorCount;get('needed').textContent=entry.needed;get('source').textContent=entry.reference;
+  get('coordinates').textContent='工程坐标 '+entry.coordinates+'。';
+  get('trace').href=entry.routeKey+'.json';get('source-pdf').href=entry.clipRef;get('drawing').setAttribute('href',entry.drawingRef);
+  for(const part of entry.builtParts){
+    const p=document.createElementNS('http://www.w3.org/2000/svg','polygon');p.setAttribute('points',part.points.map(x=>x.join(',')).join(' '));get('built-footprints').append(p);
+  }
+  get('built-key').hidden=!entry.builtParts.length;
+  get('outline').setAttribute('points',entry.paperPoints.map(p=>p.join(',')).join(' '));
+  let showing=true, zoom=1, center=[595,421], scale=1, drag=null;
+  const box=entry.clipBox,clamp=(v,l,h)=>Math.min(h,Math.max(l,v));
+  function draw(){
+    const w=frame.clientWidth,h=frame.clientHeight;if(!w||!h)return;
+    scale=Math.min(w/(box[2]-box[0]),h/(box[3]-box[1]))*.96*zoom;
+    const vw=w/scale,vh=h/scale;
+    center[0]=vw>=box[2]-box[0] ? (box[0]+box[2])/2 : clamp(center[0],box[0]+vw/2,box[2]-vw/2);
+    center[1]=vh>=box[3]-box[1] ? (box[1]+box[3])/2 : clamp(center[1],box[1]+vh/2,box[3]-vh/2);
+    paper.setAttribute('viewBox',[center[0]-vw/2,center[1]-vh/2,vw,vh].join(' '));
+    get('ratio').textContent=Number(zoom.toFixed(1))+'×';get('minus').disabled=zoom<=1;get('plus').disabled=zoom>=32;
+  }
+  function magnify(f,x=frame.clientWidth/2,y=frame.clientHeight/2){
+    const next=clamp(zoom*f,1,32);
+    center[0]+=(x-frame.clientWidth/2)/scale*(1-zoom/next);center[1]+=(y-frame.clientHeight/2)/scale*(1-zoom/next);zoom=next;draw();
+  }
+  function mark(value){
+    showing=value;get('built-footprints').style.display=showing?'':'none';get('outline').style.display=showing?'':'none';get('mark').setAttribute('aria-pressed',String(value));get('original').setAttribute('aria-pressed',String(!value));
+    document.querySelector('.legend').style.visibility=showing?'visible':'hidden';
+  }
+  get('mark').onclick=()=>mark(true);get('original').onclick=()=>mark(false);
+  get('plus').onclick=()=>magnify(1.65);get('minus').onclick=()=>magnify(1/1.65);
+  get('fit').onclick=()=>{zoom=1;center=[595,421];draw()};
+  frame.onwheel=e=>{e.preventDefault();const b=frame.getBoundingClientRect();magnify(Math.exp(-clamp(e.deltaY*(e.deltaMode===1?16:1),-120,120)*.0028),e.clientX-b.left,e.clientY-b.top);};
+  frame.onpointerdown=e=>{if(e.button!==0||drag)return;frame.setPointerCapture(e.pointerId);drag=[e.pointerId,e.clientX,e.clientY]};
+  frame.onpointermove=e=>{if(drag?.[0]!==e.pointerId)return;center[0]-=(e.clientX-drag[1])/scale;center[1]-=(e.clientY-drag[2])/scale;drag=[e.pointerId,e.clientX,e.clientY];draw()};
+  frame.onpointerup=frame.onpointercancel=e=>{if(drag?.[0]===e.pointerId)drag=null};
+  paper.onkeydown=e=>{
+    if(['+','=','-','Home'].includes(e.key)){e.preventDefault();if(e.key==='Home')get('fit').click();else magnify(e.key==='-'?1/1.65:1.65);}
+    const delta={ArrowUp:[0,-1],ArrowDown:[0,1],ArrowRight:[1,0],ArrowLeft:[-1,0]}[e.key];
+    if(delta){e.preventDefault();center[0]+=delta[0]*frame.clientWidth/scale*.1;center[1]+=delta[1]*frame.clientHeight/scale*.1;draw();}
+  };
+  new ResizeObserver(draw).observe(frame);draw();
+})();
+</script>
+</body></html>

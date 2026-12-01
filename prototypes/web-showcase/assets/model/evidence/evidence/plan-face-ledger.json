@@ -1,0 +1,1901 @@
+[
+  {
+    "face": 0,
+    "area_mm2": 180029.99999999994,
+    "after_subtraction": [
+      [
+        "S-000-0",
+        "窄边／构件接合或外挑边",
+        180029.99999999994
+      ]
+    ]
+  },
+  {
+    "face": 1,
+    "area_mm2": 360000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 2,
+    "area_mm2": 360000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 3,
+    "area_mm2": 490000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 4,
+    "area_mm2": 490000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 5,
+    "area_mm2": 490000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 6,
+    "area_mm2": 410000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 7,
+    "area_mm2": 410000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 8,
+    "area_mm2": 580000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 9,
+    "area_mm2": 7589560.0,
+    "after_subtraction": [
+      [
+        "S-009-0",
+        "板域",
+        7589560.0
+      ]
+    ]
+  },
+  {
+    "face": 10,
+    "area_mm2": 19610000.0,
+    "after_subtraction": [
+      [
+        "S-010-0",
+        "板域",
+        19610000.0
+      ]
+    ]
+  },
+  {
+    "face": 11,
+    "area_mm2": 19610000.0,
+    "after_subtraction": [
+      [
+        "S-011-0",
+        "板域",
+        19610000.0
+      ]
+    ]
+  },
+  {
+    "face": 12,
+    "area_mm2": 19610000.0,
+    "after_subtraction": [
+      [
+        "S-012-0",
+        "板域",
+        19610000.0
+      ]
+    ]
+  },
+  {
+    "face": 13,
+    "area_mm2": 19610000.0,
+    "after_subtraction": [
+      [
+        "S-013-0",
+        "板域",
+        19610000.0
+      ]
+    ]
+  },
+  {
+    "face": 14,
+    "area_mm2": 19610000.0,
+    "after_subtraction": [
+      [
+        "S-014-0",
+        "板域",
+        19610000.0
+      ]
+    ]
+  },
+  {
+    "face": 15,
+    "area_mm2": 19610000.0,
+    "after_subtraction": [
+      [
+        "S-015-0",
+        "板域",
+        19610000.0
+      ]
+    ]
+  },
+  {
+    "face": 16,
+    "area_mm2": 19610000.0,
+    "after_subtraction": [
+      [
+        "S-016-0",
+        "板域",
+        19610000.0
+      ]
+    ]
+  },
+  {
+    "face": 17,
+    "area_mm2": 19610000.0,
+    "after_subtraction": [
+      [
+        "S-017-0",
+        "板域",
+        19610000.0
+      ]
+    ]
+  },
+  {
+    "face": 18,
+    "area_mm2": 49920440.0,
+    "after_subtraction": [
+      [
+        "S-018-0",
+        "边界／接缝余量",
+        3.0000000000654836
+      ],
+      [
+        "S-018-1",
+        "板域",
+        6900002.0
+      ],
+      [
+        "S-018-2",
+        "边界／接缝余量",
+        439.9999999995998
+      ]
+    ]
+  },
+  {
+    "face": 19,
+    "area_mm2": 25297500.0,
+    "after_subtraction": [
+      [
+        "S-019-0",
+        "板域",
+        25297500.0
+      ]
+    ]
+  },
+  {
+    "face": 20,
+    "area_mm2": 5635000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 21,
+    "area_mm2": 24385000.0,
+    "after_subtraction": [
+      [
+        "S-021-0",
+        "板域",
+        24385000.0
+      ]
+    ]
+  },
+  {
+    "face": 22,
+    "area_mm2": 1825000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 23,
+    "area_mm2": 25570000.0,
+    "after_subtraction": [
+      [
+        "S-023-0",
+        "板域",
+        25570000.0
+      ]
+    ]
+  },
+  {
+    "face": 24,
+    "area_mm2": 5755000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 25,
+    "area_mm2": 25692500.0,
+    "after_subtraction": [
+      [
+        "S-025-0",
+        "板域",
+        25692500.0
+      ]
+    ]
+  },
+  {
+    "face": 26,
+    "area_mm2": 800000.0,
+    "after_subtraction": [
+      [
+        "S-026-0",
+        "开口",
+        800000.0
+      ]
+    ]
+  },
+  {
+    "face": 27,
+    "area_mm2": 800000.0,
+    "after_subtraction": [
+      [
+        "S-027-0",
+        "板域",
+        800000.0
+      ]
+    ]
+  },
+  {
+    "face": 28,
+    "area_mm2": 1180000.0,
+    "after_subtraction": [
+      [
+        "S-028-0",
+        "窄边／构件接合或外挑边",
+        10000.0
+      ]
+    ]
+  },
+  {
+    "face": 29,
+    "area_mm2": 2090000.0,
+    "after_subtraction": [
+      [
+        "S-029-0",
+        "板域",
+        2090000.0
+      ]
+    ]
+  },
+  {
+    "face": 30,
+    "area_mm2": 8700000.0,
+    "after_subtraction": [
+      [
+        "S-030-0",
+        "板域",
+        8700000.0
+      ]
+    ]
+  },
+  {
+    "face": 31,
+    "area_mm2": 4185000.0,
+    "after_subtraction": [
+      [
+        "S-031-0",
+        "板域",
+        4185000.0
+      ]
+    ]
+  },
+  {
+    "face": 32,
+    "area_mm2": 5265000.0,
+    "after_subtraction": [
+      [
+        "S-032-0",
+        "板域",
+        5265000.0
+      ]
+    ]
+  },
+  {
+    "face": 33,
+    "area_mm2": 5265000.0,
+    "after_subtraction": [
+      [
+        "S-033-0",
+        "板域",
+        5265000.0
+      ]
+    ]
+  },
+  {
+    "face": 34,
+    "area_mm2": 4185000.0,
+    "after_subtraction": [
+      [
+        "S-034-0",
+        "板域",
+        4185000.0
+      ]
+    ]
+  },
+  {
+    "face": 35,
+    "area_mm2": 4185000.0,
+    "after_subtraction": [
+      [
+        "S-035-0",
+        "板域",
+        4185000.0
+      ]
+    ]
+  },
+  {
+    "face": 36,
+    "area_mm2": 5265000.0,
+    "after_subtraction": [
+      [
+        "S-036-0",
+        "板域",
+        5265000.0
+      ]
+    ]
+  },
+  {
+    "face": 37,
+    "area_mm2": 5265000.0,
+    "after_subtraction": [
+      [
+        "S-037-0",
+        "板域",
+        5265000.0
+      ]
+    ]
+  },
+  {
+    "face": 38,
+    "area_mm2": 4185000.0,
+    "after_subtraction": [
+      [
+        "S-038-0",
+        "板域",
+        4185000.0
+      ]
+    ]
+  },
+  {
+    "face": 39,
+    "area_mm2": 4185000.0,
+    "after_subtraction": [
+      [
+        "S-039-0",
+        "板域",
+        4185000.0
+      ]
+    ]
+  },
+  {
+    "face": 40,
+    "area_mm2": 5265000.0,
+    "after_subtraction": [
+      [
+        "S-040-0",
+        "板域",
+        5265000.0
+      ]
+    ]
+  },
+  {
+    "face": 41,
+    "area_mm2": 5265000.0,
+    "after_subtraction": [
+      [
+        "S-041-0",
+        "板域",
+        5265000.0
+      ]
+    ]
+  },
+  {
+    "face": 42,
+    "area_mm2": 4185000.0,
+    "after_subtraction": [
+      [
+        "S-042-0",
+        "板域",
+        4185000.0
+      ]
+    ]
+  },
+  {
+    "face": 43,
+    "area_mm2": 4185000.0,
+    "after_subtraction": [
+      [
+        "S-043-0",
+        "板域",
+        4185000.0
+      ]
+    ]
+  },
+  {
+    "face": 44,
+    "area_mm2": 5265000.0,
+    "after_subtraction": [
+      [
+        "S-044-0",
+        "板域",
+        5265000.0
+      ]
+    ]
+  },
+  {
+    "face": 45,
+    "area_mm2": 5265000.0,
+    "after_subtraction": [
+      [
+        "S-045-0",
+        "板域",
+        5265000.0
+      ]
+    ]
+  },
+  {
+    "face": 46,
+    "area_mm2": 4185000.0,
+    "after_subtraction": [
+      [
+        "S-046-0",
+        "板域",
+        4185000.0
+      ]
+    ]
+  },
+  {
+    "face": 47,
+    "area_mm2": 4840000.0,
+    "after_subtraction": [
+      [
+        "S-047-0",
+        "板域",
+        4840000.0
+      ]
+    ]
+  },
+  {
+    "face": 48,
+    "area_mm2": 410000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 49,
+    "area_mm2": 410000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 50,
+    "area_mm2": 360000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 51,
+    "area_mm2": 360000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 52,
+    "area_mm2": 520000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 53,
+    "area_mm2": 520000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 54,
+    "area_mm2": 520000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 55,
+    "area_mm2": 880000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 56,
+    "area_mm2": 440000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 57,
+    "area_mm2": 16720000.0,
+    "after_subtraction": [
+      [
+        "S-057-0",
+        "板域",
+        16720000.0
+      ]
+    ]
+  },
+  {
+    "face": 58,
+    "area_mm2": 440000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 59,
+    "area_mm2": 16720000.0,
+    "after_subtraction": [
+      [
+        "S-059-0",
+        "板域",
+        16720000.0
+      ]
+    ]
+  },
+  {
+    "face": 60,
+    "area_mm2": 440000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 61,
+    "area_mm2": 16720000.0,
+    "after_subtraction": [
+      [
+        "S-061-0",
+        "板域",
+        16720000.0
+      ]
+    ]
+  },
+  {
+    "face": 62,
+    "area_mm2": 440000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 63,
+    "area_mm2": 16720000.0,
+    "after_subtraction": [
+      [
+        "S-063-0",
+        "板域",
+        16720000.0
+      ]
+    ]
+  },
+  {
+    "face": 64,
+    "area_mm2": 440000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 65,
+    "area_mm2": 10120000.0,
+    "after_subtraction": [
+      [
+        "S-065-0",
+        "板域",
+        10120000.0
+      ]
+    ]
+  },
+  {
+    "face": 66,
+    "area_mm2": 440000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 67,
+    "area_mm2": 14300000.0,
+    "after_subtraction": [
+      [
+        "S-067-0",
+        "板域",
+        14300000.0
+      ]
+    ]
+  },
+  {
+    "face": 68,
+    "area_mm2": 440000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 69,
+    "area_mm2": 16360000.0,
+    "after_subtraction": [
+      [
+        "S-069-0",
+        "板域",
+        16360000.0
+      ]
+    ]
+  },
+  {
+    "face": 70,
+    "area_mm2": 1330000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 71,
+    "area_mm2": 370000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 72,
+    "area_mm2": 700000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 73,
+    "area_mm2": 410000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 74,
+    "area_mm2": 800000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 75,
+    "area_mm2": 520000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 76,
+    "area_mm2": 520000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 77,
+    "area_mm2": 400000.0,
+    "after_subtraction": [
+      [
+        "S-077-0",
+        "板域",
+        400000.0
+      ]
+    ]
+  },
+  {
+    "face": 78,
+    "area_mm2": 400000.0,
+    "after_subtraction": [
+      [
+        "S-078-0",
+        "开口",
+        400000.0
+      ]
+    ]
+  },
+  {
+    "face": 79,
+    "area_mm2": 200000.0,
+    "after_subtraction": [
+      [
+        "S-079-0",
+        "开口",
+        200000.0
+      ]
+    ]
+  },
+  {
+    "face": 80,
+    "area_mm2": 490000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 81,
+    "area_mm2": 490000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 82,
+    "area_mm2": 410000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 83,
+    "area_mm2": 400000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 84,
+    "area_mm2": 410000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 85,
+    "area_mm2": 540000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 86,
+    "area_mm2": 600000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 87,
+    "area_mm2": 6990000.0,
+    "after_subtraction": [
+      [
+        "S-087-0",
+        "板域",
+        6990000.0
+      ]
+    ]
+  },
+  {
+    "face": 88,
+    "area_mm2": 4840000.0,
+    "after_subtraction": [
+      [
+        "S-088-0",
+        "板域",
+        4840000.0
+      ]
+    ]
+  },
+  {
+    "face": 89,
+    "area_mm2": 4840000.0,
+    "after_subtraction": [
+      [
+        "S-089-0",
+        "板域",
+        4840000.0
+      ]
+    ]
+  },
+  {
+    "face": 90,
+    "area_mm2": 4840000.0,
+    "after_subtraction": [
+      [
+        "S-090-0",
+        "开口",
+        4840000.0
+      ]
+    ]
+  },
+  {
+    "face": 91,
+    "area_mm2": 4640000.0,
+    "after_subtraction": [
+      [
+        "S-091-0",
+        "板域",
+        4640000.0
+      ]
+    ]
+  },
+  {
+    "face": 92,
+    "area_mm2": 1200000.0,
+    "after_subtraction": [
+      [
+        "S-092-0",
+        "开口",
+        1200000.0
+      ]
+    ]
+  },
+  {
+    "face": 93,
+    "area_mm2": 4750000.0,
+    "after_subtraction": [
+      [
+        "S-093-0",
+        "板域",
+        4750000.0
+      ]
+    ]
+  },
+  {
+    "face": 94,
+    "area_mm2": 4000000.0,
+    "after_subtraction": [
+      [
+        "S-094-0",
+        "板域",
+        4000000.0
+      ]
+    ]
+  },
+  {
+    "face": 95,
+    "area_mm2": 7000000.0,
+    "after_subtraction": [
+      [
+        "S-095-0",
+        "开口",
+        7000000.0
+      ]
+    ]
+  },
+  {
+    "face": 96,
+    "area_mm2": 5265000.0,
+    "after_subtraction": [
+      [
+        "S-096-0",
+        "板域",
+        5265000.0
+      ]
+    ]
+  },
+  {
+    "face": 97,
+    "area_mm2": 4185000.0,
+    "after_subtraction": [
+      [
+        "S-097-0",
+        "板域",
+        4185000.0
+      ]
+    ]
+  },
+  {
+    "face": 98,
+    "area_mm2": 4185000.0,
+    "after_subtraction": [
+      [
+        "S-098-0",
+        "板域",
+        4185000.0
+      ]
+    ]
+  },
+  {
+    "face": 99,
+    "area_mm2": 5265000.0,
+    "after_subtraction": [
+      [
+        "S-099-0",
+        "板域",
+        5265000.0
+      ]
+    ]
+  },
+  {
+    "face": 100,
+    "area_mm2": 5265000.0,
+    "after_subtraction": [
+      [
+        "S-100-0",
+        "板域",
+        5265000.0
+      ]
+    ]
+  },
+  {
+    "face": 101,
+    "area_mm2": 4185000.0,
+    "after_subtraction": [
+      [
+        "S-101-0",
+        "板域",
+        4185000.0
+      ]
+    ]
+  },
+  {
+    "face": 102,
+    "area_mm2": 4185000.0,
+    "after_subtraction": [
+      [
+        "S-102-0",
+        "板域",
+        4185000.0
+      ]
+    ]
+  },
+  {
+    "face": 103,
+    "area_mm2": 5265000.0,
+    "after_subtraction": [
+      [
+        "S-103-0",
+        "板域",
+        5265000.0
+      ]
+    ]
+  },
+  {
+    "face": 104,
+    "area_mm2": 5265000.0,
+    "after_subtraction": [
+      [
+        "S-104-0",
+        "板域",
+        5265000.0
+      ]
+    ]
+  },
+  {
+    "face": 105,
+    "area_mm2": 4185000.0,
+    "after_subtraction": [
+      [
+        "S-105-0",
+        "板域",
+        4185000.0
+      ]
+    ]
+  },
+  {
+    "face": 106,
+    "area_mm2": 6350000.0,
+    "after_subtraction": [
+      [
+        "S-106-0",
+        "板域",
+        6350000.0
+      ]
+    ]
+  },
+  {
+    "face": 107,
+    "area_mm2": 4185000.0,
+    "after_subtraction": [
+      [
+        "S-107-0",
+        "板域",
+        4185000.0
+      ]
+    ]
+  },
+  {
+    "face": 108,
+    "area_mm2": 700000.0,
+    "after_subtraction": [
+      [
+        "S-108-0",
+        "板域",
+        700000.0
+      ]
+    ]
+  },
+  {
+    "face": 109,
+    "area_mm2": 19610000.0,
+    "after_subtraction": [
+      [
+        "S-109-0",
+        "板域",
+        19610000.0
+      ]
+    ]
+  },
+  {
+    "face": 110,
+    "area_mm2": 18200000.0,
+    "after_subtraction": [
+      [
+        "S-110-0",
+        "板域",
+        18200000.0
+      ]
+    ]
+  },
+  {
+    "face": 111,
+    "area_mm2": 6480000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 112,
+    "area_mm2": 300000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 113,
+    "area_mm2": 5265000.0,
+    "after_subtraction": [
+      [
+        "S-113-0",
+        "板域",
+        5265000.0
+      ]
+    ]
+  },
+  {
+    "face": 114,
+    "area_mm2": 44749570.0,
+    "after_subtraction": [
+      [
+        "S-114-0",
+        "窄边／构件接合或外挑边",
+        50001.99999999968
+      ],
+      [
+        "S-114-1",
+        "板域",
+        6160000.0
+      ]
+    ]
+  },
+  {
+    "face": 115,
+    "area_mm2": 6160000.0,
+    "after_subtraction": [
+      [
+        "S-115-0",
+        "板域",
+        6160000.0
+      ]
+    ]
+  },
+  {
+    "face": 116,
+    "area_mm2": 3640000.0,
+    "after_subtraction": [
+      [
+        "S-116-0",
+        "板域",
+        3640000.0
+      ]
+    ]
+  },
+  {
+    "face": 117,
+    "area_mm2": 4200000.0,
+    "after_subtraction": [
+      [
+        "S-117-0",
+        "板域",
+        4200000.0
+      ]
+    ]
+  },
+  {
+    "face": 118,
+    "area_mm2": 3920000.0,
+    "after_subtraction": [
+      [
+        "S-118-0",
+        "板域",
+        3920000.0
+      ]
+    ]
+  },
+  {
+    "face": 119,
+    "area_mm2": 7000000.0,
+    "after_subtraction": [
+      [
+        "S-119-0",
+        "开口",
+        7000000.0
+      ]
+    ]
+  },
+  {
+    "face": 120,
+    "area_mm2": 9620000.0,
+    "after_subtraction": [
+      [
+        "S-120-0",
+        "板域",
+        9620000.0
+      ]
+    ]
+  },
+  {
+    "face": 121,
+    "area_mm2": 830000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 122,
+    "area_mm2": 16680000.0,
+    "after_subtraction": [
+      [
+        "S-122-0",
+        "板域",
+        16680000.0
+      ]
+    ]
+  },
+  {
+    "face": 123,
+    "area_mm2": 380000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 124,
+    "area_mm2": 13320000.0,
+    "after_subtraction": [
+      [
+        "S-124-0",
+        "板域",
+        13320000.0
+      ]
+    ]
+  },
+  {
+    "face": 125,
+    "area_mm2": 22940000.0,
+    "after_subtraction": [
+      [
+        "S-125-0",
+        "开口",
+        22940000.0
+      ]
+    ]
+  },
+  {
+    "face": 126,
+    "area_mm2": 800000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 127,
+    "area_mm2": 700000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 128,
+    "area_mm2": 5265000.0,
+    "after_subtraction": [
+      [
+        "S-128-0",
+        "板域",
+        5265000.0
+      ]
+    ]
+  },
+  {
+    "face": 129,
+    "area_mm2": 19325000.0,
+    "after_subtraction": [
+      [
+        "S-129-0",
+        "板域",
+        19325000.0
+      ]
+    ]
+  },
+  {
+    "face": 130,
+    "area_mm2": 19425000.0,
+    "after_subtraction": [
+      [
+        "S-130-0",
+        "板域",
+        19425000.0
+      ]
+    ]
+  },
+  {
+    "face": 131,
+    "area_mm2": 19490000.0,
+    "after_subtraction": [
+      [
+        "S-131-0",
+        "板域",
+        19490000.0
+      ]
+    ]
+  },
+  {
+    "face": 132,
+    "area_mm2": 19610000.0,
+    "after_subtraction": [
+      [
+        "S-132-0",
+        "板域",
+        19610000.0
+      ]
+    ]
+  },
+  {
+    "face": 133,
+    "area_mm2": 19610000.0,
+    "after_subtraction": [
+      [
+        "S-133-0",
+        "板域",
+        19610000.0
+      ]
+    ]
+  },
+  {
+    "face": 134,
+    "area_mm2": 19610000.0,
+    "after_subtraction": [
+      [
+        "S-134-0",
+        "板域",
+        19610000.0
+      ]
+    ]
+  },
+  {
+    "face": 135,
+    "area_mm2": 1120000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 136,
+    "area_mm2": 540000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 137,
+    "area_mm2": 10545000.0,
+    "after_subtraction": [
+      [
+        "S-137-0",
+        "板域",
+        10545000.0
+      ]
+    ]
+  },
+  {
+    "face": 138,
+    "area_mm2": 4426000.0,
+    "after_subtraction": [
+      [
+        "S-138-0",
+        "板域",
+        4426000.0
+      ]
+    ]
+  },
+  {
+    "face": 139,
+    "area_mm2": 16294000.0,
+    "after_subtraction": [
+      [
+        "S-139-0",
+        "开口",
+        16294000.0
+      ]
+    ]
+  },
+  {
+    "face": 140,
+    "area_mm2": 580000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 141,
+    "area_mm2": 13340000.0,
+    "after_subtraction": [
+      [
+        "S-141-0",
+        "板域",
+        13340000.0
+      ]
+    ]
+  },
+  {
+    "face": 142,
+    "area_mm2": 580000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 143,
+    "area_mm2": 7000000.0,
+    "after_subtraction": [
+      [
+        "S-143-0",
+        "开口",
+        7000000.0
+      ]
+    ]
+  },
+  {
+    "face": 144,
+    "area_mm2": 2800000.0,
+    "after_subtraction": [
+      [
+        "S-144-0",
+        "开口",
+        2800000.0
+      ]
+    ]
+  },
+  {
+    "face": 145,
+    "area_mm2": 4185000.0,
+    "after_subtraction": [
+      [
+        "S-145-0",
+        "板域",
+        4185000.0
+      ]
+    ]
+  },
+  {
+    "face": 146,
+    "area_mm2": 530000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 147,
+    "area_mm2": 530000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 148,
+    "area_mm2": 5550000.0,
+    "after_subtraction": [
+      [
+        "S-148-0",
+        "板域",
+        5550000.0
+      ]
+    ]
+  },
+  {
+    "face": 149,
+    "area_mm2": 490000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 150,
+    "area_mm2": 490000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 151,
+    "area_mm2": 630000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 152,
+    "area_mm2": 630000.0000000001,
+    "after_subtraction": []
+  },
+  {
+    "face": 153,
+    "area_mm2": 825000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 154,
+    "area_mm2": 18610000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 155,
+    "area_mm2": 660000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 156,
+    "area_mm2": 660000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 157,
+    "area_mm2": 630000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 158,
+    "area_mm2": 440000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 159,
+    "area_mm2": 520000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 160,
+    "area_mm2": 490000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 161,
+    "area_mm2": 9479679.980000004,
+    "after_subtraction": [
+      [
+        "S-161-0",
+        "窄边／构件接合或外挑边",
+        9479679.980000004
+      ]
+    ]
+  },
+  {
+    "face": 162,
+    "area_mm2": 1060000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 163,
+    "area_mm2": 410000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 164,
+    "area_mm2": 9029.999999999927,
+    "after_subtraction": [
+      [
+        "S-164-0",
+        "边界／接缝余量",
+        9029.999999999927
+      ]
+    ]
+  },
+  {
+    "face": 165,
+    "area_mm2": 20000.0,
+    "after_subtraction": [
+      [
+        "S-165-0",
+        "窄边／构件接合或外挑边",
+        20000.0
+      ]
+    ]
+  },
+  {
+    "face": 166,
+    "area_mm2": 20000.0,
+    "after_subtraction": [
+      [
+        "S-166-0",
+        "窄边／构件接合或外挑边",
+        20000.0
+      ]
+    ]
+  },
+  {
+    "face": 167,
+    "area_mm2": 20000.0,
+    "after_subtraction": [
+      [
+        "S-167-0",
+        "窄边／构件接合或外挑边",
+        20000.0
+      ]
+    ]
+  },
+  {
+    "face": 168,
+    "area_mm2": 20000.0,
+    "after_subtraction": [
+      [
+        "S-168-0",
+        "窄边／构件接合或外挑边",
+        20000.0
+      ]
+    ]
+  },
+  {
+    "face": 169,
+    "area_mm2": 20000.0,
+    "after_subtraction": [
+      [
+        "S-169-0",
+        "窄边／构件接合或外挑边",
+        20000.0
+      ]
+    ]
+  },
+  {
+    "face": 170,
+    "area_mm2": 20000.0,
+    "after_subtraction": [
+      [
+        "S-170-0",
+        "窄边／构件接合或外挑边",
+        20000.0
+      ]
+    ]
+  },
+  {
+    "face": 171,
+    "area_mm2": 20000.0,
+    "after_subtraction": [
+      [
+        "S-171-0",
+        "窄边／构件接合或外挑边",
+        20000.0
+      ]
+    ]
+  },
+  {
+    "face": 172,
+    "area_mm2": 20000.0,
+    "after_subtraction": [
+      [
+        "S-172-0",
+        "窄边／构件接合或外挑边",
+        20000.0
+      ]
+    ]
+  },
+  {
+    "face": 173,
+    "area_mm2": 19979.999999999927,
+    "after_subtraction": [
+      [
+        "S-173-0",
+        "窄边／构件接合或外挑边",
+        19979.999999999927
+      ]
+    ]
+  },
+  {
+    "face": 174,
+    "area_mm2": 20000.0,
+    "after_subtraction": [
+      [
+        "S-174-0",
+        "窄边／构件接合或外挑边",
+        20000.0
+      ]
+    ]
+  },
+  {
+    "face": 175,
+    "area_mm2": 20000.0,
+    "after_subtraction": [
+      [
+        "S-175-0",
+        "窄边／构件接合或外挑边",
+        20000.0
+      ]
+    ]
+  },
+  {
+    "face": 176,
+    "area_mm2": 20000.0,
+    "after_subtraction": [
+      [
+        "S-176-0",
+        "窄边／构件接合或外挑边",
+        20000.0
+      ]
+    ]
+  },
+  {
+    "face": 177,
+    "area_mm2": 20000.0,
+    "after_subtraction": [
+      [
+        "S-177-0",
+        "窄边／构件接合或外挑边",
+        20000.0
+      ]
+    ]
+  },
+  {
+    "face": 178,
+    "area_mm2": 10970.000000000073,
+    "after_subtraction": [
+      [
+        "S-178-0",
+        "边界／接缝余量",
+        1.0000000000218279
+      ]
+    ]
+  },
+  {
+    "face": 179,
+    "area_mm2": 459789.99000000017,
+    "after_subtraction": [
+      [
+        "S-179-0",
+        "窄边／构件接合或外挑边",
+        459789.99000000017
+      ]
+    ]
+  },
+  {
+    "face": 180,
+    "area_mm2": 1400000.0,
+    "after_subtraction": [
+      [
+        "S-180-0",
+        "开口",
+        1400000.0
+      ]
+    ]
+  },
+  {
+    "face": 181,
+    "area_mm2": 4185000.0,
+    "after_subtraction": [
+      [
+        "S-181-0",
+        "板域",
+        4185000.0
+      ]
+    ]
+  },
+  {
+    "face": 182,
+    "area_mm2": 23962432.499999996,
+    "after_subtraction": [
+      [
+        "S-182-0",
+        "板域",
+        23962388.6463
+      ]
+    ]
+  },
+  {
+    "face": 183,
+    "area_mm2": 23907500.0,
+    "after_subtraction": [
+      [
+        "S-183-0",
+        "板域",
+        23907500.0
+      ]
+    ]
+  },
+  {
+    "face": 184,
+    "area_mm2": 19610000.0,
+    "after_subtraction": [
+      [
+        "S-184-0",
+        "板域",
+        19610000.0
+      ]
+    ]
+  },
+  {
+    "face": 185,
+    "area_mm2": 3675000.0,
+    "after_subtraction": [
+      [
+        "S-185-0",
+        "板域",
+        3675000.0
+      ]
+    ]
+  },
+  {
+    "face": 186,
+    "area_mm2": 720.0000000026193,
+    "after_subtraction": [
+      [
+        "S-186-0",
+        "边界／接缝余量",
+        720.0000000026193
+      ]
+    ]
+  },
+  {
+    "face": 187,
+    "area_mm2": 5265000.0,
+    "after_subtraction": [
+      [
+        "S-187-0",
+        "板域",
+        5265000.0
+      ]
+    ]
+  },
+  {
+    "face": 188,
+    "area_mm2": 8523660.000000002,
+    "after_subtraction": [
+      [
+        "S-188-0",
+        "边界／接缝余量",
+        51.749999998137355
+      ],
+      [
+        "S-188-1",
+        "边界／接缝余量",
+        73.999999994885
+      ],
+      [
+        "S-188-2",
+        "边界／接缝余量",
+        10.57890000023091
+      ],
+      [
+        "S-188-3",
+        "窄边／构件接合或外挑边",
+        15505.999999999767
+      ]
+    ]
+  },
+  {
+    "face": 189,
+    "area_mm2": 28810000.0,
+    "after_subtraction": [
+      [
+        "S-189-0",
+        "板域",
+        25890000.0
+      ]
+    ]
+  },
+  {
+    "face": 190,
+    "area_mm2": 16720000.0,
+    "after_subtraction": [
+      [
+        "S-190-0",
+        "板域",
+        16720000.0
+      ]
+    ]
+  },
+  {
+    "face": 191,
+    "area_mm2": 34092150.0,
+    "after_subtraction": [
+      [
+        "S-191-0",
+        "板域",
+        34092076.00000001
+      ]
+    ]
+  },
+  {
+    "face": 192,
+    "area_mm2": 8532500.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 193,
+    "area_mm2": 5460000.0,
+    "after_subtraction": [
+      [
+        "S-193-0",
+        "板域",
+        5460000.0
+      ]
+    ]
+  },
+  {
+    "face": 194,
+    "area_mm2": 5265000.0,
+    "after_subtraction": [
+      [
+        "S-194-0",
+        "板域",
+        5265000.0
+      ]
+    ]
+  },
+  {
+    "face": 195,
+    "area_mm2": 22021757.5,
+    "after_subtraction": [
+      [
+        "S-195-0",
+        "板域",
+        22021757.5
+      ]
+    ]
+  },
+  {
+    "face": 196,
+    "area_mm2": 19325000.0,
+    "after_subtraction": [
+      [
+        "S-196-0",
+        "板域",
+        19325000.0
+      ]
+    ]
+  },
+  {
+    "face": 197,
+    "area_mm2": 19610000.0,
+    "after_subtraction": [
+      [
+        "S-197-0",
+        "板域",
+        19610000.0
+      ]
+    ]
+  },
+  {
+    "face": 198,
+    "area_mm2": 960000.0,
+    "after_subtraction": [
+      [
+        "S-198-0",
+        "窄边／构件接合或外挑边",
+        960000.0
+      ]
+    ]
+  },
+  {
+    "face": 199,
+    "area_mm2": 4340000.0,
+    "after_subtraction": [
+      [
+        "S-199-0",
+        "板域",
+        4340000.0
+      ]
+    ]
+  },
+  {
+    "face": 200,
+    "area_mm2": 4185000.0,
+    "after_subtraction": [
+      [
+        "S-200-0",
+        "板域",
+        4185000.0
+      ]
+    ]
+  },
+  {
+    "face": 201,
+    "area_mm2": 1374.4499999999134,
+    "after_subtraction": []
+  },
+  {
+    "face": 202,
+    "area_mm2": 250000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 203,
+    "area_mm2": 250000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 204,
+    "area_mm2": 250000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 205,
+    "area_mm2": 530000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 206,
+    "area_mm2": 2260000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 207,
+    "area_mm2": 1360000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 208,
+    "area_mm2": 2138625.5500000003,
+    "after_subtraction": []
+  },
+  {
+    "face": 209,
+    "area_mm2": 410000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 210,
+    "area_mm2": 410000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 211,
+    "area_mm2": 410000.0,
+    "after_subtraction": []
+  },
+  {
+    "face": 212,
+    "area_mm2": 440000.0,
+    "after_subtraction": []
+  }
+]

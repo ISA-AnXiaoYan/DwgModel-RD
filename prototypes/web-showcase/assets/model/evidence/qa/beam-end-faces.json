@@ -1,0 +1,7338 @@
+[
+  {
+    "id": "L-001",
+    "end": "起",
+    "end_line_xy": [
+      [
+        -100.0,
+        1550.0
+      ],
+      [
+        100.0,
+        1550.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-11B",
+        "ref": "D4/11B",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 750.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-001",
+    "end": "终",
+    "end_line_xy": [
+      [
+        -100.0,
+        6950.0
+      ],
+      [
+        100.0,
+        6950.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-11F",
+        "ref": "D4/11F",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 750.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-002",
+    "end": "起",
+    "end_line_xy": [
+      [
+        -100.0,
+        8600.0
+      ],
+      [
+        100.0,
+        8600.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-11F",
+        "ref": "D4/11F",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 750.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-002",
+    "end": "终",
+    "end_line_xy": [
+      [
+        -100.0,
+        10800.0
+      ],
+      [
+        100.0,
+        10800.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "仅有源图候选支承",
+    "items": [
+      {
+        "id": null,
+        "ref": "D4/11C",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": null,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-003",
+    "end": "起",
+    "end_line_xy": [
+      [
+        -100.0,
+        13100.0
+      ],
+      [
+        100.0,
+        13100.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "已建候选支承存在间隙或仅点接触",
+    "items": [
+      {
+        "id": null,
+        "ref": "D4/11C",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": null,
+        "verified_contact": false
+      },
+      {
+        "id": "L-042",
+        "ref": "42D/488",
+        "xy_gap_mm": 8.526512829121202e-14,
+        "contact_width_mm": 0.010000000000005116,
+        "z_overlap_mm": 400.0,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-003",
+    "end": "终",
+    "end_line_xy": [
+      [
+        -100.0,
+        17250.0
+      ],
+      [
+        100.0,
+        17250.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "仅有源图候选支承",
+    "items": [
+      {
+        "id": null,
+        "ref": "D4/120",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": null,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-004",
+    "end": "起",
+    "end_line_xy": [
+      [
+        31300.0,
+        100.0
+      ],
+      [
+        31300.0,
+        400.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-137",
+        "ref": "D4/137",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 300.0,
+        "z_overlap_mm": 750.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-004",
+    "end": "终",
+    "end_line_xy": [
+      [
+        35700.0,
+        100.0
+      ],
+      [
+        35700.0,
+        400.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-10D",
+        "ref": "D4/10D",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 300.0,
+        "z_overlap_mm": 750.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-005",
+    "end": "起",
+    "end_line_xy": [
+      [
+        36300.0,
+        100.0
+      ],
+      [
+        36300.0,
+        400.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-10D",
+        "ref": "D4/10D",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 300.0,
+        "z_overlap_mm": 750.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-005",
+    "end": "终",
+    "end_line_xy": [
+      [
+        42400.0,
+        100.0
+      ],
+      [
+        42400.0,
+        400.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-10E",
+        "ref": "D4/10E",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 300.0,
+        "z_overlap_mm": 750.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-006",
+    "end": "起",
+    "end_line_xy": [
+      [
+        43000.0,
+        100.0
+      ],
+      [
+        43000.0,
+        400.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-10E",
+        "ref": "D4/10E",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 300.0,
+        "z_overlap_mm": 750.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-006",
+    "end": "终",
+    "end_line_xy": [
+      [
+        49300.0,
+        100.0
+      ],
+      [
+        49300.0,
+        400.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-112",
+        "ref": "D4/112",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 300.0,
+        "z_overlap_mm": 750.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-007",
+    "end": "起",
+    "end_line_xy": [
+      [
+        500.0,
+        19300.0
+      ],
+      [
+        500.0,
+        19500.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "仅有源图候选支承",
+    "items": [
+      {
+        "id": null,
+        "ref": "D4/120",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": null,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-007",
+    "end": "终",
+    "end_line_xy": [
+      [
+        3800.0,
+        19300.0
+      ],
+      [
+        3800.0,
+        19500.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "仅有源图候选支承",
+    "items": [
+      {
+        "id": null,
+        "ref": "D4/11E",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": null,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-008",
+    "end": "起",
+    "end_line_xy": [
+      [
+        4400.0,
+        19300.0
+      ],
+      [
+        4400.0,
+        19500.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "仅有源图候选支承",
+    "items": [
+      {
+        "id": null,
+        "ref": "D4/11E",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": null,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-008",
+    "end": "终",
+    "end_line_xy": [
+      [
+        7300.0,
+        19300.0
+      ],
+      [
+        7300.0,
+        19500.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-131",
+        "ref": "D4/131",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 750.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-012",
+    "end": "起",
+    "end_line_xy": [
+      [
+        42800.0,
+        19300.0
+      ],
+      [
+        42800.0,
+        19500.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-114",
+        "ref": "D4/114",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-012",
+    "end": "终",
+    "end_line_xy": [
+      [
+        45950.0,
+        19300.0
+      ],
+      [
+        45950.0,
+        19500.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-124",
+        "ref": "D4/124",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-013",
+    "end": "起",
+    "end_line_xy": [
+      [
+        47600.0,
+        19300.0
+      ],
+      [
+        47600.0,
+        19500.0
+      ]
+    ],
+    "section_z": [
+      -550.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-124",
+        "ref": "D4/124",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 500.0,
+        "verified_contact": true
+      },
+      {
+        "id": "L-033",
+        "ref": "42D/47D",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 0.00999999999839929,
+        "z_overlap_mm": 500.0,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-013",
+    "end": "终",
+    "end_line_xy": [
+      [
+        49800.0,
+        19300.0
+      ],
+      [
+        49800.0,
+        19500.0
+      ]
+    ],
+    "section_z": [
+      -550.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-134",
+        "ref": "D4/134",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 500.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-014",
+    "end": "起",
+    "end_line_xy": [
+      [
+        50800.0,
+        19300.0
+      ],
+      [
+        50800.0,
+        19500.0
+      ]
+    ],
+    "section_z": [
+      -1000.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-134",
+        "ref": "D4/134",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 950.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-014",
+    "end": "终",
+    "end_line_xy": [
+      [
+        56850.0,
+        19300.0
+      ],
+      [
+        56850.0,
+        19500.0
+      ]
+    ],
+    "section_z": [
+      -1000.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-133",
+        "ref": "D4/133",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 950.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-018",
+    "end": "起",
+    "end_line_xy": [
+      [
+        40550.0,
+        27100.0
+      ],
+      [
+        40550.0,
+        27300.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-119",
+        "ref": "D4/119",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 750.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-018",
+    "end": "终",
+    "end_line_xy": [
+      [
+        45950.0,
+        27100.0
+      ],
+      [
+        45950.0,
+        27300.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-125",
+        "ref": "D4/125",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 750.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-019",
+    "end": "起",
+    "end_line_xy": [
+      [
+        47600.0,
+        27100.0
+      ],
+      [
+        47600.0,
+        27300.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-125",
+        "ref": "D4/125",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 750.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-019",
+    "end": "终",
+    "end_line_xy": [
+      [
+        49800.0,
+        27100.0
+      ],
+      [
+        49800.0,
+        27300.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "仅有源图候选支承",
+    "items": [
+      {
+        "id": null,
+        "ref": "D4/11D",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": null,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-020",
+    "end": "起",
+    "end_line_xy": [
+      [
+        51450.0,
+        27100.0
+      ],
+      [
+        51450.0,
+        27300.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "仅有源图候选支承",
+    "items": [
+      {
+        "id": null,
+        "ref": "D4/11D",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": null,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-020",
+    "end": "终",
+    "end_line_xy": [
+      [
+        56850.0,
+        27100.0
+      ],
+      [
+        56850.0,
+        27300.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "仅有源图候选支承",
+    "items": [
+      {
+        "id": null,
+        "ref": "D4/126",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": null,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-021",
+    "end": "起",
+    "end_line_xy": [
+      [
+        58300.0,
+        12100.0
+      ],
+      [
+        58500.0,
+        12100.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-122",
+        "ref": "D4/122",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 750.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-021",
+    "end": "终",
+    "end_line_xy": [
+      [
+        58300.0,
+        18900.0
+      ],
+      [
+        58500.0,
+        18900.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-133",
+        "ref": "D4/133",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 750.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-022",
+    "end": "起",
+    "end_line_xy": [
+      [
+        58300.0,
+        19900.0
+      ],
+      [
+        58500.0,
+        19900.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-133",
+        "ref": "D4/133",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 750.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-022",
+    "end": "终",
+    "end_line_xy": [
+      [
+        58300.0,
+        26700.0
+      ],
+      [
+        58500.0,
+        26700.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "仅有源图候选支承",
+    "items": [
+      {
+        "id": null,
+        "ref": "D4/126",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": null,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-024",
+    "end": "起",
+    "end_line_xy": [
+      [
+        500.0,
+        10800.0
+      ],
+      [
+        500.0,
+        11000.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "仅有源图候选支承",
+    "items": [
+      {
+        "id": null,
+        "ref": "D4/11C",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": null,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-024",
+    "end": "终",
+    "end_line_xy": [
+      [
+        2350.0,
+        10800.0
+      ],
+      [
+        2350.0,
+        11000.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "仅有源图候选支承",
+    "items": [
+      {
+        "id": null,
+        "ref": "D4/113",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": null,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-025",
+    "end": "起",
+    "end_line_xy": [
+      [
+        4000.0,
+        10800.0
+      ],
+      [
+        4000.0,
+        11000.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "仅有源图候选支承",
+    "items": [
+      {
+        "id": null,
+        "ref": "D4/113",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": null,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-025",
+    "end": "终",
+    "end_line_xy": [
+      [
+        7300.0,
+        10800.0
+      ],
+      [
+        7300.0,
+        11000.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-12D",
+        "ref": "D4/12D",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-026",
+    "end": "起",
+    "end_line_xy": [
+      [
+        8300.0,
+        10800.0
+      ],
+      [
+        8300.0,
+        11000.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-12D",
+        "ref": "D4/12D",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-026",
+    "end": "终",
+    "end_line_xy": [
+      [
+        14700.0,
+        10800.0
+      ],
+      [
+        14700.0,
+        11000.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-12E",
+        "ref": "D4/12E",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-027",
+    "end": "起",
+    "end_line_xy": [
+      [
+        16500.0,
+        10800.0
+      ],
+      [
+        16500.0,
+        11000.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-12E",
+        "ref": "D4/12E",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-027",
+    "end": "终",
+    "end_line_xy": [
+      [
+        22500.0,
+        10800.0
+      ],
+      [
+        22500.0,
+        11000.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-12F",
+        "ref": "D4/12F",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-028",
+    "end": "起",
+    "end_line_xy": [
+      [
+        24300.0,
+        10800.0
+      ],
+      [
+        24300.0,
+        11000.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-12F",
+        "ref": "D4/12F",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-028",
+    "end": "终",
+    "end_line_xy": [
+      [
+        30700.0,
+        10800.0
+      ],
+      [
+        30700.0,
+        11000.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-138",
+        "ref": "D4/138",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-029",
+    "end": "起",
+    "end_line_xy": [
+      [
+        31700.0,
+        10800.0
+      ],
+      [
+        31700.0,
+        11000.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-138",
+        "ref": "D4/138",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-029",
+    "end": "终",
+    "end_line_xy": [
+      [
+        35500.0,
+        10800.0
+      ],
+      [
+        35500.0,
+        11000.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-136",
+        "ref": "D4/136",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-030",
+    "end": "起",
+    "end_line_xy": [
+      [
+        36100.0,
+        10800.0
+      ],
+      [
+        36100.0,
+        11000.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-136",
+        "ref": "D4/136",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      },
+      {
+        "id": null,
+        "ref": "42D/4E1",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 0.010000000000218279,
+        "z_overlap_mm": null,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-030",
+    "end": "终",
+    "end_line_xy": [
+      [
+        39600.0,
+        10800.0
+      ],
+      [
+        39600.0,
+        11000.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-11A",
+        "ref": "D4/11A",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-031",
+    "end": "起",
+    "end_line_xy": [
+      [
+        42800.0,
+        10800.0
+      ],
+      [
+        42800.0,
+        11000.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-11A",
+        "ref": "D4/11A",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      },
+      {
+        "id": "L-038",
+        "ref": "42D/4E3",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 0.010000000000218279,
+        "z_overlap_mm": 600.0,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-031",
+    "end": "终",
+    "end_line_xy": [
+      [
+        47000.0,
+        10800.0
+      ],
+      [
+        47000.0,
+        11000.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-135",
+        "ref": "D4/135",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-032",
+    "end": "起",
+    "end_line_xy": [
+      [
+        47400.0,
+        13400.0
+      ],
+      [
+        47600.0,
+        13400.0
+      ]
+    ],
+    "section_z": [
+      -450.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-135",
+        "ref": "D4/135",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      },
+      {
+        "id": "L-102",
+        "ref": "42D/500",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 0.010000000002037268,
+        "z_overlap_mm": 400.0,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-032",
+    "end": "终",
+    "end_line_xy": [
+      [
+        47400.0,
+        14900.0
+      ],
+      [
+        47600.0,
+        14900.0
+      ]
+    ],
+    "section_z": [
+      -450.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-123",
+        "ref": "D4/123",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-033",
+    "end": "起",
+    "end_line_xy": [
+      [
+        47400.0,
+        16400.0
+      ],
+      [
+        47600.0,
+        16400.0
+      ]
+    ],
+    "section_z": [
+      -750.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-123",
+        "ref": "D4/123",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 700.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-033",
+    "end": "终",
+    "end_line_xy": [
+      [
+        47400.0,
+        19300.0
+      ],
+      [
+        47600.0,
+        19300.0
+      ]
+    ],
+    "section_z": [
+      -750.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-124",
+        "ref": "D4/124",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 700.0,
+        "verified_contact": true
+      },
+      {
+        "id": "L-013",
+        "ref": "42D/4ED",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 0.010000000002037268,
+        "z_overlap_mm": 500.0,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-034",
+    "end": "起",
+    "end_line_xy": [
+      [
+        47400.0,
+        19900.0
+      ],
+      [
+        47600.0,
+        19900.0
+      ]
+    ],
+    "section_z": [
+      -750.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-124",
+        "ref": "D4/124",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 700.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-034",
+    "end": "终",
+    "end_line_xy": [
+      [
+        47400.0,
+        26700.0
+      ],
+      [
+        47600.0,
+        26700.0
+      ]
+    ],
+    "section_z": [
+      -750.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-125",
+        "ref": "D4/125",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 700.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-035",
+    "end": "起",
+    "end_line_xy": [
+      [
+        31300.0,
+        16200.0
+      ],
+      [
+        31300.0,
+        16400.0
+      ]
+    ],
+    "section_z": [
+      -550.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-078",
+        "ref": "42D/4A7",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 500.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-035",
+    "end": "终",
+    "end_line_xy": [
+      [
+        35000.0,
+        16200.0
+      ],
+      [
+        35000.0,
+        16400.0
+      ]
+    ],
+    "section_z": [
+      -550.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-118",
+        "ref": "D4/118",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 500.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-036",
+    "end": "起",
+    "end_line_xy": [
+      [
+        36100.0,
+        16200.0
+      ],
+      [
+        36100.0,
+        16400.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-118",
+        "ref": "D4/118",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-036",
+    "end": "终",
+    "end_line_xy": [
+      [
+        39600.0,
+        16200.0
+      ],
+      [
+        39600.0,
+        16400.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-130",
+        "ref": "D4/130",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-037",
+    "end": "起",
+    "end_line_xy": [
+      [
+        42800.0,
+        16200.0
+      ],
+      [
+        42800.0,
+        16400.0
+      ]
+    ],
+    "section_z": [
+      -550.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-130",
+        "ref": "D4/130",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 500.0,
+        "verified_contact": true
+      },
+      {
+        "id": "L-040",
+        "ref": "42D/483",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 0.00999999999839929,
+        "z_overlap_mm": 500.0,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-037",
+    "end": "终",
+    "end_line_xy": [
+      [
+        47000.0,
+        16200.0
+      ],
+      [
+        47000.0,
+        16400.0
+      ]
+    ],
+    "section_z": [
+      -550.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-123",
+        "ref": "D4/123",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 500.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-038",
+    "end": "起",
+    "end_line_xy": [
+      [
+        42600.0,
+        8600.0
+      ],
+      [
+        42800.0,
+        8600.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-10C",
+        "ref": "D4/10C",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-038",
+    "end": "终",
+    "end_line_xy": [
+      [
+        42600.0,
+        10800.0
+      ],
+      [
+        42800.0,
+        10800.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-11A",
+        "ref": "D4/11A",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      },
+      {
+        "id": "L-031",
+        "ref": "42D/471",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 0.010000000002037268,
+        "z_overlap_mm": 600.0,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-039",
+    "end": "起",
+    "end_line_xy": [
+      [
+        42600.0,
+        11400.0
+      ],
+      [
+        42800.0,
+        11400.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-11A",
+        "ref": "D4/11A",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-039",
+    "end": "终",
+    "end_line_xy": [
+      [
+        42600.0,
+        15800.0
+      ],
+      [
+        42800.0,
+        15800.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-130",
+        "ref": "D4/130",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-040",
+    "end": "起",
+    "end_line_xy": [
+      [
+        42600.0,
+        16400.0
+      ],
+      [
+        42800.0,
+        16400.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-130",
+        "ref": "D4/130",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      },
+      {
+        "id": "L-037",
+        "ref": "42D/4FB",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 0.010000000002037268,
+        "z_overlap_mm": 500.0,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-040",
+    "end": "终",
+    "end_line_xy": [
+      [
+        42600.0,
+        19100.0
+      ],
+      [
+        42800.0,
+        19100.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-114",
+        "ref": "D4/114",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-041",
+    "end": "起",
+    "end_line_xy": [
+      [
+        40860.0,
+        16400.0
+      ],
+      [
+        41060.0,
+        16400.0
+      ]
+    ],
+    "section_z": [
+      -450.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-130",
+        "ref": "D4/130",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-041",
+    "end": "终",
+    "end_line_xy": [
+      [
+        40860.0,
+        19300.0
+      ],
+      [
+        41060.0,
+        19300.0
+      ]
+    ],
+    "section_z": [
+      -450.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-114",
+        "ref": "D4/114",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-042",
+    "end": "起",
+    "end_line_xy": [
+      [
+        100.0,
+        12900.0
+      ],
+      [
+        100.0,
+        13100.0
+      ]
+    ],
+    "section_z": [
+      -450.0,
+      -50.0
+    ],
+    "status": "已建候选支承存在间隙或仅点接触",
+    "items": [
+      {
+        "id": null,
+        "ref": "D4/11C",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": null,
+        "verified_contact": false
+      },
+      {
+        "id": "L-003",
+        "ref": "42D/487",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 0.010000000000218279,
+        "z_overlap_mm": 400.0,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-042",
+    "end": "终",
+    "end_line_xy": [
+      [
+        3800.0,
+        12900.0
+      ],
+      [
+        3800.0,
+        13100.0
+      ]
+    ],
+    "section_z": [
+      -450.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-044",
+        "ref": "42D/48A",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-043",
+    "end": "起",
+    "end_line_xy": [
+      [
+        3800.0,
+        100.0
+      ],
+      [
+        4000.0,
+        100.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-120",
+        "ref": "42D/439",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-043",
+    "end": "终",
+    "end_line_xy": [
+      [
+        3800.0,
+        8400.0
+      ],
+      [
+        4000.0,
+        8400.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-067",
+        "ref": "42D/4BC",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-044",
+    "end": "起",
+    "end_line_xy": [
+      [
+        3800.0,
+        11200.0
+      ],
+      [
+        4000.0,
+        11200.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "仅有源图候选支承",
+    "items": [
+      {
+        "id": null,
+        "ref": "D4/113",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": null,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-044",
+    "end": "终",
+    "end_line_xy": [
+      [
+        3800.0,
+        17250.0
+      ],
+      [
+        4000.0,
+        17250.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "仅有源图候选支承",
+    "items": [
+      {
+        "id": null,
+        "ref": "D4/11E",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": null,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-045",
+    "end": "起",
+    "end_line_xy": [
+      [
+        4000.0,
+        13500.0
+      ],
+      [
+        4000.0,
+        13700.0
+      ]
+    ],
+    "section_z": [
+      -550.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-044",
+        "ref": "42D/48A",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 500.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-045",
+    "end": "终",
+    "end_line_xy": [
+      [
+        7700.0,
+        13500.0
+      ],
+      [
+        7700.0,
+        13700.0
+      ]
+    ],
+    "section_z": [
+      -550.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-050",
+        "ref": "42D/491",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 500.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-046",
+    "end": "起",
+    "end_line_xy": [
+      [
+        39800.0,
+        13500.0
+      ],
+      [
+        39800.0,
+        13700.0
+      ]
+    ],
+    "section_z": [
+      -550.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-126",
+        "ref": "42D/4F7",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 500.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-046",
+    "end": "终",
+    "end_line_xy": [
+      [
+        42600.0,
+        13500.0
+      ],
+      [
+        42600.0,
+        13700.0
+      ]
+    ],
+    "section_z": [
+      -550.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-039",
+        "ref": "42D/4F9",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 500.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-047",
+    "end": "起",
+    "end_line_xy": [
+      [
+        5900.0,
+        11000.0
+      ],
+      [
+        6100.0,
+        11000.0
+      ]
+    ],
+    "section_z": [
+      -450.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-025",
+        "ref": "42D/45F",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-047",
+    "end": "终",
+    "end_line_xy": [
+      [
+        5900.0,
+        13500.0
+      ],
+      [
+        6100.0,
+        13500.0
+      ]
+    ],
+    "section_z": [
+      -450.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-045",
+        "ref": "42D/48D",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-048",
+    "end": "起",
+    "end_line_xy": [
+      [
+        7700.0,
+        1550.0
+      ],
+      [
+        7900.0,
+        1550.0
+      ]
+    ],
+    "section_z": [
+      -1000.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-127",
+        "ref": "D4/127",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 950.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-048",
+    "end": "终",
+    "end_line_xy": [
+      [
+        7700.0,
+        7600.0
+      ],
+      [
+        7900.0,
+        7600.0
+      ]
+    ],
+    "section_z": [
+      -1000.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-12A",
+        "ref": "D4/12A",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 950.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-049",
+    "end": "起",
+    "end_line_xy": [
+      [
+        7700.0,
+        8600.0
+      ],
+      [
+        7900.0,
+        8600.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-12A",
+        "ref": "D4/12A",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-049",
+    "end": "终",
+    "end_line_xy": [
+      [
+        7700.0,
+        10800.0
+      ],
+      [
+        7900.0,
+        10800.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-12D",
+        "ref": "D4/12D",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-050",
+    "end": "起",
+    "end_line_xy": [
+      [
+        7700.0,
+        12450.0
+      ],
+      [
+        7900.0,
+        12450.0
+      ]
+    ],
+    "section_z": [
+      -900.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-12D",
+        "ref": "D4/12D",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 850.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-050",
+    "end": "终",
+    "end_line_xy": [
+      [
+        7700.0,
+        17599.990234375
+      ],
+      [
+        7900.0,
+        17599.990234375
+      ]
+    ],
+    "section_z": [
+      -900.0,
+      -50.0
+    ],
+    "status": "已建候选支承存在间隙或仅点接触",
+    "items": [
+      {
+        "id": "L-133",
+        "ref": "42D/633",
+        "xy_gap_mm": 0.009765625,
+        "contact_width_mm": 0.010000000000218279,
+        "z_overlap_mm": 450.0,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-051",
+    "end": "起",
+    "end_line_xy": [
+      [
+        15500.0,
+        1550.0
+      ],
+      [
+        15700.0,
+        1550.0
+      ]
+    ],
+    "section_z": [
+      -900.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-128",
+        "ref": "D4/128",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 850.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-051",
+    "end": "终",
+    "end_line_xy": [
+      [
+        15500.0,
+        7600.0
+      ],
+      [
+        15700.0,
+        7600.0
+      ]
+    ],
+    "section_z": [
+      -900.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-12B",
+        "ref": "D4/12B",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 850.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-052",
+    "end": "起",
+    "end_line_xy": [
+      [
+        15500.0,
+        8600.0
+      ],
+      [
+        15700.0,
+        8600.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-12B",
+        "ref": "D4/12B",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-052",
+    "end": "终",
+    "end_line_xy": [
+      [
+        15500.0,
+        10800.0
+      ],
+      [
+        15700.0,
+        10800.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-12E",
+        "ref": "D4/12E",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-053",
+    "end": "起",
+    "end_line_xy": [
+      [
+        15500.0,
+        11800.0
+      ],
+      [
+        15700.0,
+        11800.0
+      ]
+    ],
+    "section_z": [
+      -1000.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-12E",
+        "ref": "D4/12E",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 950.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-053",
+    "end": "终",
+    "end_line_xy": [
+      [
+        15500.0,
+        17850.0
+      ],
+      [
+        15700.0,
+        17850.0
+      ]
+    ],
+    "section_z": [
+      -1000.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-132",
+        "ref": "D4/132",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 950.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-054",
+    "end": "起",
+    "end_line_xy": [
+      [
+        11600.0,
+        100.0
+      ],
+      [
+        11800.0,
+        100.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-121",
+        "ref": "42D/43B",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-054",
+    "end": "终",
+    "end_line_xy": [
+      [
+        11600.0,
+        8400.0
+      ],
+      [
+        11800.0,
+        8400.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-068",
+        "ref": "42D/4BF",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-055",
+    "end": "起",
+    "end_line_xy": [
+      [
+        11600.0,
+        11000.0
+      ],
+      [
+        11800.0,
+        11000.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-026",
+        "ref": "42D/461",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-055",
+    "end": "终",
+    "end_line_xy": [
+      [
+        11600.0,
+        19300.0
+      ],
+      [
+        11800.0,
+        19300.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "仅有源图候选支承",
+    "items": [
+      {
+        "id": null,
+        "ref": "42D/449",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": null,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-056",
+    "end": "起",
+    "end_line_xy": [
+      [
+        19400.0,
+        100.0
+      ],
+      [
+        19600.0,
+        100.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-122",
+        "ref": "42D/43D",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-056",
+    "end": "终",
+    "end_line_xy": [
+      [
+        19400.0,
+        8400.0
+      ],
+      [
+        19600.0,
+        8400.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-069",
+        "ref": "42D/4C3",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-057",
+    "end": "起",
+    "end_line_xy": [
+      [
+        19400.0,
+        11000.0
+      ],
+      [
+        19600.0,
+        11000.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-027",
+        "ref": "42D/465",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-057",
+    "end": "终",
+    "end_line_xy": [
+      [
+        19400.0,
+        19300.0
+      ],
+      [
+        19600.0,
+        19300.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "仅有源图候选支承",
+    "items": [
+      {
+        "id": null,
+        "ref": "42D/44A",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": null,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-058",
+    "end": "起",
+    "end_line_xy": [
+      [
+        23300.0,
+        1550.0
+      ],
+      [
+        23500.0,
+        1550.0
+      ]
+    ],
+    "section_z": [
+      -1000.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-129",
+        "ref": "D4/129",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 950.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-058",
+    "end": "终",
+    "end_line_xy": [
+      [
+        23300.0,
+        7600.0
+      ],
+      [
+        23500.0,
+        7600.0
+      ]
+    ],
+    "section_z": [
+      -1000.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-12C",
+        "ref": "D4/12C",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 950.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-059",
+    "end": "起",
+    "end_line_xy": [
+      [
+        23300.0,
+        8600.0
+      ],
+      [
+        23500.0,
+        8600.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-12C",
+        "ref": "D4/12C",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-059",
+    "end": "终",
+    "end_line_xy": [
+      [
+        23300.0,
+        10800.0
+      ],
+      [
+        23500.0,
+        10800.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-12F",
+        "ref": "D4/12F",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-060",
+    "end": "起",
+    "end_line_xy": [
+      [
+        23300.0,
+        11800.0
+      ],
+      [
+        23500.0,
+        11800.0
+      ]
+    ],
+    "section_z": [
+      -900.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-12F",
+        "ref": "D4/12F",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 850.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-060",
+    "end": "终",
+    "end_line_xy": [
+      [
+        23300.0,
+        17850.0
+      ],
+      [
+        23500.0,
+        17850.0
+      ]
+    ],
+    "section_z": [
+      -900.0,
+      -50.0
+    ],
+    "status": "仅有源图候选支承",
+    "items": [
+      {
+        "id": null,
+        "ref": "D4/116",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": null,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-061",
+    "end": "起",
+    "end_line_xy": [
+      [
+        27200.0,
+        100.0
+      ],
+      [
+        27400.0,
+        100.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-123",
+        "ref": "42D/43F",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-061",
+    "end": "终",
+    "end_line_xy": [
+      [
+        27200.0,
+        8400.0
+      ],
+      [
+        27400.0,
+        8400.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "仅有源图候选支承",
+    "items": [
+      {
+        "id": null,
+        "ref": "42D/4C6",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": null,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-062",
+    "end": "起",
+    "end_line_xy": [
+      [
+        27200.0,
+        11000.0
+      ],
+      [
+        27400.0,
+        11000.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-028",
+        "ref": "42D/469",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-062",
+    "end": "终",
+    "end_line_xy": [
+      [
+        27200.0,
+        19250.0
+      ],
+      [
+        27400.0,
+        19250.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "仅有源图候选支承",
+    "items": [
+      {
+        "id": null,
+        "ref": "42D/44C",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": null,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-064",
+    "end": "起",
+    "end_line_xy": [
+      [
+        35900.0,
+        12450.0
+      ],
+      [
+        36100.0,
+        12450.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-136",
+        "ref": "D4/136",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-064",
+    "end": "终",
+    "end_line_xy": [
+      [
+        35900.0,
+        15800.0
+      ],
+      [
+        36100.0,
+        15800.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-118",
+        "ref": "D4/118",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-065",
+    "end": "起",
+    "end_line_xy": [
+      [
+        50000.0,
+        15400.0
+      ],
+      [
+        50000.0,
+        15600.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-118",
+        "ref": "42D/473",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-065",
+    "end": "终",
+    "end_line_xy": [
+      [
+        58300.0,
+        15400.0
+      ],
+      [
+        58300.0,
+        15600.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-021",
+        "ref": "42D/459",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-066",
+    "end": "起",
+    "end_line_xy": [
+      [
+        50000.0,
+        23200.0
+      ],
+      [
+        50000.0,
+        23400.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-119",
+        "ref": "42D/477",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-066",
+    "end": "终",
+    "end_line_xy": [
+      [
+        58300.0,
+        23200.0
+      ],
+      [
+        58300.0,
+        23400.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-022",
+        "ref": "42D/457",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-067",
+    "end": "起",
+    "end_line_xy": [
+      [
+        500.0,
+        8400.0
+      ],
+      [
+        500.0,
+        8600.0
+      ]
+    ],
+    "section_z": [
+      -750.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-11F",
+        "ref": "D4/11F",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 700.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-067",
+    "end": "终",
+    "end_line_xy": [
+      [
+        6900.0,
+        8400.0
+      ],
+      [
+        6900.0,
+        8600.0
+      ]
+    ],
+    "section_z": [
+      -750.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-12A",
+        "ref": "D4/12A",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 700.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-068",
+    "end": "起",
+    "end_line_xy": [
+      [
+        8700.0,
+        8400.0
+      ],
+      [
+        8700.0,
+        8600.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-12A",
+        "ref": "D4/12A",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-068",
+    "end": "终",
+    "end_line_xy": [
+      [
+        14700.0,
+        8400.0
+      ],
+      [
+        14700.0,
+        8600.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-12B",
+        "ref": "D4/12B",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-069",
+    "end": "起",
+    "end_line_xy": [
+      [
+        16500.0,
+        8400.0
+      ],
+      [
+        16500.0,
+        8600.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-12B",
+        "ref": "D4/12B",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-069",
+    "end": "终",
+    "end_line_xy": [
+      [
+        22500.0,
+        8400.0
+      ],
+      [
+        22500.0,
+        8600.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-12C",
+        "ref": "D4/12C",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-075",
+    "end": "起",
+    "end_line_xy": [
+      [
+        35700.0,
+        699.989990234375
+      ],
+      [
+        36000.0,
+        699.989990234375
+      ]
+    ],
+    "section_z": [
+      -700.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-10D",
+        "ref": "D4/10D",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 300.0,
+        "z_overlap_mm": 650.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-075",
+    "end": "终",
+    "end_line_xy": [
+      [
+        35700.0,
+        7999.990234375
+      ],
+      [
+        36000.0,
+        7999.990234375
+      ]
+    ],
+    "section_z": [
+      -700.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-109",
+        "ref": "D4/109",
+        "xy_gap_mm": 0.009765625,
+        "contact_width_mm": 300.0,
+        "z_overlap_mm": 650.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-076",
+    "end": "起",
+    "end_line_xy": [
+      [
+        31100.0,
+        1549.989990234375
+      ],
+      [
+        31300.0,
+        1549.989990234375
+      ]
+    ],
+    "section_z": [
+      -900.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-137",
+        "ref": "D4/137",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 850.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-076",
+    "end": "终",
+    "end_line_xy": [
+      [
+        31100.0,
+        6950.0
+      ],
+      [
+        31300.0,
+        6950.0
+      ]
+    ],
+    "section_z": [
+      -900.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-121",
+        "ref": "D4/121",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 850.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-077",
+    "end": "起",
+    "end_line_xy": [
+      [
+        31100.0,
+        8600.0
+      ],
+      [
+        31300.0,
+        8600.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-121",
+        "ref": "D4/121",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      },
+      {
+        "id": null,
+        "ref": "42D/4DA",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 0.00999999999839929,
+        "z_overlap_mm": null,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-077",
+    "end": "终",
+    "end_line_xy": [
+      [
+        31100.0,
+        10800.0
+      ],
+      [
+        31300.0,
+        10800.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-138",
+        "ref": "D4/138",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-078",
+    "end": "起",
+    "end_line_xy": [
+      [
+        31100.0,
+        12450.0
+      ],
+      [
+        31300.0,
+        12450.0
+      ]
+    ],
+    "section_z": [
+      -1000.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-138",
+        "ref": "D4/138",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 950.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-078",
+    "end": "终",
+    "end_line_xy": [
+      [
+        31100.0,
+        17850.0
+      ],
+      [
+        31300.0,
+        17850.0
+      ]
+    ],
+    "section_z": [
+      -1000.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-117",
+        "ref": "D4/117",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 950.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-079",
+    "end": "起",
+    "end_line_xy": [
+      [
+        47600.0,
+        11500.0
+      ],
+      [
+        47600.0,
+        11700.0
+      ]
+    ],
+    "section_z": [
+      -550.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-135",
+        "ref": "D4/135",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 500.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-079",
+    "end": "终",
+    "end_line_xy": [
+      [
+        49600.0,
+        11500.0
+      ],
+      [
+        49600.0,
+        11700.0
+      ]
+    ],
+    "section_z": [
+      -550.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-115",
+        "ref": "D4/115",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 500.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-080",
+    "end": "起",
+    "end_line_xy": [
+      [
+        51450.0,
+        11500.0
+      ],
+      [
+        51450.0,
+        11700.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-115",
+        "ref": "D4/115",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 750.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-080",
+    "end": "终",
+    "end_line_xy": [
+      [
+        56850.0,
+        11500.0
+      ],
+      [
+        56850.0,
+        11700.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-122",
+        "ref": "D4/122",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 750.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-081",
+    "end": "起",
+    "end_line_xy": [
+      [
+        6500.0,
+        16500.0
+      ],
+      [
+        6700.0,
+        16500.0
+      ]
+    ],
+    "section_z": [
+      -550.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-125",
+        "ref": "42D/4F1",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 500.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-081",
+    "end": "终",
+    "end_line_xy": [
+      [
+        6500.0,
+        19300.0
+      ],
+      [
+        6700.0,
+        19300.0
+      ]
+    ],
+    "section_z": [
+      -550.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-008",
+        "ref": "42D/447",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 500.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-082",
+    "end": "起",
+    "end_line_xy": [
+      [
+        7900.0,
+        13700.0
+      ],
+      [
+        7900.0,
+        14000.0
+      ]
+    ],
+    "section_z": [
+      -750.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-050",
+        "ref": "42D/491",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 300.0,
+        "z_overlap_mm": 650.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-082",
+    "end": "终",
+    "end_line_xy": [
+      [
+        31100.0,
+        13700.0
+      ],
+      [
+        31100.0,
+        14000.0
+      ]
+    ],
+    "section_z": [
+      -750.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-078",
+        "ref": "42D/4A7",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 300.0,
+        "z_overlap_mm": 650.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-083",
+    "end": "起",
+    "end_line_xy": [
+      [
+        44100.0,
+        13400.0
+      ],
+      [
+        44300.0,
+        13400.0
+      ]
+    ],
+    "section_z": [
+      -450.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-102",
+        "ref": "42D/500",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-083",
+    "end": "终",
+    "end_line_xy": [
+      [
+        44100.0,
+        16200.0
+      ],
+      [
+        44300.0,
+        16200.0
+      ]
+    ],
+    "section_z": [
+      -450.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-037",
+        "ref": "42D/4FB",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-084",
+    "end": "起",
+    "end_line_xy": [
+      [
+        45800.0,
+        13400.0
+      ],
+      [
+        46000.0,
+        13400.0
+      ]
+    ],
+    "section_z": [
+      -450.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-102",
+        "ref": "42D/500",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-084",
+    "end": "终",
+    "end_line_xy": [
+      [
+        45800.0,
+        16200.0
+      ],
+      [
+        46000.0,
+        16200.0
+      ]
+    ],
+    "section_z": [
+      -450.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-037",
+        "ref": "42D/4FB",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-085",
+    "end": "起",
+    "end_line_xy": [
+      [
+        45000.0,
+        11000.0
+      ],
+      [
+        45200.0,
+        11000.0
+      ]
+    ],
+    "section_z": [
+      -550.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-031",
+        "ref": "42D/471",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 500.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-085",
+    "end": "终",
+    "end_line_xy": [
+      [
+        45000.0,
+        13200.0
+      ],
+      [
+        45200.0,
+        13200.0
+      ]
+    ],
+    "section_z": [
+      -550.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-102",
+        "ref": "42D/500",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 500.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-086",
+    "end": "起",
+    "end_line_xy": [
+      [
+        52700.0,
+        11700.0
+      ],
+      [
+        53000.0,
+        11700.0
+      ]
+    ],
+    "section_z": [
+      -750.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-080",
+        "ref": "42D/45B",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 300.0,
+        "z_overlap_mm": 650.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-086",
+    "end": "终",
+    "end_line_xy": [
+      [
+        52700.0,
+        27100.0
+      ],
+      [
+        53000.0,
+        27100.0
+      ]
+    ],
+    "section_z": [
+      -750.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-020",
+        "ref": "42D/455",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 300.0,
+        "z_overlap_mm": 650.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-087",
+    "end": "起",
+    "end_line_xy": [
+      [
+        1650.0,
+        5700.0
+      ],
+      [
+        1850.0,
+        5700.0
+      ]
+    ],
+    "section_z": [
+      -500.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-127",
+        "ref": "42D/510",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-087",
+    "end": "终",
+    "end_line_xy": [
+      [
+        1650.0,
+        8400.0
+      ],
+      [
+        1850.0,
+        8400.0
+      ]
+    ],
+    "section_z": [
+      -500.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-067",
+        "ref": "42D/4BC",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-088",
+    "end": "起",
+    "end_line_xy": [
+      [
+        5950.0,
+        5700.0
+      ],
+      [
+        6150.0,
+        5700.0
+      ]
+    ],
+    "section_z": [
+      -500.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-127",
+        "ref": "42D/510",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-088",
+    "end": "终",
+    "end_line_xy": [
+      [
+        5950.0,
+        8400.0
+      ],
+      [
+        6150.0,
+        8400.0
+      ]
+    ],
+    "section_z": [
+      -500.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-067",
+        "ref": "42D/4BC",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-089",
+    "end": "起",
+    "end_line_xy": [
+      [
+        9450.0,
+        5700.0
+      ],
+      [
+        9650.0,
+        5700.0
+      ]
+    ],
+    "section_z": [
+      -500.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-127",
+        "ref": "42D/510",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-089",
+    "end": "终",
+    "end_line_xy": [
+      [
+        9450.0,
+        8400.0
+      ],
+      [
+        9650.0,
+        8400.0
+      ]
+    ],
+    "section_z": [
+      -500.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-068",
+        "ref": "42D/4BF",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-090",
+    "end": "起",
+    "end_line_xy": [
+      [
+        13750.0,
+        5700.0
+      ],
+      [
+        13950.0,
+        5700.0
+      ]
+    ],
+    "section_z": [
+      -500.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-127",
+        "ref": "42D/510",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-090",
+    "end": "终",
+    "end_line_xy": [
+      [
+        13750.0,
+        8400.0
+      ],
+      [
+        13950.0,
+        8400.0
+      ]
+    ],
+    "section_z": [
+      -500.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-068",
+        "ref": "42D/4BF",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-091",
+    "end": "起",
+    "end_line_xy": [
+      [
+        13750.0,
+        11000.0
+      ],
+      [
+        13950.0,
+        11000.0
+      ]
+    ],
+    "section_z": [
+      -500.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-026",
+        "ref": "42D/461",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-091",
+    "end": "终",
+    "end_line_xy": [
+      [
+        13750.0,
+        13700.0
+      ],
+      [
+        13950.0,
+        13700.0
+      ]
+    ],
+    "section_z": [
+      -500.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-082",
+        "ref": "42D/530",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-092",
+    "end": "起",
+    "end_line_xy": [
+      [
+        17250.0,
+        5700.0
+      ],
+      [
+        17450.0,
+        5700.0
+      ]
+    ],
+    "section_z": [
+      -500.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-127",
+        "ref": "42D/510",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-092",
+    "end": "终",
+    "end_line_xy": [
+      [
+        17250.0,
+        8400.0
+      ],
+      [
+        17450.0,
+        8400.0
+      ]
+    ],
+    "section_z": [
+      -500.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-069",
+        "ref": "42D/4C3",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-093",
+    "end": "起",
+    "end_line_xy": [
+      [
+        17250.0,
+        11000.0
+      ],
+      [
+        17450.0,
+        11000.0
+      ]
+    ],
+    "section_z": [
+      -500.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-027",
+        "ref": "42D/465",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-093",
+    "end": "终",
+    "end_line_xy": [
+      [
+        17250.0,
+        13700.0
+      ],
+      [
+        17450.0,
+        13700.0
+      ]
+    ],
+    "section_z": [
+      -500.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-082",
+        "ref": "42D/530",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-094",
+    "end": "起",
+    "end_line_xy": [
+      [
+        21550.0,
+        5700.0
+      ],
+      [
+        21750.0,
+        5700.0
+      ]
+    ],
+    "section_z": [
+      -500.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-127",
+        "ref": "42D/510",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-094",
+    "end": "终",
+    "end_line_xy": [
+      [
+        21550.0,
+        8400.0
+      ],
+      [
+        21750.0,
+        8400.0
+      ]
+    ],
+    "section_z": [
+      -500.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-069",
+        "ref": "42D/4C3",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-095",
+    "end": "起",
+    "end_line_xy": [
+      [
+        21550.0,
+        11000.0
+      ],
+      [
+        21750.0,
+        11000.0
+      ]
+    ],
+    "section_z": [
+      -500.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-027",
+        "ref": "42D/465",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-095",
+    "end": "终",
+    "end_line_xy": [
+      [
+        21550.0,
+        13700.0
+      ],
+      [
+        21750.0,
+        13700.0
+      ]
+    ],
+    "section_z": [
+      -500.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-082",
+        "ref": "42D/530",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-096",
+    "end": "起",
+    "end_line_xy": [
+      [
+        25050.0,
+        5700.0
+      ],
+      [
+        25250.0,
+        5700.0
+      ]
+    ],
+    "section_z": [
+      -500.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-127",
+        "ref": "42D/510",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-096",
+    "end": "终",
+    "end_line_xy": [
+      [
+        25050.0,
+        8400.0
+      ],
+      [
+        25250.0,
+        8400.0
+      ]
+    ],
+    "section_z": [
+      -500.0,
+      -100.0
+    ],
+    "status": "仅有源图候选支承",
+    "items": [
+      {
+        "id": null,
+        "ref": "42D/4C6",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": null,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-097",
+    "end": "起",
+    "end_line_xy": [
+      [
+        25050.0,
+        11000.0
+      ],
+      [
+        25250.0,
+        11000.0
+      ]
+    ],
+    "section_z": [
+      -500.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-028",
+        "ref": "42D/469",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-097",
+    "end": "终",
+    "end_line_xy": [
+      [
+        25050.0,
+        13700.0
+      ],
+      [
+        25250.0,
+        13700.0
+      ]
+    ],
+    "section_z": [
+      -500.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-082",
+        "ref": "42D/530",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-098",
+    "end": "起",
+    "end_line_xy": [
+      [
+        29350.0,
+        5700.0
+      ],
+      [
+        29550.0,
+        5700.0
+      ]
+    ],
+    "section_z": [
+      -450.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-127",
+        "ref": "42D/510",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 350.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-098",
+    "end": "终",
+    "end_line_xy": [
+      [
+        29350.0,
+        8400.0
+      ],
+      [
+        29550.0,
+        8400.0
+      ]
+    ],
+    "section_z": [
+      -450.0,
+      -50.0
+    ],
+    "status": "仅有源图候选支承",
+    "items": [
+      {
+        "id": null,
+        "ref": "42D/4C6",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": null,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-099",
+    "end": "起",
+    "end_line_xy": [
+      [
+        29350.0,
+        11000.0
+      ],
+      [
+        29550.0,
+        11000.0
+      ]
+    ],
+    "section_z": [
+      -500.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-028",
+        "ref": "42D/469",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-099",
+    "end": "终",
+    "end_line_xy": [
+      [
+        29350.0,
+        13700.0
+      ],
+      [
+        29550.0,
+        13700.0
+      ]
+    ],
+    "section_z": [
+      -500.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-082",
+        "ref": "42D/530",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-100",
+    "end": "起",
+    "end_line_xy": [
+      [
+        10400.0,
+        11000.0
+      ],
+      [
+        10600.0,
+        11000.0
+      ]
+    ],
+    "section_z": [
+      -500.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-026",
+        "ref": "42D/461",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-100",
+    "end": "终",
+    "end_line_xy": [
+      [
+        10400.0,
+        13700.0
+      ],
+      [
+        10600.0,
+        13700.0
+      ]
+    ],
+    "section_z": [
+      -500.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-082",
+        "ref": "42D/530",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-101",
+    "end": "起",
+    "end_line_xy": [
+      [
+        31300.0,
+        13200.0
+      ],
+      [
+        31300.0,
+        13400.0
+      ]
+    ],
+    "section_z": [
+      -550.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-078",
+        "ref": "42D/4A7",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 500.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-101",
+    "end": "终",
+    "end_line_xy": [
+      [
+        35900.0,
+        13200.0
+      ],
+      [
+        35900.0,
+        13400.0
+      ]
+    ],
+    "section_z": [
+      -550.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-064",
+        "ref": "42D/4A8",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 500.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-102",
+    "end": "起",
+    "end_line_xy": [
+      [
+        42800.0,
+        13200.0
+      ],
+      [
+        42800.0,
+        13400.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-039",
+        "ref": "42D/4F9",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-102",
+    "end": "终",
+    "end_line_xy": [
+      [
+        47400.0,
+        13200.0
+      ],
+      [
+        47400.0,
+        13400.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-135",
+        "ref": "D4/135",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      },
+      {
+        "id": "L-032",
+        "ref": "42D/4FE",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 0.010000000000218279,
+        "z_overlap_mm": 400.0,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-103",
+    "end": "起",
+    "end_line_xy": [
+      [
+        33500.0,
+        400.0
+      ],
+      [
+        33700.0,
+        400.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-004",
+        "ref": "42D/441",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-103",
+    "end": "终",
+    "end_line_xy": [
+      [
+        33500.0,
+        8400.0
+      ],
+      [
+        33700.0,
+        8400.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "仅有源图候选支承",
+    "items": [
+      {
+        "id": null,
+        "ref": "42D/4DA",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": null,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-104",
+    "end": "起",
+    "end_line_xy": [
+      [
+        33500.0,
+        11000.0
+      ],
+      [
+        33700.0,
+        11000.0
+      ]
+    ],
+    "section_z": [
+      -550.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-029",
+        "ref": "42D/46D",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 500.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-104",
+    "end": "终",
+    "end_line_xy": [
+      [
+        33500.0,
+        16200.0
+      ],
+      [
+        33700.0,
+        16200.0
+      ]
+    ],
+    "section_z": [
+      -550.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-035",
+        "ref": "42D/567",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 500.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-105",
+    "end": "起",
+    "end_line_xy": [
+      [
+        39225.0,
+        400.0
+      ],
+      [
+        39475.0,
+        400.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-005",
+        "ref": "42D/443",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 250.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-105",
+    "end": "终",
+    "end_line_xy": [
+      [
+        39225.0,
+        8300.0
+      ],
+      [
+        39475.0,
+        8300.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "仅有源图候选支承",
+    "items": [
+      {
+        "id": null,
+        "ref": "42D/4DC",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 250.0,
+        "z_overlap_mm": null,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-106",
+    "end": "起",
+    "end_line_xy": [
+      [
+        46075.0,
+        400.0
+      ],
+      [
+        46325.0,
+        400.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-006",
+        "ref": "42D/444",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 250.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-106",
+    "end": "终",
+    "end_line_xy": [
+      [
+        46075.0,
+        8300.0
+      ],
+      [
+        46325.0,
+        8300.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "仅有源图候选支承",
+    "items": [
+      {
+        "id": null,
+        "ref": "42D/4DD",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 250.0,
+        "z_overlap_mm": null,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-107",
+    "end": "起",
+    "end_line_xy": [
+      [
+        31300.0,
+        3850.0
+      ],
+      [
+        31300.0,
+        4050.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-076",
+        "ref": "42D/563",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-107",
+    "end": "终",
+    "end_line_xy": [
+      [
+        35699.990000000005,
+        3850.0
+      ],
+      [
+        35699.990000000005,
+        4050.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-075",
+        "ref": "42D/4E0",
+        "xy_gap_mm": 0.00999999999476131,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-108",
+    "end": "起",
+    "end_line_xy": [
+      [
+        44600.0,
+        25350.0
+      ],
+      [
+        44600.0,
+        25550.0
+      ]
+    ],
+    "section_z": [
+      -500.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-128",
+        "ref": "42D/556",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-108",
+    "end": "终",
+    "end_line_xy": [
+      [
+        47400.0,
+        25350.0
+      ],
+      [
+        47400.0,
+        25550.0
+      ]
+    ],
+    "section_z": [
+      -500.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-034",
+        "ref": "42D/47A",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-109",
+    "end": "起",
+    "end_line_xy": [
+      [
+        50000.0,
+        25350.0
+      ],
+      [
+        50000.0,
+        25550.0
+      ]
+    ],
+    "section_z": [
+      -500.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-119",
+        "ref": "42D/477",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-109",
+    "end": "终",
+    "end_line_xy": [
+      [
+        52700.0,
+        25350.0
+      ],
+      [
+        52700.0,
+        25550.0
+      ]
+    ],
+    "section_z": [
+      -500.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-086",
+        "ref": "42D/508",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-110",
+    "end": "起",
+    "end_line_xy": [
+      [
+        50000.0,
+        21050.0
+      ],
+      [
+        50000.0,
+        21250.0
+      ]
+    ],
+    "section_z": [
+      -500.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-119",
+        "ref": "42D/477",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-110",
+    "end": "终",
+    "end_line_xy": [
+      [
+        52700.0,
+        21050.0
+      ],
+      [
+        52700.0,
+        21250.0
+      ]
+    ],
+    "section_z": [
+      -500.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-086",
+        "ref": "42D/508",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-111",
+    "end": "起",
+    "end_line_xy": [
+      [
+        50000.0,
+        17550.0
+      ],
+      [
+        50000.0,
+        17750.0
+      ]
+    ],
+    "section_z": [
+      -500.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-118",
+        "ref": "42D/473",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-111",
+    "end": "终",
+    "end_line_xy": [
+      [
+        52700.0,
+        17550.0
+      ],
+      [
+        52700.0,
+        17750.0
+      ]
+    ],
+    "section_z": [
+      -500.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-086",
+        "ref": "42D/508",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-112",
+    "end": "起",
+    "end_line_xy": [
+      [
+        50000.0,
+        13250.0
+      ],
+      [
+        50000.0,
+        13450.0
+      ]
+    ],
+    "section_z": [
+      -500.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-118",
+        "ref": "42D/473",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-112",
+    "end": "终",
+    "end_line_xy": [
+      [
+        52700.0,
+        13250.0
+      ],
+      [
+        52700.0,
+        13450.0
+      ]
+    ],
+    "section_z": [
+      -500.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-086",
+        "ref": "42D/508",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-113",
+    "end": "起",
+    "end_line_xy": [
+      [
+        23500.0,
+        26900.0
+      ],
+      [
+        23500.0,
+        27300.0
+      ]
+    ],
+    "section_z": [
+      -2000.0,
+      -1300.0
+    ],
+    "status": "仅有源图候选支承",
+    "items": [
+      {
+        "id": null,
+        "ref": "D4/10F",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 400.0,
+        "z_overlap_mm": null,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-113",
+    "end": "终",
+    "end_line_xy": [
+      [
+        29150.0,
+        26900.0
+      ],
+      [
+        29150.0,
+        27300.0
+      ]
+    ],
+    "section_z": [
+      -2000.0,
+      -1300.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-110",
+        "ref": "D4/110",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 400.0,
+        "z_overlap_mm": 700.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-114",
+    "end": "起",
+    "end_line_xy": [
+      [
+        29650.0,
+        26900.0
+      ],
+      [
+        29650.0,
+        27300.0
+      ]
+    ],
+    "section_z": [
+      -2000.0,
+      -1300.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-110",
+        "ref": "D4/110",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 400.0,
+        "z_overlap_mm": 700.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-114",
+    "end": "终",
+    "end_line_xy": [
+      [
+        35000.0,
+        26900.0
+      ],
+      [
+        35000.0,
+        27300.0
+      ]
+    ],
+    "section_z": [
+      -2000.0,
+      -1300.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-111",
+        "ref": "D4/111",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 400.0,
+        "z_overlap_mm": 700.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-115",
+    "end": "起",
+    "end_line_xy": [
+      [
+        35500.0,
+        26900.0
+      ],
+      [
+        35500.0,
+        27300.0
+      ]
+    ],
+    "section_z": [
+      -2000.0,
+      -1300.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-111",
+        "ref": "D4/111",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 400.0,
+        "z_overlap_mm": 700.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-115",
+    "end": "终",
+    "end_line_xy": [
+      [
+        38900.0,
+        26900.0
+      ],
+      [
+        38900.0,
+        27300.0
+      ]
+    ],
+    "section_z": [
+      -2000.0,
+      -1300.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-119",
+        "ref": "D4/119",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 400.0,
+        "z_overlap_mm": 700.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-116",
+    "end": "起",
+    "end_line_xy": [
+      [
+        23000.0,
+        19500.0
+      ],
+      [
+        23400.0,
+        19500.0
+      ]
+    ],
+    "section_z": [
+      -2000.0,
+      -1300.0
+    ],
+    "status": "仅有源图候选支承",
+    "items": [
+      {
+        "id": null,
+        "ref": "D4/116",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 400.0,
+        "z_overlap_mm": null,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-116",
+    "end": "终",
+    "end_line_xy": [
+      [
+        23000.0,
+        26800.0
+      ],
+      [
+        23400.0,
+        26800.0
+      ]
+    ],
+    "section_z": [
+      -2000.0,
+      -1300.0
+    ],
+    "status": "仅有源图候选支承",
+    "items": [
+      {
+        "id": null,
+        "ref": "D4/10F",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 400.0,
+        "z_overlap_mm": null,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-117",
+    "end": "起",
+    "end_line_xy": [
+      [
+        35000.0,
+        19500.0
+      ],
+      [
+        35400.0,
+        19500.0
+      ]
+    ],
+    "section_z": [
+      -2000.0,
+      -1300.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-118",
+        "ref": "D4/118",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 400.0,
+        "z_overlap_mm": 700.0,
+        "verified_contact": true
+      },
+      {
+        "id": null,
+        "ref": "42D/44D",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 0.010000000002037268,
+        "z_overlap_mm": null,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-117",
+    "end": "终",
+    "end_line_xy": [
+      [
+        35000.0,
+        26800.0
+      ],
+      [
+        35400.0,
+        26800.0
+      ]
+    ],
+    "section_z": [
+      -2000.0,
+      -1300.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-111",
+        "ref": "D4/111",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 400.0,
+        "z_overlap_mm": 700.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-118",
+    "end": "起",
+    "end_line_xy": [
+      [
+        49800.0,
+        11900.0
+      ],
+      [
+        50000.0,
+        11900.0
+      ]
+    ],
+    "section_z": [
+      -850.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-115",
+        "ref": "D4/115",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 800.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-118",
+    "end": "终",
+    "end_line_xy": [
+      [
+        49800.0,
+        18500.0
+      ],
+      [
+        50000.0,
+        18500.0
+      ]
+    ],
+    "section_z": [
+      -850.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-134",
+        "ref": "D4/134",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 800.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-119",
+    "end": "起",
+    "end_line_xy": [
+      [
+        49800.0,
+        20300.0
+      ],
+      [
+        50000.0,
+        20300.0
+      ]
+    ],
+    "section_z": [
+      -750.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-134",
+        "ref": "D4/134",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 700.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-119",
+    "end": "终",
+    "end_line_xy": [
+      [
+        49800.0,
+        26700.0
+      ],
+      [
+        50000.0,
+        26700.0
+      ]
+    ],
+    "section_z": [
+      -750.0,
+      -50.0
+    ],
+    "status": "仅有源图候选支承",
+    "items": [
+      {
+        "id": null,
+        "ref": "D4/11D",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": null,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-120",
+    "end": "起",
+    "end_line_xy": [
+      [
+        500.0,
+        -100.0
+      ],
+      [
+        500.0,
+        100.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-11B",
+        "ref": "D4/11B",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 750.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-120",
+    "end": "终",
+    "end_line_xy": [
+      [
+        7300.0,
+        -100.0
+      ],
+      [
+        7300.0,
+        100.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-127",
+        "ref": "D4/127",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 750.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-121",
+    "end": "起",
+    "end_line_xy": [
+      [
+        8300.0,
+        -100.0
+      ],
+      [
+        8300.0,
+        100.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-127",
+        "ref": "D4/127",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 750.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-121",
+    "end": "终",
+    "end_line_xy": [
+      [
+        15100.0,
+        -100.0
+      ],
+      [
+        15100.0,
+        100.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-128",
+        "ref": "D4/128",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 750.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-122",
+    "end": "起",
+    "end_line_xy": [
+      [
+        16100.0,
+        -100.0
+      ],
+      [
+        16100.0,
+        100.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-128",
+        "ref": "D4/128",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 750.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-122",
+    "end": "终",
+    "end_line_xy": [
+      [
+        22900.0,
+        -100.0
+      ],
+      [
+        22900.0,
+        100.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-129",
+        "ref": "D4/129",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 750.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-123",
+    "end": "起",
+    "end_line_xy": [
+      [
+        23900.0,
+        -100.0
+      ],
+      [
+        23900.0,
+        100.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-129",
+        "ref": "D4/129",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 750.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-123",
+    "end": "终",
+    "end_line_xy": [
+      [
+        30700.0,
+        -100.0
+      ],
+      [
+        30700.0,
+        100.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-137",
+        "ref": "D4/137",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 750.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-124",
+    "end": "起",
+    "end_line_xy": [
+      [
+        39150.0,
+        23150.0
+      ],
+      [
+        39150.0,
+        23400.0
+      ]
+    ],
+    "section_z": [
+      -750.0,
+      -50.0
+    ],
+    "status": "仅有源图候选支承",
+    "items": [
+      {
+        "id": null,
+        "ref": "42D/450",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 250.0,
+        "z_overlap_mm": null,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-124",
+    "end": "终",
+    "end_line_xy": [
+      [
+        47400.0,
+        23150.0
+      ],
+      [
+        47400.0,
+        23400.0
+      ]
+    ],
+    "section_z": [
+      -750.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-034",
+        "ref": "42D/47A",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 250.0,
+        "z_overlap_mm": 700.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-125",
+    "end": "起",
+    "end_line_xy": [
+      [
+        4000.0,
+        16300.0
+      ],
+      [
+        4000.0,
+        16500.0
+      ]
+    ],
+    "section_z": [
+      -550.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-044",
+        "ref": "42D/48A",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 500.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-125",
+    "end": "终",
+    "end_line_xy": [
+      [
+        7700.0,
+        16300.0
+      ],
+      [
+        7700.0,
+        16500.0
+      ]
+    ],
+    "section_z": [
+      -550.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-050",
+        "ref": "42D/491",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 500.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-126",
+    "end": "起",
+    "end_line_xy": [
+      [
+        39600.0,
+        11400.0
+      ],
+      [
+        39800.0,
+        11400.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-11A",
+        "ref": "D4/11A",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-126",
+    "end": "终",
+    "end_line_xy": [
+      [
+        39600.0,
+        15800.0
+      ],
+      [
+        39800.0,
+        15800.0
+      ]
+    ],
+    "section_z": [
+      -650.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-130",
+        "ref": "D4/130",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 600.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-127",
+    "end": "起",
+    "end_line_xy": [
+      [
+        100.0,
+        5400.0
+      ],
+      [
+        100.0,
+        5700.0
+      ]
+    ],
+    "section_z": [
+      -750.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-001",
+        "ref": "42D/437",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 300.0,
+        "z_overlap_mm": 650.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-127",
+    "end": "终",
+    "end_line_xy": [
+      [
+        31100.0,
+        5400.0
+      ],
+      [
+        31100.0,
+        5700.0
+      ]
+    ],
+    "section_z": [
+      -750.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-076",
+        "ref": "42D/563",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 300.0,
+        "z_overlap_mm": 650.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-128",
+    "end": "起",
+    "end_line_xy": [
+      [
+        44400.0,
+        23400.0
+      ],
+      [
+        44600.0,
+        23400.0
+      ]
+    ],
+    "section_z": [
+      -600.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-124",
+        "ref": "42D/4B6",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 500.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-128",
+    "end": "终",
+    "end_line_xy": [
+      [
+        44400.0,
+        27100.0
+      ],
+      [
+        44600.0,
+        27100.0
+      ]
+    ],
+    "section_z": [
+      -600.0,
+      -100.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-018",
+        "ref": "42D/452",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 500.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-129",
+    "end": "起",
+    "end_line_xy": [
+      [
+        49600.0,
+        2150.0
+      ],
+      [
+        49800.0,
+        2150.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "未匹配端部支承；核悬挑、梯梁或缺图",
+    "items": []
+  },
+  {
+    "id": "L-129",
+    "end": "终",
+    "end_line_xy": [
+      [
+        49600.0,
+        8000.0
+      ],
+      [
+        49800.0,
+        8000.0
+      ]
+    ],
+    "section_z": [
+      -800.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-115",
+        "ref": "D4/115",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 750.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-130",
+    "end": "起",
+    "end_line_xy": [
+      [
+        23400.0,
+        22950.0
+      ],
+      [
+        23400.0,
+        23350.0
+      ]
+    ],
+    "section_z": [
+      -700.0,
+      -50.0
+    ],
+    "status": "已建候选支承存在间隙或仅点接触",
+    "items": [
+      {
+        "id": "L-116",
+        "ref": "42D/56B",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 400.0,
+        "z_overlap_mm": -600.0,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-130",
+    "end": "终",
+    "end_line_xy": [
+      [
+        29953.73046875,
+        22950.0
+      ],
+      [
+        29953.73046875,
+        23350.0
+      ]
+    ],
+    "section_z": [
+      -700.0,
+      -50.0
+    ],
+    "status": "未匹配端部支承；核悬挑、梯梁或缺图",
+    "items": []
+  },
+  {
+    "id": "L-131",
+    "end": "起",
+    "end_line_xy": [
+      [
+        40650.0,
+        19499.99
+      ],
+      [
+        40850.0,
+        19499.99
+      ]
+    ],
+    "section_z": [
+      -550.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "B-114",
+        "ref": "D4/114",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 500.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-131",
+    "end": "终",
+    "end_line_xy": [
+      [
+        40650.0,
+        23150.0
+      ],
+      [
+        40850.0,
+        23150.0
+      ]
+    ],
+    "section_z": [
+      -550.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-124",
+        "ref": "42D/4B6",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 500.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-132",
+    "end": "起",
+    "end_line_xy": [
+      [
+        39150.0,
+        20500.0
+      ],
+      [
+        39150.0,
+        20700.0
+      ]
+    ],
+    "section_z": [
+      -450.0,
+      -50.0
+    ],
+    "status": "仅有源图候选支承",
+    "items": [
+      {
+        "id": null,
+        "ref": "42D/450",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": null,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-132",
+    "end": "终",
+    "end_line_xy": [
+      [
+        40650.0,
+        20500.0
+      ],
+      [
+        40650.0,
+        20700.0
+      ]
+    ],
+    "section_z": [
+      -450.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-131",
+        "ref": "42D/62A",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-133",
+    "end": "起",
+    "end_line_xy": [
+      [
+        7900.0,
+        17600.0
+      ],
+      [
+        7900.0,
+        17800.0
+      ]
+    ],
+    "section_z": [
+      -500.0,
+      -50.0
+    ],
+    "status": "已建候选支承存在间隙或仅点接触",
+    "items": [
+      {
+        "id": "L-050",
+        "ref": "42D/491",
+        "xy_gap_mm": 0.00999999999476131,
+        "contact_width_mm": 0,
+        "z_overlap_mm": 450.0,
+        "verified_contact": false
+      }
+    ]
+  },
+  {
+    "id": "L-133",
+    "end": "终",
+    "end_line_xy": [
+      [
+        11600.0,
+        17600.0
+      ],
+      [
+        11600.0,
+        17800.0
+      ]
+    ],
+    "section_z": [
+      -500.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-055",
+        "ref": "42D/497",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 450.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-134",
+    "end": "起",
+    "end_line_xy": [
+      [
+        10600.0,
+        12800.0
+      ],
+      [
+        10600.0,
+        13000.0
+      ]
+    ],
+    "section_z": [
+      -450.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-100",
+        "ref": "42D/53C",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 350.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-134",
+    "end": "终",
+    "end_line_xy": [
+      [
+        11600.0,
+        12800.0
+      ],
+      [
+        11600.0,
+        13000.0
+      ]
+    ],
+    "section_z": [
+      -450.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-055",
+        "ref": "42D/497",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-135",
+    "end": "起",
+    "end_line_xy": [
+      [
+        10600.0,
+        11400.0
+      ],
+      [
+        10600.0,
+        11600.0
+      ]
+    ],
+    "section_z": [
+      -450.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-100",
+        "ref": "42D/53C",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 350.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-135",
+    "end": "终",
+    "end_line_xy": [
+      [
+        11600.0,
+        11400.0
+      ],
+      [
+        11600.0,
+        11600.0
+      ]
+    ],
+    "section_z": [
+      -450.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-055",
+        "ref": "42D/497",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-136",
+    "end": "起",
+    "end_line_xy": [
+      [
+        31300.0,
+        6000.0
+      ],
+      [
+        31300.0,
+        6200.0
+      ]
+    ],
+    "section_z": [
+      -450.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-076",
+        "ref": "42D/563",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-136",
+    "end": "终",
+    "end_line_xy": [
+      [
+        33500.0,
+        6000.0
+      ],
+      [
+        33500.0,
+        6200.0
+      ]
+    ],
+    "section_z": [
+      -450.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-103",
+        "ref": "42D/647",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-137",
+    "end": "起",
+    "end_line_xy": [
+      [
+        31300.0,
+        4850.0
+      ],
+      [
+        31300.0,
+        5050.0
+      ]
+    ],
+    "section_z": [
+      -450.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-076",
+        "ref": "42D/563",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-137",
+    "end": "终",
+    "end_line_xy": [
+      [
+        33500.0,
+        4850.0
+      ],
+      [
+        33500.0,
+        5050.0
+      ]
+    ],
+    "section_z": [
+      -450.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-103",
+        "ref": "42D/647",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-138",
+    "end": "起",
+    "end_line_xy": [
+      [
+        32300.0,
+        4050.0
+      ],
+      [
+        32500.0,
+        4050.0
+      ]
+    ],
+    "section_z": [
+      -450.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-107",
+        "ref": "42D/554",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  },
+  {
+    "id": "L-138",
+    "end": "终",
+    "end_line_xy": [
+      [
+        32300.0,
+        4850.0
+      ],
+      [
+        32500.0,
+        4850.0
+      ]
+    ],
+    "section_z": [
+      -450.0,
+      -50.0
+    ],
+    "status": "已见有面积的几何接合",
+    "items": [
+      {
+        "id": "L-137",
+        "ref": "42D/64E",
+        "xy_gap_mm": 0.0,
+        "contact_width_mm": 200.0,
+        "z_overlap_mm": 400.0,
+        "verified_contact": true
+      }
+    ]
+  }
+]
