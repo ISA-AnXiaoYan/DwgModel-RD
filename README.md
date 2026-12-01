@@ -6,6 +6,8 @@
 
 ## 先看实际成果
 
+五层独立审查发现的板筋错绑、洞腔受阻、推测漏标及参照错侧，已对照冻结程序和模型实物记录了原因与复验用例。[五层独审根因记录](docs/L05-ROOT-CAUSES.md)
+
 **[五层双专业模型台](prototypes/web-showcase/l05/index.html)** 可查看结构首次实物 F0、修订 I1，以及建筑首次实物 A1 和修订 A10。建筑首次运行 A0 在选图阶段停止，保留无模型记录。核对参照、推测漏标和配筋材质归属时，请从[五层独立读回汇总](docs/L05-INDEPENDENT-REVIEW.md)选择对应版次。
 
 用 Chrome 或 Edge 打开 [B「深色模型台」](prototypes/web-showcase/index.html)，选择专业即可离线浏览仁寿县普惠型养老项目（一期）1# 楼的成果。
