@@ -1,0 +1,176 @@
+{
+  "范围": "1#楼五层。只读冻结数据；板域采用I1模型规格轮廓，与既有独立3dm复核交叉。0.01 mm只用于两项数值尾差的诊断。",
+  "模型": {
+    "F0": "structure/deliverables/L05-F0/model.3dm",
+    "I1": "structure/deliverables/L05-I1/model.3dm",
+    "A1": "architecture/runs/L05-A1/model.3dm",
+    "A10": "architecture/runs/L05-A10/model.3dm"
+  },
+  "复核": {
+    "板筋同例对照": [
+      {
+        "label": "B7B6",
+        "reinforcement_line": "B7B5",
+        "dimension": {
+          "ref": "B7B7",
+          "raw": "500"
+        },
+        "two_plate_check": {
+          "L05-P-0144-1": {
+            "text_insert_inside": true,
+            "segment_inside_mm": 0,
+            "source_record_bound": true
+          },
+          "L05-P-0168-1": {
+            "text_insert_inside": false,
+            "segment_inside_mm": 499.987,
+            "source_record_bound": false
+          }
+        }
+      },
+      {
+        "label": "B7AB",
+        "reinforcement_line": "B7AA",
+        "dimension": {
+          "ref": "B7AC",
+          "raw": "900"
+        },
+        "two_plate_check": {
+          "L05-P-0144-1": {
+            "text_insert_inside": false,
+            "segment_inside_mm": 900.0,
+            "source_record_bound": false
+          },
+          "L05-P-0168-1": {
+            "text_insert_inside": false,
+            "segment_inside_mm": 0,
+            "source_record_bound": false
+          }
+        }
+      }
+    ],
+    "洞口与墙体分配对账": {
+      "opening": "5E77/67AA",
+      "source_host": "W-5E77-67AB",
+      "overlap_assignment": {
+        "owner": "W-5E77-6584-351E",
+        "trimmed": "W-5E77-67AB",
+        "area_mm2": 539433.0000000023
+      },
+      "independent_obstructing_object": {
+        "name": "W-5E77-6584-351E",
+        "guid": "94cff7b8-4389-4282-85a8-349e1a39ec0a",
+        "volume_mm3": 323792407.99994314
+      },
+      "other_host_intersection_m3": 0.323792408
+    },
+    "门窗尺寸浮点判等": [
+      {
+        "path": "5E77/6580",
+        "source_mm": [
+          2499.999989076314,
+          1900.0
+        ],
+        "table_mm": [
+          [
+            2500.0,
+            1900.0
+          ]
+        ],
+        "exact_pair_match": false,
+        "independent_0_01_mm_pair_match": true
+      },
+      {
+        "path": "5E77/6584/3586",
+        "source_mm": [
+          2700.0000000035507,
+          2800.0
+        ],
+        "table_mm": [
+          [
+            2700.0,
+            2800.0
+          ]
+        ],
+        "exact_pair_match": false,
+        "independent_0_01_mm_pair_match": true
+      }
+    ],
+    "真实尺寸差的对照": {
+      "source": "5E77/5E7C",
+      "model_mm": [
+        1200.0,
+        600.0
+      ],
+      "label_origin": "inferred_from_other_source",
+      "table_mm": [
+        [
+          1200.0,
+          1500.0
+        ]
+      ],
+      "smallest_dimension_mismatch_mm": 900.0,
+      "retained_by_0_01mm_check": true
+    },
+    "同一冻结图签目录回放": {
+      "L05-A0": [
+        [
+          "7362",
+          "五层平面图"
+        ],
+        [
+          "C9B4",
+          "WSJ-3、4卫生间一~五层平面图"
+        ],
+        [
+          "C9BC",
+          "WSJ-5卫生间一~五层平面图"
+        ]
+      ],
+      "L05-A1": [
+        [
+          "7362",
+          "五层平面图"
+        ]
+      ]
+    },
+    "上下侧参照独审统计": {
+      "墙底_checked": 311,
+      "墙底_refs_only_opposite": 4,
+      "墙底_some_same_side_at_extremum": 286,
+      "墙底_no_same_side_in_extremum_patch": 25,
+      "墙顶_checked": 311,
+      "墙顶_refs_only_opposite": 87,
+      "墙顶_some_same_side_at_extremum": 189,
+      "墙顶_no_same_side_in_extremum_patch": 122
+    }
+  },
+  "本机工作根目录": "E:/00DWG/L05-validation-20261202",
+  "输入与规则_SHA256": {
+    "structure/runs/L05-I1/output/spec.json": "28f51b7dc42124cd69be7d4828e802394e2337378d9556781fa8803d4652acc2",
+    "review-structure/management-field-audit.json": "1748d3e5a393768b4fac5e25bab89310eb1db816fdec773d17a961c9175d8988",
+    "review-architecture/runs/revision-10/1db49cd8a286fc28/management-handoff.json": "a520ede76e6693cd1def0629b8e51bec7852244084b26e40b36409d436dc2635",
+    "architecture/runs/L05-A10/openings.json": "587d9092c946d63c856dc7d7d5394d2836724dbf785bc96f1e9e763974bf6ad1",
+    "architecture/runs/L05-A10/joins.json": "54950ce8917b6df278cdf5e4ee7861377ff0c51d4faa01c4a0bedbc0cf092f75",
+    "review-architecture/runs/revision-10/1db49cd8a286fc28/field-observations.json": "a641de1b4c6449b514d33eeb8f129429ef1d2a243dfa343b244ee1cc5c631190",
+    "architecture/input-cache/ARCH-ROOT/drawing_sheet_catalog.json": "1406c3e78ed80a85d99408d738b26ad21145b7d3e34ddf23fabf0aa5bf8c7eae",
+    "architecture/runs/L05-A0/frozen-program/recognize.py": "4fd09864d6340141bbd5894570f798680d52e375ce428b2a3095f99bf7bd55a0",
+    "architecture/runs/L05-A0/frozen-program/common.py": "20a6f226b747949203dca0b00a52f3f8293d0654607a95dd8eca6e48c9e53141",
+    "architecture/runs/L05-A1/frozen-program/recognize.py": "46303c251ad26b32fb1b550e3294ddc100f77fbea73a162f0f8a2db6df6e99d5",
+    "architecture/runs/L05-A1/frozen-program/common.py": "20a6f226b747949203dca0b00a52f3f8293d0654607a95dd8eca6e48c9e53141",
+    "review-architecture/runs/revision-10/1db49cd8a286fc28/bound-refs.json": "b3c5dd8e27c6977e79284ed4b71f0ae0cf6b3d893f1617714f708fbc913a20ae",
+    "structure/deliverables/L05-F0/model.3dm": "d93009017bc65ad8403b7838161f1ed8f480c38e3f60316fa1cb19760497026c",
+    "structure/deliverables/L05-I1/model.3dm": "21241af944160a689d65912e6ee03df11841010af701922ebdf9b1f6276012da",
+    "architecture/runs/L05-A1/model.3dm": "e71126eb61f745ab7a4df4e0bc61cb983f7034735fa96d491be03bc138a1f102",
+    "architecture/runs/L05-A10/model.3dm": "1db49cd8a286fc28ff4fbbc93f2f241bf7a118cde8f7435b670b6cd328233610",
+    "contract/validate.py": "c2e005df9cdf23bf49d33025735b19c5a71fe967691a255aaab129790f394e2f",
+    "structure/evaluation/contract_export.py": "a39694662313034dc22a241a15181f734d955372d7c4908f563255c764a86ee1",
+    "architecture/contract-adapter/adapt.py": "f9bc7066c0d87b4516426a09c668cfebe9e83cdab3370fc670724fc4c141a480",
+    "structure/runs/L05-I1/sealed/before/0034-records.py": "2e3fddf86e950c2842f9c836e8cbb492f24a8d151a0970bb1bc7e7199d771995",
+    "structure/runs/L05-I1/sealed/before/0033-plates.py": "657990ef8044713303f6401af861ebf2d048e164e910c49815650c0548b9b80a",
+    "architecture/deliveries/L05-A10/seal/before/0023-geometry_rules.py": "095fee771c62158a9d7b134ea28dce70b802bc7cddb78fd223f68847a781b748",
+    "architecture/deliveries/L05-A10/seal/before/0028-run.py": "9a5a0a995853c2a5e52f56a25c5dd797c6e0198aead4afc4c5f11ce5a227c800",
+    "architecture/deliveries/L05-A10/seal/before/0020-boundaries.py": "9a7645c226b6c99f43a9a7c2416ecad1d7d3b12132ea11518d17da777a1f3eb7",
+    "architecture/deliveries/L05-A10/seal/before/0029-scope_fields.py": "99adc6d618576cb792334fcd253ee9b14c8bea3113595ba3088b55a218ba851d"
+  }
+}
