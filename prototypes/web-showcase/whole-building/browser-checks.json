@@ -13,7 +13,9 @@
     "referenceGuid": "50219451-040b-0b09-8c41-9451d0a19d82",
     "pendingCount": "2770 个匹配对象",
     "pendingGuid": "991ce86c-94b0-041b-57f8-3eeaafa58002",
-    "pendingSource": "P01 · 13DB/18AA\n1#楼_t9.dwg · 图号 P01 · 13DB/18AA · B01"
+    "pendingSource": "P01 · 13DB/18AA\n1#楼_t9.dwg · 图号 P01 · 13DB/18AA · B01",
+    "aboveGroundOverlay": "合栋原件 6,601 个原生对象 · 视口 6,226 个 · 只读参照 58 个（显示 0） · 另列待归属 2,770 个。物理构件数待工程核定。",
+    "pendingStillUnplaced": true
   },
   "modelVersions": 26,
   "scopeChecks": [
@@ -341,7 +343,7 @@
     }
   ],
   "mobileWidth": 390,
-  "applicationFiles": 68,
+  "applicationFiles": 70,
   "externalRequests": 0,
   "browserErrors": []
 }

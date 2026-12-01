@@ -57,6 +57,16 @@ async function run(){
     await page.locator('#identity [data-cmd="show-paper"]').click();
     await page.waitForFunction(()=>document.querySelector('#paperHost .be-paper-head')?.innerText.trim());
     classification.pendingSource=await page.locator('#paperHost .be-paper-head').innerText();
+    await page.goto(home+'?list=unknown');await ready();
+    assert.equal(await page.locator('#objectMode').inputValue(),'unknown');
+    await page.locator('#uncertain').check();await ready();
+    classification.aboveGroundOverlay=await page.locator('#portableCounts').innerText();
+    await page.locator('#search').fill(classification.pendingGuid);await page.locator('#objectList button').first().click();
+    classification.pendingStillUnplaced=!(await page.locator('#identity [data-cmd="frame"]').count());
+    assert(classification.pendingStillUnplaced);
+    await page.goto(home+'?list=reference');await ready();
+    assert.equal(await page.locator('#objectMode').inputValue(),'reference');
+    assert(await page.locator('#refs').isChecked());
     await page.goto(home);await ready();
     for(const d of ['structure','architecture','all']){
       await select('#disc',d);

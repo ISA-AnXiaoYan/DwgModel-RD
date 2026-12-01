@@ -1,7 +1,7 @@
 {
   "schema": "whole-building-web-index/1",
   "buildingId": "B01",
-  "sourceIndexUpdatedAt": "2026-12-01T21:20:32.899Z",
+  "sourceIndexUpdatedAt": "2026-12-01T21:25:59.691Z",
   "sourceIndexMatched": true,
   "calls": {
     "entry": "index.html",

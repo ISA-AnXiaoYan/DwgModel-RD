@@ -1,0 +1,713 @@
+{
+  "building": "1#楼",
+  "run_folder": "B01-whole-building-20261202",
+  "experiment": "已覆盖八个单元并独立读回选定实物",
+  "engineering_acceptance": "待专业核定",
+  "repair_execution": "待批准",
+  "freeze_verification": {
+    "files": 894,
+    "source_and_contract_fingerprints": 17,
+    "expected_absences": 1,
+    "status": "PASS"
+  },
+  "federated_models": {
+    "architecture": {
+      "sha256": "16659861e41e1ece2f6e9b17a1a3bf05ad1123b73f7ba58ec51061829564dd1b",
+      "model": "architecture/assembly/releases/FINAL/1号楼_建筑整栋.3dm",
+      "objects": 4594,
+      "solids": 2933
+    },
+    "structure": {
+      "sha256": "17901e4ec6df4f8ed33198227bcc8871fdf4feaab230128db6459c72e6e6a64c",
+      "model": "structure/federation/release-02/model.3dm",
+      "objects": 2007,
+      "solids": 1617
+    }
+  },
+  "units": {
+    "architecture": {
+      "FOUNDATION": {
+        "status": "FAILED",
+        "reason": "建筑没有独立基础平面/层表项，基础实体由本批结构专项负责",
+        "first_attempt": "FDN-A0",
+        "independent_source_versions": [],
+        "source_solids": null,
+        "source_locators": null
+      },
+      "B01": {
+        "status": "PARTIAL",
+        "reason": "分层已生成并独立重开；规格、归属和上下界待核。",
+        "first_attempt": "B01-A0",
+        "independent_source_versions": [
+          {
+            "model": "architecture/runs/B01-A2/model.3dm",
+            "sha256": "886a26aa22ade21878db9515344426f64a1036bdddfc6b8ffa1e122874ac730e",
+            "run": "B01-A2",
+            "output_identity": "new_generated",
+            "rule_family": "A10",
+            "scope": [
+              "B01"
+            ],
+            "object_count": 417,
+            "build_failures": 0
+          }
+        ],
+        "source_solids": null,
+        "source_locators": null
+      },
+      "L01": {
+        "status": "PARTIAL",
+        "reason": "分层已生成并独立重开；规格、归属和上下界待核。",
+        "first_attempt": "L01-A0",
+        "independent_source_versions": [
+          {
+            "model": "architecture/runs/L01-A2/model.3dm",
+            "sha256": "4e16258736e31c22067a39ff5f81f57e4251540aad69b493aae46486f725db8a",
+            "run": "L01-A2",
+            "output_identity": "new_generated",
+            "rule_family": "A10",
+            "scope": [
+              "L01"
+            ],
+            "object_count": 880,
+            "build_failures": 0
+          }
+        ],
+        "source_solids": null,
+        "source_locators": null
+      },
+      "L02": {
+        "status": "PARTIAL",
+        "reason": "分层已生成并独立重开；规格、归属和上下界待核。保留1个失败构件。",
+        "first_attempt": "L02-A0",
+        "independent_source_versions": [
+          {
+            "model": "architecture/runs/L02-A2/model.3dm",
+            "sha256": "c74a92ef4a463995d802559f7d21a959c64a33dfab04b68728a7dbaf5f7404c0",
+            "run": "L02-A2",
+            "output_identity": "new_generated",
+            "rule_family": "A10",
+            "scope": [
+              "L02"
+            ],
+            "object_count": 865,
+            "build_failures": 1
+          }
+        ],
+        "source_solids": null,
+        "source_locators": null
+      },
+      "L03": {
+        "status": "PARTIAL",
+        "reason": "分层已生成并独立重开；规格、归属和上下界待核。保留1个失败构件。",
+        "first_attempt": "L03-A0",
+        "independent_source_versions": [
+          {
+            "model": "architecture/runs/L03-A1/model.3dm",
+            "sha256": "a38978b5906aea4cf405d75db88dd9eaad4c78ca19b4bd48fb428c5bd6f2aba0",
+            "run": "L03-A1",
+            "output_identity": "new_generated",
+            "rule_family": "A10",
+            "scope": [
+              "L03"
+            ],
+            "object_count": 862,
+            "build_failures": 1
+          }
+        ],
+        "source_solids": null,
+        "source_locators": null
+      },
+      "L04": {
+        "status": "PARTIAL",
+        "reason": "分层已生成并独立重开；规格、归属和上下界待核。",
+        "first_attempt": "L04-A0",
+        "independent_source_versions": [
+          {
+            "model": "architecture/runs/L04-A2/model.3dm",
+            "sha256": "0aac5025726379498eb835f9cee7641501731cd4408b851e98102c65ae7f3594",
+            "run": "L04-A2",
+            "output_identity": "new_generated",
+            "rule_family": "A10",
+            "scope": [
+              "L04"
+            ],
+            "object_count": 864,
+            "build_failures": 0
+          }
+        ],
+        "source_solids": null,
+        "source_locators": null
+      },
+      "L05": {
+        "status": "PARTIAL",
+        "reason": "分层已生成并独立重开；规格、归属和上下界待核。",
+        "first_attempt": "L05-A0",
+        "independent_source_versions": [
+          {
+            "model": "architecture/runs/L05-A3/model.3dm",
+            "sha256": "78b3ba0c20bcafdc072504c6efc56fd9363ecc9951cc8ae369277f7be8f685b1",
+            "run": "L05-A3",
+            "output_identity": "new_generated",
+            "rule_family": "A10",
+            "scope": [
+              "L05"
+            ],
+            "object_count": 706,
+            "build_failures": 0
+          }
+        ],
+        "source_solids": null,
+        "source_locators": null
+      },
+      "RF": {
+        "status": "FAILED",
+        "reason": "真实层参数传入 A10 后无更高层标高，屋顶主体无法建形",
+        "first_attempt": "RF-A0",
+        "independent_source_versions": [],
+        "source_solids": null,
+        "source_locators": null
+      }
+    },
+    "structure": {
+      "FOUNDATION": {
+        "status": "PARTIAL",
+        "reason": "基础专用路径，含已定位基础与基础梁，局部剖面及地下室关联待核。",
+        "first_attempt": "WB-STRUCT-FOUNDATION-first",
+        "independent_source_versions": [
+          {
+            "model": "structure/special/FOUNDATION/output/model.3dm",
+            "sha256": "dc33f40ac41750027dc3f167b792c08017d944295a453c3c29cfd5f1e1ead10d",
+            "run": "B01-WHOLE-FOUNDATION-SPECIAL-R1",
+            "output_identity": "new_generated",
+            "rule_family": "special-R1-R2-R3",
+            "scope": [
+              "FOUNDATION"
+            ],
+            "object_count": null,
+            "build_failures": null
+          }
+        ],
+        "source_solids": 32,
+        "source_locators": 14
+      },
+      "B01": {
+        "status": "PARTIAL",
+        "reason": "仅有基顶至一层的 1# 墙柱接口。负一层独立梁、板及结构面标高缺直接图据。",
+        "first_attempt": "WB-STRUCT-B01-first",
+        "independent_source_versions": [
+          {
+            "model": "structure/special/B01/output/model.3dm",
+            "sha256": "4f64db2e3506cc8d649c8d21b2f3e40101c5792c1b08c72aa9e32cc6c44f344f",
+            "run": "B01-WHOLE-B01-SPECIAL-R1",
+            "output_identity": "new_generated",
+            "rule_family": "special-R1-R2-R3",
+            "scope": [
+              "FOUNDATION",
+              "B01",
+              "L01"
+            ],
+            "object_count": null,
+            "build_failures": null
+          }
+        ],
+        "source_solids": 38,
+        "source_locators": 8
+      },
+      "L01": {
+        "status": "PARTIAL",
+        "reason": "本层梁板及上下接口已生成，缺图、推测、配筋宿主与支承继续待核。",
+        "first_attempt": "WB-STRUCT-L01-first",
+        "independent_source_versions": [
+          {
+            "model": "structure/runs/L01/first/output/model.3dm",
+            "sha256": "c6dc46d4bf428c49c6c0a0490b9d14d3dcad7ce56f07326514602fb755603415",
+            "run": "WB-STRUCT-L01-first",
+            "output_identity": "new_generated",
+            "rule_family": "GEN-F1",
+            "scope": [
+              "B01",
+              "L01",
+              "L02"
+            ],
+            "object_count": null,
+            "build_failures": null
+          }
+        ],
+        "source_solids": 309,
+        "source_locators": 89
+      },
+      "L02": {
+        "status": "PARTIAL",
+        "reason": "本层梁板及上下接口已生成，缺图、推测、配筋宿主与支承继续待核。",
+        "first_attempt": "WB-STRUCT-L02-first",
+        "independent_source_versions": [
+          {
+            "model": "structure/runs/L02/first/output/model.3dm",
+            "sha256": "9e43b569a93ad569954246d0952c52782206a82fb9ada1ed42d64cb87db0019e",
+            "run": "WB-STRUCT-L02-first",
+            "output_identity": "new_generated",
+            "rule_family": "GEN-F1",
+            "scope": [
+              "L01",
+              "L02",
+              "L03"
+            ],
+            "object_count": null,
+            "build_failures": null
+          }
+        ],
+        "source_solids": 335,
+        "source_locators": 63
+      },
+      "L03": {
+        "status": "PARTIAL",
+        "reason": "本层梁板及上下接口已生成，缺图、推测、配筋宿主与支承继续待核。",
+        "first_attempt": "WB-STRUCT-L03-first",
+        "independent_source_versions": [
+          {
+            "model": "structure/runs/L03/first/output/model.3dm",
+            "sha256": "1f9e91138d786d12297239d3e699eafa3c45719284cac7557470899abc5bbfa1",
+            "run": "WB-STRUCT-L03-first",
+            "output_identity": "new_generated",
+            "rule_family": "GEN-F1",
+            "scope": [
+              "L02",
+              "L03",
+              "L04"
+            ],
+            "object_count": null,
+            "build_failures": null
+          }
+        ],
+        "source_solids": 332,
+        "source_locators": 52
+      },
+      "L04": {
+        "status": "PARTIAL",
+        "reason": "本层梁板及上下接口已生成，缺图、推测、配筋宿主与支承继续待核。",
+        "first_attempt": "WB-STRUCT-L04-first",
+        "independent_source_versions": [
+          {
+            "model": "structure/runs/L04/first/output/model.3dm",
+            "sha256": "27768b0ea2e0bf623b09413dc528fcf808149e1cda76060b95ee1fc1218ba0f1",
+            "run": "WB-STRUCT-L04-first",
+            "output_identity": "new_generated",
+            "rule_family": "GEN-F1",
+            "scope": [
+              "L03",
+              "L04",
+              "L05"
+            ],
+            "object_count": null,
+            "build_failures": null
+          }
+        ],
+        "source_solids": 332,
+        "source_locators": 52
+      },
+      "L05": {
+        "status": "PARTIAL",
+        "reason": "本层梁板及上下接口已生成，缺图、推测、配筋宿主与支承继续待核。",
+        "first_attempt": "WB-STRUCT-L05-first",
+        "independent_source_versions": [
+          {
+            "model": "structure/runs/L05/first/output/model.3dm",
+            "sha256": "43a5754fee257993f32f81e8af31dc7165753281cef02f809a0c52beeed41a37",
+            "run": "WB-STRUCT-L05-first",
+            "output_identity": "new_generated",
+            "rule_family": "GEN-F1",
+            "scope": [
+              "L04",
+              "L05",
+              "RF"
+            ],
+            "object_count": null,
+            "build_failures": null
+          }
+        ],
+        "source_solids": 309,
+        "source_locators": 49
+      },
+      "RF": {
+        "status": "PARTIAL",
+        "reason": "真实屋面梁板和五层至屋面的墙柱。冻结整层入口缺真实更高邻层，屋面以上及通道待核。",
+        "first_attempt": "WB-STRUCT-RF-first",
+        "independent_source_versions": [
+          {
+            "model": "structure/runs/RF/boundary-modules/output/model.3dm",
+            "sha256": "82985183b12b605c11ecefe49fae8d6091c644157fa0e086364528654ccdd48c",
+            "run": "WB-STRUCT-RF-boundary-modules",
+            "output_identity": "new_generated",
+            "rule_family": "GEN-F1",
+            "scope": [
+              "L05",
+              "RF"
+            ],
+            "object_count": null,
+            "build_failures": null
+          }
+        ],
+        "source_solids": 184,
+        "source_locators": 63
+      }
+    }
+  },
+  "structure_federation": {
+    "source_objects": 2261,
+    "shared_aliases": 254,
+    "retained_solids": 1617,
+    "retained_locators": 390,
+    "gross_solid_m3": 1901.1385979111683,
+    "physical_total": null
+  },
+  "architecture_geometry_audit": {
+    "wall_breps": 2021,
+    "wall_volume_m3": 1526.6257245751126,
+    "cross_floor_overlap_m3": 0.056,
+    "ownership_pending_m3": 79.08177585045054,
+    "method": "已建宿主洞腔；按分层布尔正交集大于1mm³，不含原生门示意；图族内按原生开口完整路径去重。",
+    "levels": [
+      {
+        "unit": "B01",
+        "family": "P01",
+        "checked": 60,
+        "invaded": 2,
+        "model_sha256": "886a26aa22ade21878db9515344426f64a1036bdddfc6b8ffa1e122874ac730e"
+      },
+      {
+        "unit": "L01",
+        "family": "P02",
+        "checked": 98,
+        "invaded": 16,
+        "model_sha256": "4e16258736e31c22067a39ff5f81f57e4251540aad69b493aae46486f725db8a"
+      },
+      {
+        "unit": "L02",
+        "family": "P03",
+        "checked": 96,
+        "invaded": 17,
+        "model_sha256": "c74a92ef4a463995d802559f7d21a959c64a33dfab04b68728a7dbaf5f7404c0"
+      },
+      {
+        "unit": "L03",
+        "family": "P03",
+        "checked": 96,
+        "invaded": 17,
+        "model_sha256": "a38978b5906aea4cf405d75db88dd9eaad4c78ca19b4bd48fb428c5bd6f2aba0"
+      },
+      {
+        "unit": "L04",
+        "family": "P03",
+        "checked": 99,
+        "invaded": 18,
+        "model_sha256": "0aac5025726379498eb835f9cee7641501731cd4408b851e98102c65ae7f3594"
+      },
+      {
+        "unit": "L05",
+        "family": "P04",
+        "checked": 82,
+        "invaded": 16,
+        "model_sha256": "78b3ba0c20bcafdc072504c6efc56fd9363ecc9951cc8ae369277f7be8f685b1"
+      }
+    ],
+    "families": [
+      {
+        "family": "P01",
+        "unique_source_paths": 60,
+        "affected_source_paths": 2
+      },
+      {
+        "family": "P02",
+        "unique_source_paths": 98,
+        "affected_source_paths": 16
+      },
+      {
+        "family": "P03",
+        "unique_source_paths": 99,
+        "affected_source_paths": 18
+      },
+      {
+        "family": "P04",
+        "unique_source_paths": 82,
+        "affected_source_paths": 16
+      }
+    ],
+    "prior_five_floor_comparison": {
+      "prior_baseline": "冻结五层 L05-A10",
+      "prior_full_model_sha256": "1db49cd8a286fc28ff4fbbc93f2f241bf7a118cde8f7435b670b6cd328233610",
+      "physical_occurrences": {
+        "历史五层受阻源集合以外": 13,
+        "同一原生定义的其它放置": 57,
+        "同一P04实例复现": 16
+      },
+      "source_instance_counts": {
+        "历史五层受阻源集合以外": 7,
+        "同一原生定义的其它放置": 29,
+        "同一P04实例复现": 16
+      },
+      "limit": "同一原生定义只描述图纸来源复用；新出现的完整源位置不等于已证明的新根因。这里不用于与全部既往工程损失或缺陷比较。"
+    }
+  },
+  "architecture_field_counts": {
+    "occurrences": {
+      "opening-size": 157,
+      "roundoff": 22,
+      "房间面积取边": 176,
+      "墙底引用了另一侧结构面": 140,
+      "wall-field": 16,
+      "墙顶引用了另一侧结构面": 23
+    },
+    "source_cases": {
+      "opening-size": 93,
+      "roundoff": 14,
+      "房间面积取边": 102,
+      "墙底引用了另一侧结构面": 140,
+      "wall-field": 8,
+      "墙顶引用了另一侧结构面": 23
+    }
+  },
+  "source_sha256": {
+    "architecture/DELIVERY.json": "495b5e8df044d240d511844e023af6c36dbae43c7be963ae2288afef97b2137c",
+    "structure/DELIVERY.json": "0ffded5fbf1d9d10920192e70b159e6aa09180a26efda0ecde4f1ab85f794ee4",
+    "contract/DELIVERY.json": "69f84a8fb226f05af980f0f84e2f6375b99ca41106880a6c7b34ec938e264840",
+    "review-architecture/DELIVERY.json": "f5c5b30fbb895635df1e142597ae7ea377fa9b97313ecf4bc1af6989d7be49fa",
+    "review-structure/DELIVERY.json": "cdda68794cb45e703fa6da61ca084c514c7942ec03f7789713a7e1870cb6dac9",
+    "web/DELIVERY.json": "2241d825e2b7e36b46f3ebd20d1f73965fd7d67834c2052fb4f4bae25afa1499",
+    "management/freeze-verification.json": "4ede03719fb833d7adce021155b56ca71be994536063dad68d42a084803e675e",
+    "input/DELIVERY.json": "8fa4cf44475ffc6ea2005ce9785a826f4ab67b200b2271cbf87ac2826cb687b9",
+    "management/cross-discipline-check.json": "6b0e621132b3a3182d6319cd5396d5f48140752dc4f610103e5fef8a59bccebc",
+    "structure/federation/release-02/summary.json": "228bacf2cbd2662994c844d04c2f60837261c8e3c04f950bb659a05b50a73f3b",
+    "architecture/assembly/releases/FINAL/readback.json": "2cfe18fd443a80da1dcf1284453681f37e9f49eff6590030c15aac031f5934c2",
+    "review-architecture/geometry/DELIVERY.json": "d4e99e49dc9ecccc88888c46aefa750fe7aedfae7f37825dba94ff24ff3ebabe",
+    "review-structure/federation/release-02/independent-result.json": "13ba980e2910d92502e6e5b8512f8dbfe1a47bbdf333af8653155515459aa2df",
+    "review-architecture/fields/DELIVERY.json": "de506d0e25877a6a0723fa2a145021027584b77c351cb8e78b094f04c420fba2",
+    "review-architecture/fields/snapshots/bfadbdac78cbadba/field-coverage.json": "1d0f154667c69ab066f8844c9c9ead2bca7ac39b2c2cd6daedea50f663605da5",
+    "architecture/batch.contract.json": "3bec621bdb0953a9479f11cfa52bb39b19baa0c8cc5fa8a75058bae7f6a01eeb",
+    "structure/batch.contract.json": "3289d2df29de63873a268a48af1ccaa38311a0ce4fe3735c05a1d3091694476b",
+    "review-architecture/geometry/runs/B01/B01-A2/886a26aa22ade218/native-boolean.json": "2b40bec2220d91bf0832e96065bb961f57bc8ae20716816760cd981f7aaae09f",
+    "review-architecture/geometry/runs/L01/L01-A2/4e16258736e31c22/native-boolean.json": "5cac1c534995f7785da6cd23f0b05bca82a230db47b41c968ac18f71b53bb3dc",
+    "review-architecture/geometry/runs/L02/L02-A2/c74a92ef4a463995/native-boolean.json": "1547d8acb92e4e30948dd49db56098363c87ed5fa5ebb13c7940f76e89b30bf5",
+    "review-architecture/geometry/runs/L03/L03-A1/a38978b5906aea4c/native-boolean.json": "2c4d379ee74f9c6531994df8dd251b4c3f1a1570abc2f09695381524ef26e2b4",
+    "review-architecture/geometry/runs/L04/L04-A2/0aac502572637949/native-boolean.json": "a938d763a0be7179507b477e7ceb5e65bec62672b92da26943554049a3ad7771",
+    "review-architecture/geometry/runs/L05/L05-A3/78b3ba0c20bcafdc/native-boolean.json": "0b608fc4c54381135666709174cd1655b6e658d24af4d3423018b3a0fa2ea1a6",
+    "review-structure/readbacks/B01/specialist-R1-4f64db2e3506/unit-audit.json": "863b96a69d82302daaba5c6ef653d114bd7f03bbebdb674a3d7f0ba30c41c5bf",
+    "review-structure/readbacks/FOUNDATION/specialist-R1-dc33f40ac417/unit-audit.json": "e3e5e2dfc97eeca5a60f743903c29f45dc1b99791a182a019b7aff25ed2ebcf1",
+    "review-structure/readbacks/L01/first-c6dc46d4bf42/unit-audit.json": "7c3a274752fd283b4a9efd095736bbbfbcf0c649055267133ba32d8d7ce0b304",
+    "review-structure/readbacks/L02/first-9e43b569a93a/unit-audit.json": "db3bad9fb7f71a9fd905ab07d6e1876a9b397d013d95eaf9b0cd27454d5fe6be",
+    "review-structure/readbacks/L03/first-1f9e91138d78/unit-audit.json": "bb5049052d6e98ad0a3ec5f3aabd41ce34da87768f461fbd0518c13b3900e883",
+    "review-structure/readbacks/L04/first-27768b0ea2e0/unit-audit.json": "c3fc53e08e8b2ee4b27f6b8d8f5a54b23b49a0c308b820f644ed6bfd6926366f",
+    "review-structure/readbacks/L05/first-43a5754fee25/unit-audit.json": "be962055db996d163a3081f01c5556c1e4e25a424142f64916db8033ef4a3500",
+    "review-structure/readbacks/RF/boundary-modules-82985183b12b/unit-audit.json": "c095960e2486e23fbc70cff9402e1fd81de7def94a374f6163280dc653f8412b",
+    "review-structure/field-coverage.json": "80daa5bdf5fc75fb9f141a43d0bea72525321132de4ed48fdd66d44b716b5e45",
+    "review-architecture/cavity-source-crosswalk.json": "18272d60c86750ca6e6c7572b8eea27cccff2fb6b9bf01cfc7f9baebcddaf7f9",
+    "review-architecture/known-and-new-locations.json": "9e32e498f9620cb968f95f7f459cc9be6865b850afbce54131e0e436ec0f80f9",
+    "web/REVIEW-HANDOFF.json": "166ae6f480920dbdbf2e50e62d69a1ee07c90dd45c3e6af8955420aa6c951aa4"
+  },
+  "structural_binding_checks": {
+    "levels": [
+      {
+        "unit": "L01",
+        "model_sha256": "c6dc46d4bf428c49c6c0a0490b9d14d3dcad7ce56f07326514602fb755603415",
+        "checked": 126,
+        "classification": {
+          "PAIR_UNVERIFIED": 58,
+          "MULTI_SCOPE": 40,
+          "MISSING_HOST": 4,
+          "HOST_INTERSECTS": 23,
+          "WRONG_HOST": 1
+        },
+        "LL_wrong_source_column": 11,
+        "LL_volume_m3": 3.2079999999999846
+      },
+      {
+        "unit": "L02",
+        "model_sha256": "9e43b569a93ad569954246d0952c52782206a82fb9ada1ed42d64cb87db0019e",
+        "checked": 50,
+        "classification": {
+          "HOST_INTERSECTS": 16,
+          "MULTI_SCOPE": 28,
+          "PAIR_UNVERIFIED": 4,
+          "MISSING_HOST": 1,
+          "WRONG_HOST": 1
+        },
+        "LL_wrong_source_column": 11,
+        "LL_volume_m3": 3.37299999999999
+      },
+      {
+        "unit": "L03",
+        "model_sha256": "1f9e91138d786d12297239d3e699eafa3c45719284cac7557470899abc5bbfa1",
+        "checked": 50,
+        "classification": {
+          "HOST_INTERSECTS": 16,
+          "MULTI_SCOPE": 28,
+          "PAIR_UNVERIFIED": 4,
+          "MISSING_HOST": 1,
+          "WRONG_HOST": 1
+        },
+        "LL_wrong_source_column": 12,
+        "LL_volume_m3": 3.7029999999999776
+      },
+      {
+        "unit": "L04",
+        "model_sha256": "27768b0ea2e0bf623b09413dc528fcf808149e1cda76060b95ee1fc1218ba0f1",
+        "checked": 50,
+        "classification": {
+          "HOST_INTERSECTS": 16,
+          "MULTI_SCOPE": 28,
+          "PAIR_UNVERIFIED": 4,
+          "MISSING_HOST": 1,
+          "WRONG_HOST": 1
+        },
+        "LL_wrong_source_column": 12,
+        "LL_volume_m3": 3.7029999999999794
+      },
+      {
+        "unit": "L05",
+        "model_sha256": "43a5754fee257993f32f81e8af31dc7165753281cef02f809a0c52beeed41a37",
+        "checked": 66,
+        "classification": {
+          "HOST_INTERSECTS": 18,
+          "MULTI_SCOPE": 29,
+          "PAIR_UNVERIFIED": 17,
+          "MISSING_HOST": 1,
+          "WRONG_HOST": 1
+        },
+        "LL_wrong_source_column": 12,
+        "LL_volume_m3": 3.7029999999999776
+      },
+      {
+        "unit": "RF",
+        "model_sha256": "82985183b12b605c11ecefe49fae8d6091c644157fa0e086364528654ccdd48c",
+        "checked": 73,
+        "classification": {
+          "MULTI_SCOPE": 52,
+          "HOST_INTERSECTS": 13,
+          "MISSING_HOST": 8
+        },
+        "LL_wrong_source_column": 10,
+        "LL_volume_m3": 3.1529999999999947
+      }
+    ],
+    "source_instances_deduplicated": 365,
+    "wrong_host_by_source": 4,
+    "missing_host_by_source": 15,
+    "scope": "本批选定结构模型。含屋面，另列未可配对和作用域未定者；三、四层共图按相同源引用归并。"
+  },
+  "structure_independent_directed": {
+    "material_table_wrong_LL": 68,
+    "adjacent_family_unknown_LLk": 230,
+    "LL_classification_risk_L02_m3": 3.37299999999999,
+    "rebar_rows": {
+      "PAIR_UNVERIFIED": 87,
+      "MULTI_SCOPE": 205,
+      "MISSING_HOST": 16,
+      "HOST_INTERSECTS": 102,
+      "WRONG_HOST": 5
+    },
+    "same_sheet_rebar_rows": {
+      "PAIR_UNVERIFIED": 83,
+      "MULTI_SCOPE": 177,
+      "MISSING_HOST": 15,
+      "HOST_INTERSECTS": 86,
+      "WRONG_HOST": 4
+    },
+    "source_object_raw_text": {
+      "MATCH": 4991
+    },
+    "conditional_elevations": {
+      "areas_by_level": 105,
+      "unique_structural_zones": 83,
+      "independent_structural_sheet_families": 4,
+      "independent_architectural_sheet_families": 3,
+      "conditionally_50mm_high_count": 139,
+      "architectural_use": "H-0.100&结 标记中心与填充重合，仅作条件标高/作用域复核。"
+    },
+    "floor_cut_outcomes": {
+      "unit_contours": 135,
+      "unique_printed_contours": 108,
+      "sheet_families": 5,
+      "measured_floor_count": 6,
+      "positive_slab_intrusions": 0,
+      "max_area_mm2": 0.0,
+      "unknowns": "只检查已有楼板切片和源闭合孔。B01 无层板，未承诺井道穿越多个标高的整个净空。67AA 建筑宿主/邻墙洞腔另见建筑独审。"
+    },
+    "parameter_check": {
+      "total_model_parameter_fields": {
+        "total": 18483,
+        "has_value": 17299,
+        "explicit_status": 3647,
+        "has_basis": 18413,
+        "has_refs": 17783
+      },
+      "known_implicit_host_or_parameter": 1211,
+      "with_explicit_inferred_status": 0,
+      "family_instance_rules": {
+        "组合字段含推测宿主": 460,
+        "原位筋空间归属": 314,
+        "跨段或同型转移": 236,
+        "板筋文字点归属": 201
+      }
+    }
+  },
+  "combined_release": {
+    "architecture_producer_assembly_readback": {
+      "pid": 72672,
+      "passed": true,
+      "model_sha256": "16659861e41e1ece2f6e9b17a1a3bf05ad1123b73f7ba58ec51061829564dd1b",
+      "unit_system": "Millimeters",
+      "model_tolerance_mm": 0.01,
+      "objects": 4594,
+      "solids": 2933,
+      "compared_document_strings": 387,
+      "unexpected_guids": [],
+      "errors": []
+    },
+    "structural_aliases": 254,
+    "cross_professional_pointer_checks": {
+      "count": 25,
+      "failures": 0
+    },
+    "cross_professional_model_references": {
+      "count": 12,
+      "all_current": true,
+      "file_hashes_match": true
+    },
+    "contract_state": "BOTH_FORMAL_PACKAGES_VERIFIED_WITH_ENGINEERING_LIMITS",
+    "web_state": "DELIVERED_WITH_SCOPE_LIMITS",
+    "arch_audit_state": "独立复盘完成，保留缺项与待核",
+    "structure_audit_state": "DELIVERED_PARTIAL_ENGINEERING_OPEN",
+    "final_web_packages": {
+      "architecture": {
+        "actual": "16659861e41e1ece2f6e9b17a1a3bf05ad1123b73f7ba58ec51061829564dd1b"
+      },
+      "structure": {
+        "actual": "17901e4ec6df4f8ed33198227bcc8871fdf4feaab230128db6459c72e6e6a64c"
+      }
+    },
+    "supplementary_review_signoff": {
+      "state": "BOTH_FORMAL_REVIEW_RECEIPTS_VERIFIED_ENGINEERING_OPEN",
+      "base_web_sha256": "2241d825e2b7e36b46f3ebd20d1f73965fd7d67834c2052fb4f4bae25afa1499",
+      "reviews": {
+        "architecture": {
+          "receipt_sha256": "f5c5b30fbb895635df1e142597ae7ea377fa9b97313ecf4bc1af6989d7be49fa",
+          "model_sha256": "16659861e41e1ece2f6e9b17a1a3bf05ad1123b73f7ba58ec51061829564dd1b",
+          "status": "独立复盘完成，保留缺项与待核",
+          "engineering_disposition": {
+            "engineering_acceptance": "PENDING",
+            "engineering_approval": "PENDING"
+          }
+        },
+        "structure": {
+          "receipt_sha256": "cdda68794cb45e703fa6da61ca084c514c7942ec03f7789713a7e1870cb6dac9",
+          "model_sha256": "17901e4ec6df4f8ed33198227bcc8871fdf4feaab230128db6459c72e6e6a64c",
+          "status": "DELIVERED_PARTIAL_ENGINEERING_OPEN",
+          "engineering_disposition": {
+            "quantity_or_physical_approval": false,
+            "professional_engineer_signature": "UNKNOWN"
+          }
+        }
+      }
+    }
+  }
+}

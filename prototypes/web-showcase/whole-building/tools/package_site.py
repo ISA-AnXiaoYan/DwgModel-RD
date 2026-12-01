@@ -53,9 +53,21 @@ def checked_payload(raw):
 
 
 def exact(text, old, new):
-    if text.count(old)!=1:
-        raise ValueError("Web UI changed. Check the adapter for "+old[:90])
-    return text.replace(old,new)
+    if text.count(old)==1:
+        return text.replace(old,new)
+    # Final handoffs may be pretty-printed. Preserve the original file everywhere
+    # except the single verified insertion point, including other string literals.
+    tokens=re.findall(r'''"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|[\w$]+|[^\s]''',old)
+    pieces=[]
+    for i,token in enumerate(tokens):
+        if i and token==')' and tokens[i-1] not in ('(',',',';'):
+            pieces.append(r',?\s*')
+        pieces.append(re.escape(token))
+    pattern=re.compile(r'\s*'.join(pieces))
+    matches=list(pattern.finditer(text))
+    if len(matches)!=1:raise ValueError("Web UI changed. Check the adapter for "+old[:90])
+    hit=matches[0]
+    return text[:hit.start()]+new+text[hit.end():]
 
 
 def producer_selections(project,catalog):
@@ -149,7 +161,9 @@ def package(source,target,check_final):
         for file in (source/"data/scope-evidence").glob("*.json"):
             save(target/file.relative_to(source),file.read_bytes())
     for f in ("building-data.js","scene.js","model-io.js","whole-evidence.css","building.css"):
-        save(target/f,inside(source,f).read_bytes())
+        raw=inside(source,f).read_bytes()
+        if f=="building.css":raw=raw.rstrip(b"\r\n")+b"\n"
+        save(target/f,raw)
     html=inside(source,"index.html").read_text(encoding="utf-8")
     html=exact(html,'<script defer src="building-data.js">','<script defer src="data/drawings-map.js"></script><script defer src="offline-media.js"></script><script defer src="building-data.js">')
     html=exact(html,"<nav><button type=", '<nav><a class="portable-entry" href="../index.html">成果主页</a><a class="portable-entry" href="review.html">独立审查</a><button type=')
@@ -209,7 +223,7 @@ def package(source,target,check_final):
     };''')
     ev=inside(source,"whole-evidence.js").read_text(encoding="utf-8")
     ev=exact(ev,'img.setAttribute("href",local(asset.image));','''window.B01Media.image(asset.image).then(url=>img.setAttribute("href",url)).catch(error=>{zone.textContent="图纸加载失败："+error.message;});''')
-    save(target/"index.html",html);save(target/"building.js",js);save(target/"whole-evidence.js",ev)
+    save(target/"index.html",html.rstrip()+"\n");save(target/"building.js",js.rstrip()+"\n");save(target/"whole-evidence.js",ev)
     coverage={}
     for d,c in catalog.items():
         owners={m['ownerUnit'] for m in c.get("models",[]) if m.get("current") is not False and not m.get("superseded") and m.get("classification") not in ("reference","legacy_reference") and m.get("identity")!="legacy_reference" and not m.get("referenceOnly") and m.get("ownerUnit") and (m.get("counts",{}).get("solids",0)+m.get("counts",{}).get("openMeshes",0)>0)}

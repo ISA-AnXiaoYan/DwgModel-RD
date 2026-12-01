@@ -63,7 +63,7 @@ class ReportText(HTMLParser):
 def build(project):
     data=load(HERE/"data/index.json")
     models={m['sha256']:m for m in data['models']}
-    rows=[];cases=[];sources={};reports=[]
+    rows=[];cases=[];sources={};reports=[];conclusions=[]
     def source(path):
         raw=path.read_bytes();sources[path.relative_to(project).as_posix()]=hashlib.sha256(raw).hexdigest()
         return json.loads(raw.decode("utf-8-sig"))
@@ -100,20 +100,19 @@ def build(project):
                 hosts=s.get('hosts') or []
                 actions=[viewer(m,'定位挂载板 '+o,o) for o in hosts]+[viewer(m,'定位布筋线经过的板 '+o,o) for o in targets if o not in hosts]
                 cases.append(("五层 · 板筋 "+s['ref'],f"原文 {s.get('raw','')}。"+("模型挂到 "+'、'.join(hosts)+"。" if hosts else "模型没有挂载板。")+f"独立比对布筋线 {s.get('line_ref','')}，相交范围为 {cuts}。尺寸 {s.get('dimension_ref','')} 标注 {s.get('dimension_raw','')} mm。","　".join(actions)))
-    for f in (project/'review-architecture/STATUS.json',):
-        if not f.exists(): continue
-        r=source(f)
-        for unit,versions in r.get('units',{}).items():
-            for v in versions:
-                m=models.get(v.get('model_sha256'))
-                if v.get('model_sha256') and not m: continue
-                detail=v.get('checked') or v.get('phase') or "待核"
-                if v.get('objects') is not None: detail+='，'+str(v['objects'])+' 个原生对象'
-                rows.append((unit,'建筑',viewer(m,v['run']) if m else esc(v['run']),detail,v.get('model_sha256') or '无模型'))
-    f=project/'review-structure/STATUS.json'
-    if f.exists():
-        for unit,version,status in source(f).get('no_model_receipts',[]):
-            rows.append((unit,'结构',esc(version),f"无模型；首跑／过程回执记为 {status}。","无模型"))
+    arch_folder=project/'review-architecture'
+    for f in sorted((arch_folder/'run-receipts').glob('*.json')):
+        receipt=source(f); native=receipt.get('model_sha256')
+        m=models.get(native)
+        if native and not m:continue
+        if not receipt.get('run_id') or not receipt.get('unit'):continue
+        if m:detail=("实物已独立重开" if receipt.get("independent_geometry") else "尚无独立几何读回")+'，'+str(m['counts']['objects'])+' 个原生对象'
+        else:detail="未产出模型；独立核对的过程状态为 "+str(receipt.get("producer_status","未知"))
+        rows.append((receipt['unit'],'建筑',viewer(m,receipt['run_id']) if m else esc(receipt['run_id']),detail,native or '无模型'))
+    for f in sorted((project/'review-structure/no-model').glob('*/*/facts.json')):
+        failure=source(f)
+        if failure.get('model_present') is False:
+            rows.append((failure['unit'],'结构',esc(failure['attempt']),f"无模型；独立核对的运行回执记为 {failure['outcome']}。","无模型"))
     f=project/'review-architecture/standard-storeys.json'
     if f.exists():
         for group,family in source(f).get('evidence',{}).items():
@@ -139,14 +138,24 @@ def build(project):
                 viewer(m,'定位洞口 '+found['opening_id'],found['opening_id'])+'　'+viewer(m,'定位相交墙 '+h['name'],h['guid'])))
     for discipline,label in NAMES.items():
         folder=project/('review-'+discipline)
-        if (folder/'DELIVERY.json').is_file():source(folder/'DELIVERY.json')
+        if (folder/'DELIVERY.json').is_file():
+            delivery=source(folder/'DELIVERY.json')
+            if discipline=='structure':
+                finding=delivery.get('findings',{});instances=finding.get('steel_host_counts',{});unique=finding.get('steel_unique_source_counts',{})
+                if 'WRONG_HOST' in instances and 'WRONG_HOST' in unique:
+                    conclusions.append('结构独审在 '+str(instances['WRONG_HOST'])+' 次板筋楼层实例中确认错绑，涉及 '+str(unique['WRONG_HOST'])+' 个不同来源；另有 '+str(instances['MISSING_HOST'])+' 次漏绑，涉及 '+str(unique['MISSING_HOST'])+' 个不同来源。'+str(finding['LL_wrong_basis'])+' 件 LL 连梁的材料引用列有误，来自 '+str(len(finding['LL_families']))+' 个梁图族。工程师签认待完成。')
         primary=next((folder/name for name in ('REPORT.html','index.html','review.html','preview.html') if (folder/name).is_file()),None)
+        if discipline=='structure' and not primary and (folder/'DELIVERY.json').is_file() and conclusions:
+            route='review-structure.html'
+            text=''.join('<p>'+esc(c)+'</p>' for c in conclusions)
+            (HERE/route).write_text('<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>结构独审交付摘要</title><link rel="stylesheet" href="review.css"></head><body><header><nav><a href="review.html">返回独立审查</a><a href="index.html?discipline=structure">查看结构模型</a></nav></header><main><h1>结构独审交付摘要</h1>'+text+'<p>本页根据审查方正式 DELIVERY.json 整理。逐单元读回及失败记录可在<a href="review.html">总表</a>查看。</p><p><a href="review.html#rebar-b7b6">核对 B7B6 的挂载与相邻板</a></p><footer>交付记录 SHA-256 '+sources[(folder/'DELIVERY.json').relative_to(project).as_posix()]+'</footer></main></body></html>',encoding='utf8')
+            reports.append('<a href="'+route+'">结构独审交付摘要</a>')
         for source_doc,name,suffix in ((primary,'独立审查原文',''),(folder/'review-priorities.html','审查优先项','-priorities')):
             if not source_doc or not source_doc.is_file():continue
             raw=source_doc.read_bytes()
             sources[source_doc.relative_to(project).as_posix()]=hashlib.sha256(raw).hexdigest()
             parser=ReportText([m for m in models.values() if m['discipline']==discipline])
-            parser.feed(raw.decode('utf-8-sig'));parser.close()
+            parser.feed(source_doc.read_text(encoding='utf-8-sig'));parser.close()
             route='review-'+discipline+suffix+'.html'
             (HERE/route).write_text('<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+label+name+'</title><link rel="stylesheet" href="review.css"></head><body><header><nav><a href="review.html">返回整栋独立审查</a><a href="index.html">整栋模型</a></nav></header><main>'+''.join(parser.parts)+'<footer>核查原文指纹 '+hashlib.sha256(raw).hexdigest()+'</footer></main></body></html>',encoding='utf8')
             reports.append('<a href="'+route+'">'+label+name+('（阶段版）' if source_doc.name=='preview.html' else '')+'</a>')
@@ -157,7 +166,7 @@ def build(project):
              "二层 · 窗洞与邻墙":"opening-l02","三层 · 窗洞与邻墙":"opening-l03","四层 · 窗洞与邻墙":"opening-l04","五层 · 窗洞与邻墙":"opening-l05"}
     findings=''.join('<section id="'+esc(anchors.get(title,'case-'+str(i+1)))+'"><h3>'+esc(title)+'</h3><p>'+esc(detail)+'</p><p>'+href+'</p></section>' for i,(title,detail,href) in enumerate(cases))
     doc='''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>1# 楼整栋独立审查</title><link rel="stylesheet" href="review.css"></head><body><header><nav><a href="index.html">返回整栋模型台</a><a href="../index.html">成果主页</a></nav></header><main><p class="eyebrow">1# 楼 / 整栋实验</p><h1>独立审查</h1><p>逐版按模型指纹对应独立重开与无模型回执。实物重开和字段复查不代表工程师已签认。</p><h2>可定位的检查</h2>'''+(findings or '<p>待匹配独立核查实例。</p>')+'''<h2>已登记的读回与失败记录</h2><div class="scroll"><table><thead><tr><th>范围</th><th>专业</th><th>运行／版次</th><th>独立核对</th><th>模型指纹前缀</th></tr></thead><tbody>'''+table+'''</tbody></table></div><footer>如需与既有五层试点对照，可打开<a href="../l05/review.html">五层独立核查页</a>。该页使用单独的模型版本。</footer></main></body></html>'''
-    doc=doc.replace('<h2>可定位的检查</h2>','<nav class="links">'+'　'.join(reports)+'</nav><h2>可定位的检查</h2>')
+    doc=doc.replace('<h2>可定位的检查</h2>','<nav class="links">'+'　'.join(reports)+'</nav>'+''.join('<p>'+esc(x)+'</p>' for x in conclusions)+'<h2>可定位的检查</h2>')
     (HERE/'review.html').write_text(doc,encoding='utf8')
     (HERE/'review-sources.json').write_text(json.dumps({"rows":len(rows),"linkedCases":len(cases),"sourceSha256":sources,"engineeringAcceptance":False},ensure_ascii=False,indent=2)+'\n',encoding='utf8')
     print(len(rows),"receipt rows,",len(cases),"review cases")

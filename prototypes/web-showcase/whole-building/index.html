@@ -1,41 +1,164 @@
 <!doctype html>
 <html lang="zh-CN">
-<head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="dark"><meta name="theme-color" content="#171d1a"><link rel="icon" href="data:,">
-  <title>1# 楼整栋实验 · 建筑图集</title>
-  <link rel="stylesheet" href="building.css"><link rel="stylesheet" href="whole-evidence.css">
-  <script defer src="data/scope-evidence.js"></script><script defer src="data/structure.js"></script><script defer src="data/architecture.js"></script>
-  <script defer src="data/drawings-map.js"></script><script defer src="offline-media.js"></script><script defer src="building-data.js"></script><script defer src="model-io.js"></script><script defer src="scene.js"></script><script defer src="whole-evidence.js"></script>
-  <script defer src="building.js"></script>
-<link rel="stylesheet" href="portable.css"></head>
-<body>
-<header class="mast"><div class="brand"><span class="logo" aria-hidden="true">▰</span><strong>建筑图集<small>MODEL ATLAS</small></strong></div><span class="project">仁寿县普惠型养老项目（一期）</span><nav><a class="portable-entry" href="../index.html">成果主页</a><a class="portable-entry" href="review.html">独立审查</a><button type="button" data-cmd="history">历史基线</button><button type="button" data-cmd="provenance">版本与指纹</button></nav></header>
-<main>
-<section class="hero"><div><p class="crumb"><i></i>1# 楼 <b>/</b> 整栋实验</p><h1>整栋成果阅览</h1></div><div id="metrics" aria-label="整栋真实几何覆盖"></div></section>
-<section class="frame" id="workspace">
- <div class="filters"><div class="selects"><label>专业<select id="disc"><option value="all">建筑与结构</option><option value="architecture">建筑</option><option value="structure">结构</option></select></label><label>范围<select id="scope"></select></label><label>版次<select id="version"></select></label></div>
- <nav class="tabs" aria-label="阅览工具"><button data-cmd="coverage" aria-controls="rail">范围台账</button><button data-cmd="layers" aria-controls="rail">图层与对象</button><button data-cmd="issues" aria-controls="inspector">缺项与证据</button><button data-cmd="paper" aria-controls="paper">图模对照</button></nav></div>
- <div id="coverageNotice" role="status"></div>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#171d1a" />
+    <link rel="icon" href="data:," />
+    <title>1# 楼整栋实验 · 建筑图集</title>
+    <link rel="stylesheet" href="building.css" />
+    <link rel="stylesheet" href="whole-evidence.css" />
+    <script defer src="data/scope-evidence.js"></script>
+    <script defer src="data/structure.js"></script>
+    <script defer src="data/architecture.js"></script>
+    <script defer src="data/drawings-map.js"></script><script defer src="offline-media.js"></script><script defer src="building-data.js"></script>
+    <script defer src="model-io.js"></script>
+    <script defer src="scene.js"></script>
+    <script defer src="whole-evidence.js"></script>
+    <script defer src="building.js"></script>
+  <link rel="stylesheet" href="portable.css"></head>
+  <body>
+    <header class="mast">
+      <div class="brand">
+        <span class="logo" aria-hidden="true">▰</span
+        ><strong>建筑图集<small>MODEL ATLAS</small></strong>
+      </div>
+      <span class="project">仁寿县普惠型养老项目（一期）</span>
+      <nav><a class="portable-entry" href="../index.html">成果主页</a><a class="portable-entry" href="review.html">独立审查</a><button type="button" data-cmd="history">历史基线</button
+        ><button type="button" data-cmd="provenance">版本与指纹</button>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <div>
+          <p class="crumb"><i></i>1# 楼 <b>/</b> 整栋实验</p>
+          <h1>整栋成果阅览</h1>
+        </div>
+        <div id="metrics" aria-label="整栋真实几何覆盖"></div>
+      </section>
+      <section class="frame" id="workspace">
+        <div class="filters">
+          <div class="selects">
+            <label
+              >专业<select id="disc">
+                <option value="all">建筑与结构</option>
+                <option value="architecture">建筑</option>
+                <option value="structure">结构</option>
+              </select></label
+            ><label>范围<select id="scope"></select></label
+            ><label>版次<select id="version"></select></label>
+          </div>
+          <nav class="tabs" aria-label="阅览工具">
+            <button data-cmd="coverage" aria-controls="rail">范围台账</button
+            ><button data-cmd="layers" aria-controls="rail">图层与对象</button
+            ><button data-cmd="issues" aria-controls="inspector">
+              缺项与证据</button
+            ><button data-cmd="paper" aria-controls="paper">图模对照</button>
+          </nav>
+        </div>
+        <div id="coverageNotice" role="status"></div>
  <div class="portable-counts"><span id="portableCounts" role="status"></span>
  <button type="button" data-cmd="only-references">查看只读参照</button>
  <button type="button" data-cmd="portable-unknown">查看待归属记录</button></div>
- <div class="layout">
- <aside id="rail"><div class="paneHead"><h2 id="railTitle">范围台账</h2><button class="x" data-cmd="close-rail" aria-label="收起侧栏">×</button></div>
-   <div id="coverageMode"><div id="floorMatrix"></div><button class="cross" data-cmd="interfaces">跨层接口 <span id="interfaceCount"></span></button><div id="unitInfo"></div></div>
-   <div id="layersMode" hidden><label id="referenceLabel" class="check"><input id="refs" type="checkbox">显示只读参照</label><label class="check"><input id="uncertain" type="checkbox">叠加地上待归属对象</label><div id="layers"></div><label class="search"><span>查找对象</span><select id="objectMode" aria-label="对象清单范围"><option value="scene">视口对象</option><option value="unknown">另列待归属记录</option><option value="reference">只读参照</option></select><input id="search" type="search" placeholder="编号、GUID、原文或图层"></label><p id="matches" class="muted"></p><div id="objectList"></div></div>
- </aside>
- <div class="views"><section class="stage" aria-label="建筑结构联合三维视口"><div id="canvasSlot"></div>
-   <div class="stage-corner"><span id="viewScope">整栋</span><code>mm</code></div>
-   <div id="empty" role="status"><span class="empty-icon" aria-hidden="true">▱</span><h2 id="emptyTitle">正在读取整栋索引</h2><p id="emptyText"></p></div>
-   <div class="camera" id="camera" hidden><button data-cmd="reset">轴测复位</button><button data-cmd="plan">俯视</button><i></i><button data-cmd="minus" aria-label="缩小模型">−</button><output id="zoom">100%</output><button data-cmd="plus" aria-label="放大模型">＋</button></div>
- </section><section class="paper" id="paper" hidden><div class="paneHead"><h2>原图与定位</h2><button class="x" data-cmd="paper" aria-label="收起图纸">×</button></div><div id="paperHost"></div></section></div>
- <aside id="inspector" hidden><div class="paneHead"><h2 id="detailTitle">构件属性</h2><button class="x" data-cmd="clear" aria-label="收起详情">×</button></div><div id="detailNav"></div><div id="identity"></div><div id="detailHost"></div></aside>
- </div>
- <footer><span id="viewStatus" role="status"></span><span id="viewStats"></span><small>拖动旋转　·　Shift 平移　·　滚轮缩放</small></footer>
-</section>
-<div class="under"><button data-cmd="counts">查看计数与归属</button><a href="data/index.json" target="_blank" rel="noopener">数据索引</a><button data-cmd="refresh">重新读取本地交付</button></div>
-</main>
-<dialog id="modal"><form method="dialog"><h2 id="modalTitle"></h2><button class="x" aria-label="关闭">×</button></form><div id="modalBody"></div></dialog>
-<noscript>请在启用 JavaScript 的浏览器中打开此页。</noscript>
-</body></html>
+        <div class="layout">
+          <aside id="rail">
+            <div class="paneHead">
+              <h2 id="railTitle">范围台账</h2>
+              <button class="x" data-cmd="close-rail" aria-label="收起侧栏">
+                ×
+              </button>
+            </div>
+            <div id="coverageMode">
+              <div id="floorMatrix"></div>
+              <button class="cross" data-cmd="interfaces">
+                跨层接口 <span id="interfaceCount"></span>
+              </button>
+              <div id="unitInfo"></div>
+            </div>
+            <div id="layersMode" hidden>
+              <label id="referenceLabel" class="check"
+                ><input id="refs" type="checkbox" />显示只读参照</label
+              ><label class="check"
+                ><input
+                  id="uncertain"
+                  type="checkbox"
+                />叠加地上待归属对象</label
+              >
+              <div id="layers"></div>
+              <label class="search"
+                ><span>查找对象</span
+                ><select id="objectMode" aria-label="对象清单范围">
+                  <option value="scene">视口对象</option>
+                  <option value="unknown">另列待归属记录</option><option value="reference">只读参照</option></select
+                ><input
+                  id="search"
+                  type="search"
+                  placeholder="编号、GUID、原文或图层"
+              /></label>
+              <p id="matches" class="muted"></p>
+              <div id="objectList"></div>
+            </div>
+          </aside>
+          <div class="views">
+            <section class="stage" aria-label="建筑结构联合三维视口">
+              <div id="canvasSlot"></div>
+              <div class="stage-corner">
+                <span id="viewScope">整栋</span><code>mm</code>
+              </div>
+              <div id="empty" role="status">
+                <span class="empty-icon" aria-hidden="true">▱</span>
+                <h2 id="emptyTitle">正在读取整栋索引</h2>
+                <p id="emptyText"></p>
+              </div>
+              <div class="camera" id="camera" hidden>
+                <button data-cmd="reset">轴测复位</button
+                ><button data-cmd="plan">俯视</button><i></i
+                ><button data-cmd="minus" aria-label="缩小模型">−</button
+                ><output id="zoom">100%</output
+                ><button data-cmd="plus" aria-label="放大模型">＋</button>
+              </div>
+            </section>
+            <section class="paper" id="paper" hidden>
+              <div class="paneHead">
+                <h2>原图与定位</h2>
+                <button class="x" data-cmd="paper" aria-label="收起图纸">
+                  ×
+                </button>
+              </div>
+              <div id="paperHost"></div>
+            </section>
+          </div>
+          <aside id="inspector" hidden>
+            <div class="paneHead">
+              <h2 id="detailTitle">构件属性</h2>
+              <button class="x" data-cmd="clear" aria-label="收起详情">
+                ×
+              </button>
+            </div>
+            <div id="detailNav"></div>
+            <div id="identity"></div>
+            <div id="detailHost"></div>
+          </aside>
+        </div>
+        <footer>
+          <span id="viewStatus" role="status"></span><span id="viewStats"></span
+          ><small>拖动旋转　·　Shift 平移　·　滚轮缩放</small>
+        </footer>
+      </section>
+      <div class="under">
+        <button data-cmd="counts">查看计数与归属</button
+        ><a href="data/index.json" target="_blank" rel="noopener">数据索引</a
+        ><button data-cmd="refresh">重新读取本地交付</button>
+      </div>
+    </main>
+    <dialog id="modal">
+      <form method="dialog">
+        <h2 id="modalTitle"></h2>
+        <button class="x" aria-label="关闭">×</button>
+      </form>
+      <div id="modalBody"></div>
+    </dialog>
+    <noscript>请在启用 JavaScript 的浏览器中打开此页。</noscript>
+  </body>
+</html>
