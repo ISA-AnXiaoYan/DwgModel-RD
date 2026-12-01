@@ -1,0 +1,15 @@
+{
+  "source_unchanged": true,
+  "dxf_reopens": true,
+  "dxf_audit_errors": 0,
+  "dxf_audit_fixes": 0,
+  "proxy_entities": 0,
+  "cad_ui_or_api_used_after_stop": false,
+  "cad_open_test": "未执行",
+  "preview_files": [
+    "P02_二维部分恢复_缺项分布.png",
+    "P02_二维部分恢复_预览.png",
+    "P02_墙门窗局部.png"
+  ],
+  "complete_recovery": false
+}

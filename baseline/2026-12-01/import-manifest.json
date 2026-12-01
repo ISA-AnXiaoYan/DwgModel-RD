@@ -1,0 +1,583 @@
+{
+  "date": "2026-12-01",
+  "timezone": "Asia/Shanghai",
+  "scope": "archival_snapshot_only",
+  "files": [
+    {
+      "repository_path": "baseline/2026-12-01/code/rhino-pilot/implementation/floor1/beam_map.py",
+      "source_relative_path": "rhino-pilot/implementation/floor1/beam_map.py",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\implementation\\floor1\\beam_map.py",
+      "sha256": "82333537426b0fac563dc7e7c66fa2d3427e104040e33fe823e0818740e6f285",
+      "bytes": 6515,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/rhino-pilot/implementation/floor1/data.py",
+      "source_relative_path": "rhino-pilot/implementation/floor1/data.py",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\implementation\\floor1\\data.py",
+      "sha256": "0651713af5ee94e2d8a46b060dae348b3e9c654e4b2fc395fad829d00110bafa",
+      "bytes": 1736,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/rhino-pilot/implementation/floor1/figures.py",
+      "source_relative_path": "rhino-pilot/implementation/floor1/figures.py",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\implementation\\floor1\\figures.py",
+      "sha256": "c2312818148b064a03b62ffe8ac84c27fade62236314778504f6bbd6b1715d7c",
+      "bytes": 8475,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/rhino-pilot/implementation/floor1/finalize_spec.py",
+      "source_relative_path": "rhino-pilot/implementation/floor1/finalize_spec.py",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\implementation\\floor1\\finalize_spec.py",
+      "sha256": "1032856274027b696f81d3d7ea2e9a938d3a3de8d41bd16a494e782380b9b2df",
+      "bytes": 11265,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/rhino-pilot/implementation/floor1/geo.py",
+      "source_relative_path": "rhino-pilot/implementation/floor1/geo.py",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\implementation\\floor1\\geo.py",
+      "sha256": "fcd040d4ffc06eded23ef6c1c1f9e53c6e8a1bb6d1d6ffd1f39c7d3f1457786e",
+      "bytes": 2970,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/rhino-pilot/implementation/floor1/make.py",
+      "source_relative_path": "rhino-pilot/implementation/floor1/make.py",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\implementation\\floor1\\make.py",
+      "sha256": "bb58e204cb72dea17e32b5f025718918a6847e96d5e8baf9c0a2ac72cbe27560",
+      "bytes": 17130,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/rhino-pilot/implementation/floor1/model.py",
+      "source_relative_path": "rhino-pilot/implementation/floor1/model.py",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\implementation\\floor1\\model.py",
+      "sha256": "901b06ee29200e8d80cb89afcad5120601e8c23aee6eb6393e2eaef8d847e424",
+      "bytes": 7259,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/rhino-pilot/implementation/floor1/package.py",
+      "source_relative_path": "rhino-pilot/implementation/floor1/package.py",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\implementation\\floor1\\package.py",
+      "sha256": "f4cfefe5ae7023e3b2465cda156ba9fb6b4de66a31d38c03a63d67f294316d33",
+      "bytes": 20525,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/rhino-pilot/implementation/floor1/run-rhino.ps1",
+      "source_relative_path": "rhino-pilot/implementation/floor1/run-rhino.ps1",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\implementation\\floor1\\run-rhino.ps1",
+      "sha256": "b1eaf471d2a0892569e250ae745ac1ff896f4feba9160fff2bc7b4ed404a82da",
+      "bytes": 814,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/rhino-pilot/implementation/floor1/verify_rhino.py",
+      "source_relative_path": "rhino-pilot/implementation/floor1/verify_rhino.py",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\implementation\\floor1\\verify_rhino.py",
+      "sha256": "646590f190fbc387d088dc4fc8d7bff1d7032ffe7642599ba9831ab9e563ce74",
+      "bytes": 6494,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/rhino-pilot/implementation/native-reader/invoke.ps1",
+      "source_relative_path": "rhino-pilot/implementation/native-reader/invoke.ps1",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\implementation\\native-reader\\invoke.ps1",
+      "sha256": "f27a764cab49a99440ddf8ac8d816112205c44c79a216264cfecb7e178bbf025",
+      "bytes": 2162,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/rhino-pilot/implementation/native-reader/Pilot.csproj",
+      "source_relative_path": "rhino-pilot/implementation/native-reader/Pilot.csproj",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\implementation\\native-reader\\Pilot.csproj",
+      "sha256": "2f4f68bc44a3ced6111b65afcff849f64ee4e4f64adef00c446bbd3cbff1e741",
+      "bytes": 506,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/rhino-pilot/implementation/native-reader/PlotPilot.cs",
+      "source_relative_path": "rhino-pilot/implementation/native-reader/PlotPilot.cs",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\implementation\\native-reader\\PlotPilot.cs",
+      "sha256": "f005b6997cfd4bcc1d1bc2bf243ddfbce817bda8174942e61321f00944299be3",
+      "bytes": 3630,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/rhino-pilot/implementation/native-reader/Reader.cs",
+      "source_relative_path": "rhino-pilot/implementation/native-reader/Reader.cs",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\implementation\\native-reader\\Reader.cs",
+      "sha256": "553025134e7604292fad586df99d0cb5176ea10b9e36932ed9467bed26e6e2f5",
+      "bytes": 7772,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/rhino-pilot/implementation/p1/build_rhino.py",
+      "source_relative_path": "rhino-pilot/implementation/p1/build_rhino.py",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\implementation\\p1\\build_rhino.py",
+      "sha256": "f03e1446ea646e5049fd2e5870019ce2db15162be01115cb5f377ea29a8acfc9",
+      "bytes": 8891,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/rhino-pilot/implementation/p1/compare.py",
+      "source_relative_path": "rhino-pilot/implementation/p1/compare.py",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\implementation\\p1\\compare.py",
+      "sha256": "dba70c169215e97b285ae14d7f185da2fb8a84dcbe5946f239eff752fa27dbf4",
+      "bytes": 10695,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/rhino-pilot/implementation/p1/publish.py",
+      "source_relative_path": "rhino-pilot/implementation/p1/publish.py",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\implementation\\p1\\publish.py",
+      "sha256": "4de2d994207a3c4f660508d4da66ee124dcf9aa7b02fed59037be2d514045e10",
+      "bytes": 19827,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/rhino-pilot/implementation/p1/readback.py",
+      "source_relative_path": "rhino-pilot/implementation/p1/readback.py",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\implementation\\p1\\readback.py",
+      "sha256": "69e1f078f404cf817818dfbf35dfb5b86d58aa8b9754f63b5349b859e88a73d6",
+      "bytes": 6978,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/rhino-pilot/implementation/p1/run-rhino.ps1",
+      "source_relative_path": "rhino-pilot/implementation/p1/run-rhino.ps1",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\implementation\\p1\\run-rhino.ps1",
+      "sha256": "b1eaf471d2a0892569e250ae745ac1ff896f4feba9160fff2bc7b4ed404a82da",
+      "bytes": 814,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/rhino-pilot/implementation/p1/section_figures.py",
+      "source_relative_path": "rhino-pilot/implementation/p1/section_figures.py",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\implementation\\p1\\section_figures.py",
+      "sha256": "ed512898446a9b0e309a0e773cde250d709e1e51f9b9e9261f12a31807b9b302",
+      "bytes": 2199,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/rhino-pilot/implementation/p1/sections.py",
+      "source_relative_path": "rhino-pilot/implementation/p1/sections.py",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\implementation\\p1\\sections.py",
+      "sha256": "655626be4b0d1684cd719dbd88e190f36f120f2f5b4ba4b2a64efb35fb91b990",
+      "bytes": 1545,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/rhino-pilot/implementation/p1/spec.py",
+      "source_relative_path": "rhino-pilot/implementation/p1/spec.py",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\implementation\\p1\\spec.py",
+      "sha256": "b1036413185eb08bd496c143e522c3064c2110022f93d15a47b50d0bec54c332",
+      "bytes": 13884,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/rhino-pilot/implementation/review/p0.py",
+      "source_relative_path": "rhino-pilot/implementation/review/p0.py",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\implementation\\review\\p0.py",
+      "sha256": "bdca8c25b1096e319eaac61a36e2646364633fd72cab2c3f713dee129806f9c3",
+      "bytes": 13581,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/rhino-pilot/implementation/review/plan_faces.py",
+      "source_relative_path": "rhino-pilot/implementation/review/plan_faces.py",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\implementation\\review\\plan_faces.py",
+      "sha256": "66f45b6bbaa6d6af168663440a9e161843fc28937e83fefa0455448d168cc18e",
+      "bytes": 1991,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/rhino-pilot/implementation/review/report.py",
+      "source_relative_path": "rhino-pilot/implementation/review/report.py",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\implementation\\review\\report.py",
+      "sha256": "2dd86ff6626ea74c6151da56c6521633d812ad0bff348be5fbc8df82afc19eee",
+      "bytes": 12814,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/rhino-pilot/implementation/review/review_plot.py",
+      "source_relative_path": "rhino-pilot/implementation/review/review_plot.py",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\implementation\\review\\review_plot.py",
+      "sha256": "7a38bb2408fa1b65928b941c52c9d7b5e2f2fa7116f7dae3aadcd688acf14c91",
+      "bytes": 2806,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/rhino-pilot/implementation/rhino-backend/check_open.py",
+      "source_relative_path": "rhino-pilot/implementation/rhino-backend/check_open.py",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\implementation\\rhino-backend\\check_open.py",
+      "sha256": "430f0b71087e11230fe5d6ee26d22b250edfbce30dad7d54a3b80cfbfac7a033",
+      "bytes": 1274,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/rhino-pilot/implementation/rhino-backend/smoke.py",
+      "source_relative_path": "rhino-pilot/implementation/rhino-backend/smoke.py",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\implementation\\rhino-backend\\smoke.py",
+      "sha256": "594bed904c2f8d77ec0caf69c16166391ed08b3d0b246584f248bca2edb25fb7",
+      "bytes": 2591,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/architecture-t9-read-20261201/tools/com_probe.py",
+      "source_relative_path": "architecture-t9-read-20261201/tools/com_probe.py",
+      "source_absolute_path": "E:\\00DWG\\architecture-t9-read-20261201\\tools\\com_probe.py",
+      "sha256": "f5bb81c755480cc95fa58c77b95bca438241fb130120b2ed65da543e5b11de1e",
+      "bytes": 1530,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/architecture-t9-read-20261201/tools/explode_probe.py",
+      "source_relative_path": "architecture-t9-read-20261201/tools/explode_probe.py",
+      "source_absolute_path": "E:\\00DWG\\architecture-t9-read-20261201\\tools\\explode_probe.py",
+      "sha256": "da064de97159b689c7098de008aa84b72499c18ae3ccf641c6e6c442a2445bbb",
+      "bytes": 1343,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/architecture-t9-read-20261201/tools/make_review_packet.py",
+      "source_relative_path": "architecture-t9-read-20261201/tools/make_review_packet.py",
+      "source_absolute_path": "E:\\00DWG\\architecture-t9-read-20261201\\tools\\make_review_packet.py",
+      "sha256": "1258e115d04c62555b252effc87d0edbd4e3bfa9e8cd6a216321be2aced004a6",
+      "bytes": 13264,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/architecture-t9-read-20261201/tools/package_report.py",
+      "source_relative_path": "architecture-t9-read-20261201/tools/package_report.py",
+      "source_absolute_path": "E:\\00DWG\\architecture-t9-read-20261201\\tools\\package_report.py",
+      "sha256": "358217b18392bd8305ba820277f965c6acd4e0d6e39460f17b176ea6e177d5fa",
+      "bytes": 18797,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/architecture-t9-read-20261201/tools/payload_probe.py",
+      "source_relative_path": "architecture-t9-read-20261201/tools/payload_probe.py",
+      "source_absolute_path": "E:\\00DWG\\architecture-t9-read-20261201\\tools\\payload_probe.py",
+      "sha256": "eda4fa275b83721e1b5a6f1366965bef135187a5e19705cf134292041dae12b7",
+      "bytes": 1074,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/architecture-t9-read-20261201/tools/read_tables.py",
+      "source_relative_path": "architecture-t9-read-20261201/tools/read_tables.py",
+      "source_absolute_path": "E:\\00DWG\\architecture-t9-read-20261201\\tools\\read_tables.py",
+      "sha256": "7b6989fdba9716d684ce469fc7c03db0df866404bf979f9ae7351e592fd031c3",
+      "bytes": 1194,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/architecture-t9-read-20261201/tools/read_tangent.py",
+      "source_relative_path": "architecture-t9-read-20261201/tools/read_tangent.py",
+      "source_absolute_path": "E:\\00DWG\\architecture-t9-read-20261201\\tools\\read_tangent.py",
+      "sha256": "c231017780f9718638622102bbd2c069c1b4e0c5d5dafb3d91ea65ec288ab1d5",
+      "bytes": 2960,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/architecture-t9-read-20261201/tools/Reader.cs",
+      "source_relative_path": "architecture-t9-read-20261201/tools/Reader.cs",
+      "source_absolute_path": "E:\\00DWG\\architecture-t9-read-20261201\\tools\\Reader.cs",
+      "sha256": "1e5484b9f2076ac7f0acd1dd66162f7bece3ce697a37c2981a4ea3588ea8bded",
+      "bytes": 6514,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/architecture-t9-read-20261201/tools/Reader2025.csproj",
+      "source_relative_path": "architecture-t9-read-20261201/tools/Reader2025.csproj",
+      "source_absolute_path": "E:\\00DWG\\architecture-t9-read-20261201\\tools\\Reader2025.csproj",
+      "sha256": "2303a206dc456690a95e4fa8998c4836ed166c49fc64b33b37dfee9369cca796",
+      "bytes": 508,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/architecture-t9-read-20261201/tools/recover_payload_text.py",
+      "source_relative_path": "architecture-t9-read-20261201/tools/recover_payload_text.py",
+      "source_absolute_path": "E:\\00DWG\\architecture-t9-read-20261201\\tools\\recover_payload_text.py",
+      "sha256": "1e20d8e287e897a21951e2c721edd12056dcccfb7d604472327351c66fa772df",
+      "bytes": 2394,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/architecture-t9-read-20261201/tools/recover_string_stream.py",
+      "source_relative_path": "architecture-t9-read-20261201/tools/recover_string_stream.py",
+      "source_absolute_path": "E:\\00DWG\\architecture-t9-read-20261201\\tools\\recover_string_stream.py",
+      "sha256": "7bcaa60085851657673c0c08d2990be3494ad2c346e2f58f0fb8140126b42a7f",
+      "bytes": 2094,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/architecture-t9-read-20261201/tools/review_index.py",
+      "source_relative_path": "architecture-t9-read-20261201/tools/review_index.py",
+      "source_absolute_path": "E:\\00DWG\\architecture-t9-read-20261201\\tools\\review_index.py",
+      "sha256": "52e2b31dd42900504eda3a4acc2bb507c78bceaca565d906df95ea31c9e0dbf1",
+      "bytes": 4247,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/architecture-t9-read-20261201/tools/review_positions.py",
+      "source_relative_path": "architecture-t9-read-20261201/tools/review_positions.py",
+      "source_absolute_path": "E:\\00DWG\\architecture-t9-read-20261201\\tools\\review_positions.py",
+      "sha256": "75898f18ca9b13ee919fd8e5892376082b99c2fec9190b7caf7a3c2f64b81208",
+      "bytes": 2559,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/P02-recovery-20261201/tools/fast_preview.py",
+      "source_relative_path": "P02-recovery-20261201/tools/fast_preview.py",
+      "source_absolute_path": "E:\\00DWG\\P02-recovery-20261201\\tools\\fast_preview.py",
+      "sha256": "b7b9aaa3cc5a6383e5d89fb5b2f9bbe4c3f39f947f6a0115e6052f53dab05035",
+      "bytes": 3625,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/P02-recovery-20261201/tools/finish_offline.py",
+      "source_relative_path": "P02-recovery-20261201/tools/finish_offline.py",
+      "source_absolute_path": "E:\\00DWG\\P02-recovery-20261201\\tools\\finish_offline.py",
+      "sha256": "8249616f46cf90cf59e4c3f3811044127378943bc7f75fb32d3c0fdba0741d43",
+      "bytes": 5604,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/P02-recovery-20261201/tools/NativeRecover.cs",
+      "source_relative_path": "P02-recovery-20261201/tools/NativeRecover.cs",
+      "source_absolute_path": "E:\\00DWG\\P02-recovery-20261201\\tools\\NativeRecover.cs",
+      "sha256": "31a3d7e708889f6d0bdc38d9e9b7198bd18efb721273e3561ba88ea2705a87aa",
+      "bytes": 6326,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/P02-recovery-20261201/tools/offline_recover.py",
+      "source_relative_path": "P02-recovery-20261201/tools/offline_recover.py",
+      "source_absolute_path": "E:\\00DWG\\P02-recovery-20261201\\tools\\offline_recover.py",
+      "sha256": "d9beff47ac556d27ee8c768276da4aea817735ca122564bbf2abb4a3feea2935",
+      "bytes": 11729,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/P02-recovery-20261201/tools/offline_render.py",
+      "source_relative_path": "P02-recovery-20261201/tools/offline_render.py",
+      "source_absolute_path": "E:\\00DWG\\P02-recovery-20261201\\tools\\offline_render.py",
+      "sha256": "d1d3f647a8263b3baf41f699a60940602550ea75ba98f15bc8250859010d9423",
+      "bytes": 2364,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/P02-recovery-20261201/tools/package_dxf.py",
+      "source_relative_path": "P02-recovery-20261201/tools/package_dxf.py",
+      "source_absolute_path": "E:\\00DWG\\P02-recovery-20261201\\tools\\package_dxf.py",
+      "sha256": "31fcb0ccab93597781efd4ec11fbe9e36a9d0102a315af26b7bf9252b28cb16e",
+      "bytes": 4483,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/P02-recovery-20261201/tools/render_dxf.py",
+      "source_relative_path": "P02-recovery-20261201/tools/render_dxf.py",
+      "source_absolute_path": "E:\\00DWG\\P02-recovery-20261201\\tools\\render_dxf.py",
+      "sha256": "b5a41fae3e3909cfdb3f31109e8b2bc774c386283678f316ffbca1c2e6bf1f1a",
+      "bytes": 2578,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/P02-recovery-20261201/tools/run_owned.py",
+      "source_relative_path": "P02-recovery-20261201/tools/run_owned.py",
+      "source_absolute_path": "E:\\00DWG\\P02-recovery-20261201\\tools\\run_owned.py",
+      "sha256": "12aa5fd6709025338f54f981a69fe159dc6c3973c0ebc5dde17a937bc9af1ffe",
+      "bytes": 948,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/analysis-20261201/tools/evidence.py",
+      "source_relative_path": "analysis-20261201/tools/evidence.py",
+      "source_absolute_path": "E:\\00DWG\\analysis-20261201\\tools\\evidence.py",
+      "sha256": "71318e9a02ebb758683e88eb81900be0b8d0ef2fc83dd3bd2c1b8eb32be68f92",
+      "bytes": 1338,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/analysis-20261201/tools/Inspect.cs",
+      "source_relative_path": "analysis-20261201/tools/Inspect.cs",
+      "source_absolute_path": "E:\\00DWG\\analysis-20261201\\tools\\Inspect.cs",
+      "sha256": "3d5261d72005a712e3dfb84a3159e58760cbbaaa9dd294a50620441184fabe8e",
+      "bytes": 3516,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/analysis-20261201/tools/make_report.py",
+      "source_relative_path": "analysis-20261201/tools/make_report.py",
+      "source_absolute_path": "E:\\00DWG\\analysis-20261201\\tools\\make_report.py",
+      "sha256": "c891eaff39f11b86fb2e9e46a32896c4e0f8d212fe631b1e5a2933dcfddf2aee",
+      "bytes": 30808,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/analysis-20261201/tools/render.py",
+      "source_relative_path": "analysis-20261201/tools/render.py",
+      "source_absolute_path": "E:\\00DWG\\analysis-20261201\\tools\\render.py",
+      "sha256": "72b5c17a01d6001be3dbe2eb84adaa9cba7606601b41350d87bd9d12a6d5cdd2",
+      "bytes": 3340,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/code/analysis-20261201/tools/summarize.py",
+      "source_relative_path": "analysis-20261201/tools/summarize.py",
+      "source_absolute_path": "E:\\00DWG\\analysis-20261201\\tools\\summarize.py",
+      "sha256": "6793921b4cf490d3547600df331f81ce319ac3692e94a0afae84a4ff30063ce7",
+      "bytes": 1516,
+      "kind": "code"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/evidence/rhino-pilot/runs/P0P1-20261201-194156/P1-review/qa/acceptance.json",
+      "source_relative_path": "rhino-pilot/runs/P0P1-20261201-194156/P1-review/qa/acceptance.json",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\runs\\P0P1-20261201-194156\\P1-review\\qa\\acceptance.json",
+      "sha256": "f0e4d0c7ff6b61fe86f50d2032dc9eb08ebdaa86f9fd4835eff59da334906e6e",
+      "bytes": 1144,
+      "kind": "evidence"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/evidence/rhino-pilot/runs/L01-20261201-R1/review/qa/acceptance.json",
+      "source_relative_path": "rhino-pilot/runs/L01-20261201-R1/review/qa/acceptance.json",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\runs\\L01-20261201-R1\\review\\qa\\acceptance.json",
+      "sha256": "c5e5d59ee4d62bf4e593c9df2a2d585f54bba5a8101b59aed820e2934c720d9d",
+      "bytes": 868,
+      "kind": "evidence"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/evidence/rhino-pilot/runs/L01-20261201-R1/review/qa/readback.json",
+      "source_relative_path": "rhino-pilot/runs/L01-20261201-R1/review/qa/readback.json",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\runs\\L01-20261201-R1\\review\\qa\\readback.json",
+      "sha256": "5ad0ad6a328e9e6a1e605b9441130b26f51e93c8570cbd40cf050f3975325d8e",
+      "bytes": 250119,
+      "kind": "evidence"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/evidence/rhino-pilot/runs/L01-20261201-R1/review/qa/candidate-results.json",
+      "source_relative_path": "rhino-pilot/runs/L01-20261201-R1/review/qa/candidate-results.json",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\runs\\L01-20261201-R1\\review\\qa\\candidate-results.json",
+      "sha256": "dd32edae949b3c56ab4403a0a75904247cbc0ddbd9b4e07066fae9c5cca0d7ce",
+      "bytes": 219313,
+      "kind": "evidence"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/evidence/rhino-pilot/runs/L01-20261201-R1/review/candidate-ledger.json",
+      "source_relative_path": "rhino-pilot/runs/L01-20261201-R1/review/candidate-ledger.json",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\runs\\L01-20261201-R1\\review\\candidate-ledger.json",
+      "sha256": "b99bd58a4b7c3665c7329bbe5bd3263acde6ef0d909dc862d8812cfefe7cf896",
+      "bytes": 148687,
+      "kind": "evidence"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/evidence/rhino-pilot/runs/L01-20261201-R1/review/components.json",
+      "source_relative_path": "rhino-pilot/runs/L01-20261201-R1/review/components.json",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\runs\\L01-20261201-R1\\review\\components.json",
+      "sha256": "32c40b1d21001f2812d6e4137cf54f2c867fb390ffbd4cf6c3c87aca4ebcb1e5",
+      "bytes": 417440,
+      "kind": "evidence"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/evidence/rhino-pilot/runs/L01-20261201-R1/review/issues.json",
+      "source_relative_path": "rhino-pilot/runs/L01-20261201-R1/review/issues.json",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\runs\\L01-20261201-R1\\review\\issues.json",
+      "sha256": "fa0b3d6baa6cf2869e4267a97eab2a06e43dc1e3ff85c80e3f5a32348eadc63f",
+      "bytes": 19243,
+      "kind": "evidence"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/evidence/rhino-pilot/runs/L01-20261201-R1/review/manifest.json",
+      "source_relative_path": "rhino-pilot/runs/L01-20261201-R1/review/manifest.json",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\runs\\L01-20261201-R1\\review\\manifest.json",
+      "sha256": "9bd48c7ec41040b7f7e41d7ce7e711591954c61c14947fa09652eb604e5f2fd8",
+      "bytes": 6538,
+      "kind": "evidence"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/evidence/architecture-t9-read-20261201/read_summary.json",
+      "source_relative_path": "architecture-t9-read-20261201/read_summary.json",
+      "source_absolute_path": "E:\\00DWG\\architecture-t9-read-20261201\\read_summary.json",
+      "sha256": "b97250fb918b595982954741257f183fe49b7b5ed186f6ea5429804664149313",
+      "bytes": 3102,
+      "kind": "evidence"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/evidence/architecture-t9-read-20261201/tangent_summary.json",
+      "source_relative_path": "architecture-t9-read-20261201/tangent_summary.json",
+      "source_absolute_path": "E:\\00DWG\\architecture-t9-read-20261201\\tangent_summary.json",
+      "sha256": "80ec7cebfcd5220a8a6d8a32f50da10c06cb4ea2b25bb497712bda52060f0e9d",
+      "bytes": 1104,
+      "kind": "evidence"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/evidence/architecture-t9-read-20261201/verification.json",
+      "source_relative_path": "architecture-t9-read-20261201/verification.json",
+      "source_absolute_path": "E:\\00DWG\\architecture-t9-read-20261201\\verification.json",
+      "sha256": "0c4da542a4581a6da1400a4483add531277c199acf80d256e36c0062aaa2ff1e",
+      "bytes": 295,
+      "kind": "evidence"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/evidence/architecture-t9-read-20261201/source-before.json",
+      "source_relative_path": "architecture-t9-read-20261201/source-before.json",
+      "source_absolute_path": "E:\\00DWG\\architecture-t9-read-20261201\\source-before.json",
+      "sha256": "36cc59a7259d9083a338825beb4df4b32303ab78fd2f5d578be62e669ca47979",
+      "bytes": 148,
+      "kind": "evidence"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/evidence/architecture-t9-read-20261201/source-after.json",
+      "source_relative_path": "architecture-t9-read-20261201/source-after.json",
+      "source_absolute_path": "E:\\00DWG\\architecture-t9-read-20261201\\source-after.json",
+      "sha256": "36cc59a7259d9083a338825beb4df4b32303ab78fd2f5d578be62e669ca47979",
+      "bytes": 148,
+      "kind": "evidence"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/evidence/P02-recovery-20261201/offline-output/recovery_summary.json",
+      "source_relative_path": "P02-recovery-20261201/offline-output/recovery_summary.json",
+      "source_absolute_path": "E:\\00DWG\\P02-recovery-20261201\\offline-output\\recovery_summary.json",
+      "sha256": "c9977f1fc7ac05bcd93b08cee7e6e69d56ad5da1609029ad986e62956f96b57a",
+      "bytes": 264818,
+      "kind": "evidence"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/evidence/P02-recovery-20261201/offline-output/verification.json",
+      "source_relative_path": "P02-recovery-20261201/offline-output/verification.json",
+      "source_absolute_path": "E:\\00DWG\\P02-recovery-20261201\\offline-output\\verification.json",
+      "sha256": "d080e725de12e8b08c86f92277b416d9b7a13f038c0e1ca58d07399514518775",
+      "bytes": 387,
+      "kind": "evidence"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/evidence/analysis-20261201/source_hashes_before.json",
+      "source_relative_path": "analysis-20261201/source_hashes_before.json",
+      "source_absolute_path": "E:\\00DWG\\analysis-20261201\\source_hashes_before.json",
+      "sha256": "b4c0c30249e4bf8866a673bb86444888e79533d6bf026e87b96e8fda811be8ac",
+      "bytes": 324,
+      "kind": "evidence"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/evidence/analysis-20261201/source_hashes_after.json",
+      "source_relative_path": "analysis-20261201/source_hashes_after.json",
+      "source_absolute_path": "E:\\00DWG\\analysis-20261201\\source_hashes_after.json",
+      "sha256": "b4c0c30249e4bf8866a673bb86444888e79533d6bf026e87b96e8fda811be8ac",
+      "bytes": 324,
+      "kind": "evidence"
+    },
+    {
+      "repository_path": "baseline/2026-12-01/evidence/analysis-20261201/verification.json",
+      "source_relative_path": "analysis-20261201/verification.json",
+      "source_absolute_path": "E:\\00DWG\\analysis-20261201\\verification.json",
+      "sha256": "4e434998440c4ba0bc2c42d7f4220d4248995ed20b37711088e34d89962f098b",
+      "bytes": 236,
+      "kind": "evidence"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+name: 研发任务 / 有界验证
+description: 用明确样本、证据与退出条件管理研发
+body:
+  - type: textarea
+    id: objective
+    attributes:
+      label: 问题与预期结果
+      description: 写清用户目标、当前行为与期望变化。
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: 输入、范围与授权
+      description: 源哈希、图区 / 楼层、是否操作 CAD、批准记录；未知写 UNKNOWN。
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 验收与停止条件
+      description: 区分仓库检查、软件运行、图纸语义和用户验收；明确统计分母。
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 证据、依赖与风险
+      description: 样本、候选台账、既有问题、人工复核需求。

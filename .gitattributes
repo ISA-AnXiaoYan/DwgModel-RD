@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+baseline/2026-12-01/code/** -text -whitespace
+baseline/2026-12-01/evidence/** -text -whitespace

@@ -1,0 +1,259 @@
+{
+  "date": "2026-12-01",
+  "root": "E:\\00DWG",
+  "note": "Local-only dependencies and deliverables; not a remote data backup.",
+  "files": [
+    {
+      "source_relative_path": "1#楼_t9.dwg",
+      "source_absolute_path": "E:\\00DWG\\1#楼_t9.dwg",
+      "sha256": "9417fd76210309e955c0d61694cf980f6c4a967a905514ad51c8dd28baec5b8d",
+      "bytes": 4662626,
+      "in_git": false
+    },
+    {
+      "source_relative_path": "S-1#楼.dwg",
+      "source_absolute_path": "E:\\00DWG\\S-1#楼.dwg",
+      "sha256": "ed512f19d46de8314eb9cd8c99464ed3ae87e538c29464603fd0802c1490b807",
+      "bytes": 3033622,
+      "in_git": false
+    },
+    {
+      "source_relative_path": "S-1#楼_t3.dwg",
+      "source_absolute_path": "E:\\00DWG\\S-1#楼_t3.dwg",
+      "sha256": "dd222c68c53e8b3a2c85241155ca4e38dcc3b475a72112d5b1e148dcb132b099",
+      "bytes": 2226661,
+      "in_git": false
+    },
+    {
+      "source_relative_path": "rhino-pilot/runs/L01-20261201-R1/review/model.3dm",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\runs\\L01-20261201-R1\\review\\model.3dm",
+      "sha256": "7d40be64a1abaaa1bc2dbdb30a5c57996d32aec973155fec58db9e64c1e632b5",
+      "bytes": 10191363,
+      "in_git": false
+    },
+    {
+      "source_relative_path": "rhino-pilot/runs/L01-20261201-R1/review/index.html",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\runs\\L01-20261201-R1\\review\\index.html",
+      "sha256": "e6f054bb3f50b147892e11ed1f66535479f95180d72a466138593151b1013ec4",
+      "bytes": 12839,
+      "in_git": false
+    },
+    {
+      "source_relative_path": "rhino-pilot/runs/L01-20261201-R1/review/issues.html",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\runs\\L01-20261201-R1\\review\\issues.html",
+      "sha256": "27dc3bebd73991962bf7f2c653e1484b67e5f86f38daa92a65b50b4c0d1c7aa1",
+      "bytes": 23025,
+      "in_git": false
+    },
+    {
+      "source_relative_path": "rhino-pilot/runs/L01-20261201-R1/review/evidence/beam-labels.json",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\runs\\L01-20261201-R1\\review\\evidence\\beam-labels.json",
+      "sha256": "095cf7545523f1f7755a6b8f1c0006311602220d3f70cf9344678f8b76ac47df",
+      "bytes": 132863,
+      "in_git": false
+    },
+    {
+      "source_relative_path": "rhino-pilot/runs/L01-20261201-R1/review/evidence/native-original.json",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\runs\\L01-20261201-R1\\review\\evidence\\native-original.json",
+      "sha256": "04620222a7fdb280bbed5c9feaad442e79407ed82efa3662c53d4b0f24bdcb43",
+      "bytes": 37628177,
+      "in_git": false
+    },
+    {
+      "source_relative_path": "rhino-pilot/runs/L01-20261201-R1/review/evidence/native.json",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\runs\\L01-20261201-R1\\review\\evidence\\native.json",
+      "sha256": "809436db7cbd757babaa4cf364aee81402de897819e2c2ae4e3c69f3413cc8cd",
+      "bytes": 57531677,
+      "in_git": false
+    },
+    {
+      "source_relative_path": "rhino-pilot/runs/L01-20261201-R1/review/evidence/P1-reference-spec.json",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\runs\\L01-20261201-R1\\review\\evidence\\P1-reference-spec.json",
+      "sha256": "4621885c811dd5de8e1819cf26f5e3c058c5117164b2b825512651f38277abb8",
+      "bytes": 13619,
+      "in_git": false
+    },
+    {
+      "source_relative_path": "rhino-pilot/runs/L01-20261201-R1/review/evidence/P1-sources.json",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\runs\\L01-20261201-R1\\review\\evidence\\P1-sources.json",
+      "sha256": "650a4fe8ea1fb72823a901fbb56f24e8f64c5c88fcd77113844243bd941f2640",
+      "bytes": 373240,
+      "in_git": false
+    },
+    {
+      "source_relative_path": "rhino-pilot/runs/L01-20261201-R1/review/evidence/plan-face-ledger.json",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\runs\\L01-20261201-R1\\review\\evidence\\plan-face-ledger.json",
+      "sha256": "5c53ef98fbb1e4f2435af27cec76b39fed8cd7a52972e046cb2a432a8dc6091c",
+      "bytes": 30508,
+      "in_git": false
+    },
+    {
+      "source_relative_path": "rhino-pilot/runs/L01-20261201-R1/review/evidence/raw-text.json",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\runs\\L01-20261201-R1\\review\\evidence\\raw-text.json",
+      "sha256": "df4367942fafdd3948c55ab3c4e380427f9f4bbf52e1b378863a86a61b9295d7",
+      "bytes": 574345,
+      "in_git": false
+    },
+    {
+      "source_relative_path": "rhino-pilot/runs/L01-20261201-R1/review/evidence/registered-origins.json",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\runs\\L01-20261201-R1\\review\\evidence\\registered-origins.json",
+      "sha256": "2cbd860cc727e8006a6da0ca2346980c831e478bccf2b9339a0bbf337690329b",
+      "bytes": 1131,
+      "in_git": false
+    },
+    {
+      "source_relative_path": "rhino-pilot/runs/L01-20261201-R1/review/evidence/selection-windows.json",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\runs\\L01-20261201-R1\\review\\evidence\\selection-windows.json",
+      "sha256": "b7c8e8180590c35d3e58254483fafd11395245f09195e75ebefa3038bcfa270b",
+      "bytes": 1310,
+      "in_git": false
+    },
+    {
+      "source_relative_path": "rhino-pilot/runs/L01-20261201-R1/review/evidence/sources-after.json",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\runs\\L01-20261201-R1\\review\\evidence\\sources-after.json",
+      "sha256": "e93e63dc8e1a4a3420a4af304594099bd7ac05c97baac48f7c51d23f614f0d78",
+      "bytes": 548,
+      "in_git": false
+    },
+    {
+      "source_relative_path": "rhino-pilot/runs/L01-20261201-R1/review/evidence/sources-before.json",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\runs\\L01-20261201-R1\\review\\evidence\\sources-before.json",
+      "sha256": "b4c0c30249e4bf8866a673bb86444888e79533d6bf026e87b96e8fda811be8ac",
+      "bytes": 324,
+      "in_git": false
+    },
+    {
+      "source_relative_path": "rhino-pilot/runs/L01-20261201-R1/review/evidence/two-dwg-hatches.json",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\runs\\L01-20261201-R1\\review\\evidence\\two-dwg-hatches.json",
+      "sha256": "0b6fd147cd31f3c574633be4aedb4e35fa141c98f9fcf4b8ff90342aeb68663e",
+      "bytes": 9825,
+      "in_git": false
+    },
+    {
+      "source_relative_path": "rhino-pilot/runs/L01-20261201-R1/review/evidence/used-sources.json",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\runs\\L01-20261201-R1\\review\\evidence\\used-sources.json",
+      "sha256": "5d9d635259f778b7022bed1d8746b186e46f906f098a6e6040190f0e5c8e0b68",
+      "bytes": 2094743,
+      "in_git": false
+    },
+    {
+      "source_relative_path": "rhino-pilot/runs/P0P1-20261201-194156/P1-review/model.3dm",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\runs\\P0P1-20261201-194156\\P1-review\\model.3dm",
+      "sha256": "084cfc0310ba6d4fabecdf22336df6a6d8c61b68a10df97f75e90a63e95d9ff8",
+      "bytes": 1767559,
+      "in_git": false
+    },
+    {
+      "source_relative_path": "rhino-pilot/runs/P0P1-20261201-194156/P1-review/index.html",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\runs\\P0P1-20261201-194156\\P1-review\\index.html",
+      "sha256": "e5281d2a5a42e59c4eb56bc391ad3ee1d4c00942b043194c596b3c0250f83540",
+      "bytes": 19643,
+      "in_git": false
+    },
+    {
+      "source_relative_path": "rhino-pilot/runs/P0P1-20261201-194156/P1-review/issues.html",
+      "source_absolute_path": "E:\\00DWG\\rhino-pilot\\runs\\P0P1-20261201-194156\\P1-review\\issues.html",
+      "sha256": "a556a219eaffb2fdc45da6f5201d970521b0f433e7a5b9fd345870c4adfd7e17",
+      "bytes": 6999,
+      "in_git": false
+    },
+    {
+      "source_relative_path": "architecture-t9-read-20261201/native_inventory.json",
+      "source_absolute_path": "E:\\00DWG\\architecture-t9-read-20261201\\native_inventory.json",
+      "sha256": "9692d993bb4a45426d9d4493de8a51b1dc385a466f58979bfb23529ba3d844ee",
+      "bytes": 23125726,
+      "in_git": false
+    },
+    {
+      "source_relative_path": "architecture-t9-read-20261201/tangent_properties.jsonl",
+      "source_absolute_path": "E:\\00DWG\\architecture-t9-read-20261201\\tangent_properties.jsonl",
+      "sha256": "e7a9c8dabbfcf3e0b214a7e2412e10317bdc904d2b0b4b1ca11178b60ecab40a",
+      "bytes": 9141352,
+      "in_git": false
+    },
+    {
+      "source_relative_path": "architecture-t9-read-20261201/all_text_records.json",
+      "source_absolute_path": "E:\\00DWG\\architecture-t9-read-20261201\\all_text_records.json",
+      "sha256": "d707ba4cb7df458ed08172efc18216214718fa8daf52a5c1b70b3f91c048c68d",
+      "bytes": 1951682,
+      "in_git": false
+    },
+    {
+      "source_relative_path": "architecture-t9-read-20261201/recovered_mtext.json",
+      "source_absolute_path": "E:\\00DWG\\architecture-t9-read-20261201\\recovered_mtext.json",
+      "sha256": "c92d508b12f494630a69537d484e18aefc4651a243bb92a90a28cc0b416a4c9f",
+      "bytes": 18279,
+      "in_git": false
+    },
+    {
+      "source_relative_path": "architecture-t9-read-20261201/recovered_table_strings.json",
+      "source_absolute_path": "E:\\00DWG\\architecture-t9-read-20261201\\recovered_table_strings.json",
+      "sha256": "92f6019d08847e3e331031433d3cf9d317fea350171af76962c2862bdf2b1bd8",
+      "bytes": 56181,
+      "in_git": false
+    },
+    {
+      "source_relative_path": "architecture-t9-read-20261201/architecture.dxf",
+      "source_absolute_path": "E:\\00DWG\\architecture-t9-read-20261201\\architecture.dxf",
+      "sha256": "f3dd9c176e0a619663be1fca8ff9aeeccccf691f9936e7daf0e2dd0d93c51649",
+      "bytes": 37018175,
+      "in_git": false
+    },
+    {
+      "source_relative_path": "architecture-t9-read-20261201/建筑图读取报告.html",
+      "source_absolute_path": "E:\\00DWG\\architecture-t9-read-20261201\\建筑图读取报告.html",
+      "sha256": "4a848673cfd13a8b82144c4a504a7d08e01dc0192d8e150bf33dc299f834cb19",
+      "bytes": 1322499,
+      "in_git": false
+    },
+    {
+      "source_relative_path": "P02-recovery-20261201/native_recovery_pass1.json",
+      "source_absolute_path": "E:\\00DWG\\P02-recovery-20261201\\native_recovery_pass1.json",
+      "sha256": "9478573fe175ebd0f1cc5954b81db3ea2a1701f77094b74deb9773e58ff0d23b",
+      "bytes": 40960678,
+      "in_git": false
+    },
+    {
+      "source_relative_path": "P02-recovery-20261201/offline-output/P02_二维部分恢复_含缺项.dxf",
+      "source_absolute_path": "E:\\00DWG\\P02-recovery-20261201\\offline-output\\P02_二维部分恢复_含缺项.dxf",
+      "sha256": "bd0d12c7bcdccac1ac6151ff9c49d28881ebedbe40e187fe88d8b00fe3f17ff2",
+      "bytes": 9564153,
+      "in_git": false
+    },
+    {
+      "source_relative_path": "P02-recovery-20261201/offline-output/P02_离线恢复说明.html",
+      "source_absolute_path": "E:\\00DWG\\P02-recovery-20261201\\offline-output\\P02_离线恢复说明.html",
+      "sha256": "f1ffca65e582970fc5fdea6dfd4ef5826aabb35fa13ac2146f8360a43e3ec8ce",
+      "bytes": 359042,
+      "in_git": false
+    },
+    {
+      "source_relative_path": "P02-recovery-20261201/offline-output/unrecovered_records.json",
+      "source_absolute_path": "E:\\00DWG\\P02-recovery-20261201\\offline-output\\unrecovered_records.json",
+      "sha256": "cc93c4a7bdbebb6ef02e620a8f4644c3d5700685e26692d4beed5619838f08be",
+      "bytes": 3785609,
+      "in_git": false
+    },
+    {
+      "source_relative_path": "analysis-20261201/t3.json",
+      "source_absolute_path": "E:\\00DWG\\analysis-20261201\\t3.json",
+      "sha256": "093eb9ad08dae54e9e65ecbb4c70e122994bccf88d346fe3ae6d8c53d4bcdd6e",
+      "bytes": 10960871,
+      "in_git": false
+    },
+    {
+      "source_relative_path": "analysis-20261201/original.json",
+      "source_absolute_path": "E:\\00DWG\\analysis-20261201\\original.json",
+      "sha256": "b1d15cb16438f54768af587006c8d7d0656eedd65a9d8c9753c383237b7bbc5a",
+      "bytes": 10055190,
+      "in_git": false
+    },
+    {
+      "source_relative_path": "analysis-20261201/综合分析与决策建议.html",
+      "source_absolute_path": "E:\\00DWG\\analysis-20261201\\综合分析与决策建议.html",
+      "sha256": "905ec8c52dfb0e99315a4ffe10a374f6c03dd7fd9a144b7ffc22c8f7a6e17ce4",
+      "bytes": 34479,
+      "in_git": false
+    }
+  ]
+}

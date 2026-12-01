@@ -1,0 +1,30 @@
+{
+  "model_sha256": "084cfc0310ba6d4fabecdf22336df6a6d8c61b68a10df97f75e90a63e95d9ff8",
+  "status": "PARTIAL / 待用户审查",
+  "physical": {
+    "input": 58,
+    "SUCCESS": 52,
+    "EXCLUDED": 0,
+    "FAILED": 0,
+    "PENDING": 6
+  },
+  "openings": {
+    "input": 5,
+    "SUCCESS": 4,
+    "EXCLUDED": 0,
+    "FAILED": 0,
+    "PENDING": 1
+  },
+  "breps": 54,
+  "unique_guids": 54,
+  "checked_source_traces": 54,
+  "max_selected_source_error_mm": 0.006699570454657078,
+  "max_relative_volume_error": 2.4202861936828413e-14,
+  "linked_raw_records": 68,
+  "archived_text_rows": 647,
+  "authorised_scope": "P0/P1 only",
+  "runtime": "Rhino 8.9.24163.15301 / AutoCAD 25.0.58",
+  "manual_review_time": "人工匹配与复核未单独计时；不外推全栋人日",
+  "geometry_algorithm": "CAD 原生路径、闭环提取、试点逐项对应、RhinoCommon Brep 拉伸/布尔差、独立 Rhino GUI 重开核验",
+  "initial_run": "首次模型构建因空属性及折线挤出拓扑问题未通过。保留首轮失败日志，修复后按同一候选清单重建。未将最终通过率解释为自动识别率。"
+}

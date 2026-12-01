@@ -1,0 +1,17 @@
+from pathlib import Path
+import json,html
+R=Path(__file__).resolve().parents[1]/'manual-review';m=json.loads((R/'review_manifest.json').read_text(encoding='utf-8'))
+checks={
+'R01':'核对屋面17.950(结)、各层标高和第18条50mm说明。',
+'R02':'核对门窗编号、尺寸和数量配对；补看M1928未取得的数量。',
+'R03':'核对原文第18条和第20条^180的图面显示；不要先改写符号。',
+'R04':'核对W1加气块/内墙/3000mm，D1与D2的编号、类型和尺寸。',
+'R05':'核对两处楼梯的28步、2999.92/3599.96高度、踏步高和StairThick=0。'}
+cards=[]
+for i,s in enumerate(m['samples'],1):
+ sid=s['id'];cards.append(f'''<section id="{sid}"><h2>{sid} · {html.escape(s['title'])}</h2><p>{checks[sid]}</p><a href="pages/sample-{i}.png" target="_blank"><img src="pages/sample-{i}.png" alt="{sid} 核查样张" loading="lazy"></a><div class="review"><label>人工结论 <select data-id="{sid}" data-key="status"><option>未核查</option><option>与原图一致</option><option>有误，见修正</option><option>需补充信息</option></select></label><textarea data-id="{sid}" data-key="notes" placeholder="填写原图位置、正确数值或疑问；例如：R02 M1928 数量为……"></textarea></div></section>''')
+body='''<header><small>1#楼_t9.dwg · 读取结果人工核查</small><h1>5张核查样张</h1><p>内容为已读取信息的恢复排版与对象定位图，<strong>不是原图截图，也不是完整施工图或Rhino模型</strong>。每页保留句柄、父块路径、读取方式和待核点。定位图灰线是对象包围框，不是已恢复的墙线。</p><div class="actions"><a href="output/pdf/天正信息人工核查样张.pdf">下载5页PDF</a><a href="review_manifest.json">样本原始数据</a><button id="export">导出核查记录</button></div><p class="small">可直接在下方填写，也可在聊天中按R01-R05逐项反馈。填写不会发送到网络，导出按钮将保存JSON文件。</p></header><nav>'''+''.join(f'<a href="#{s["id"]}">{s["id"]}</a>'for s in m['samples'])+'</nav>'+''.join(cards)
+style='''body{margin:0;background:#edf3f6;color:#17354a;font:16px/1.75 "Microsoft YaHei",sans-serif}main{max-width:1350px;margin:auto;padding:28px}header,section{background:#fff;padding:28px;border:1px solid #d6e2e9;border-radius:12px;margin-bottom:24px}header{border-top:6px solid #00857c}h1{font-size:30px;margin:10px 0}h2{font-size:23px}a{color:#087e89}.actions,nav{display:flex;gap:20px;align-items:center;flex-wrap:wrap}nav{padding:0 12px 20px}img{width:100%;border:1px solid #d8e4eb}button,select{font:inherit;padding:8px 14px;border:1px solid #9db7c4;border-radius:6px;background:#f4fafb;color:#17434e;cursor:pointer}.review{margin-top:18px;background:#f1f7f8;padding:18px}textarea{display:block;width:96%;min-height:80px;padding:12px;margin-top:12px;font:15px/1.7 "Microsoft YaHei";border:1px solid #bed0db}.small,small{color:#627b8b;font-size:13px}@media(max-width:700px){main{padding:10px}header,section{padding:16px}}'''
+js='const ids='+json.dumps([s['id']for s in m['samples']])+''';const state={};for(const id of ids)state[id]={status:'未核查',notes:''};try{Object.assign(state,JSON.parse(localStorage.getItem('t9-manual-review-v1')||'{}'))}catch{};for(const el of document.querySelectorAll('[data-key]')){el.value=state[el.dataset.id]?.[el.dataset.key]||'';el.addEventListener('input',()=>{state[el.dataset.id][el.dataset.key]=el.value;try{localStorage.setItem('t9-manual-review-v1',JSON.stringify(state))}catch{}})}document.querySelector('#export').onclick=()=>{const out={source:'1#楼_t9.dwg',reviewed_at:new Date().toISOString(),reviews:state};const b=new Blob([JSON.stringify(out,null,2)],{type:'application/json'}),u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download='天正信息人工核查反馈.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)};'''
+(R/'人工核查样张.html').write_text('<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>天正信息人工核查样张</title><style>'+style+'</style><main>'+body+'</main><script>'+js+'</script></html>',encoding='utf-8')
+print('Review index generated')

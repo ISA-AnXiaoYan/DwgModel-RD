@@ -1,0 +1,29 @@
+{
+  "story": "1#楼完整一层审查范围",
+  "model_sha256": "7d40be64a1abaaa1bc2dbdb30a5c57996d32aec973155fec58db9e64c1e632b5",
+  "cad": "AutoCAD 2025 / 25.0.58",
+  "rhino": "Rhino 8.9.24163.15301",
+  "candidates": {
+    "input": 391,
+    "success": 291,
+    "pending": 99,
+    "excluded": 1,
+    "failed": 0
+  },
+  "model_breps": 364,
+  "based_on_drawings": 303,
+  "review_breps": 61,
+  "locator_only": 43,
+  "L02_reference_count": 4,
+  "opening_checks": 12,
+  "positive_intersection_pairs": 27,
+  "source_spotchecks": 355,
+  "max_spotcheck_mm": 0.218099992859714,
+  "crosschecked_axes": 7,
+  "max_volume_difference_ratio": 1.8550500346936616e-07,
+  "raw_text_count": 2725,
+  "raw_unique_bound": 462,
+  "raw_rows_with_geometry_link": 461,
+  "original_spatial_exceptions": 841,
+  "scope_status": "一层审查件；问题表未关闭"
+}
