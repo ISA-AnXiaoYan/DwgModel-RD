@@ -6,7 +6,7 @@
 
 ## 先看实际成果
 
-已批准以五层冻结规则执行 1# 楼整栋实验。建筑与结构从基础、负一层至屋面分单元运行，独立读回后统一复盘、提交修复顺序。[整栋执行决定](docs/WHOLE-BUILDING-EXPERIMENT.md) · [总任务 #19](https://github.com/ISA-AnXiaoYan/DwgModel-RD/issues/19)
+**[打开 1# 楼整栋模型](prototypes/web-showcase/whole-building/index.html)**。结构 release-02 独立重开 2,007 个对象，建筑 FINAL 独立重开 4,594 个对象。网页可按专业与楼层核对实际几何、未建范围、失败批次和待核依据。建筑基础、建筑屋面没有本批模型，负一层结构只覆盖墙柱接口。修复顺序已提交审批。[整栋复盘与修复排序](docs/WHOLE-BUILDING-REVIEW.md) · [整栋执行决定](docs/WHOLE-BUILDING-EXPERIMENT.md) · [总任务 #19](https://github.com/ISA-AnXiaoYan/DwgModel-RD/issues/19)
 
 五层独立审查发现的板筋错绑、洞腔受阻、推测漏标及参照错侧，已对照冻结程序和模型实物记录了原因与复验用例。[五层独审根因记录](docs/L05-ROOT-CAUSES.md)
 

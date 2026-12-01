@@ -122,7 +122,7 @@
         icon("logo") +
         '</span><span>建筑图集<small>MODEL ATLAS</small></span></div><span class="mast-divider"></span><span class="model-project">' +
         project +
-        '</span><nav class="model-switch" aria-label="专业模型"><span aria-current="page">结构 · 一层 R2</span><a href="architecture/index.html">建筑 · 基础至一层</a><a href="l05/index.html?run=L05-I1">结构 · 五层</a><a href="l05/index.html?run=L05-A10">建筑 · 五层</a></nav>' +
+        '</span><nav class="model-switch" aria-label="专业模型"><a class="whole-building-link" href="whole-building/index.html">整栋实验</a><span aria-current="page">结构 · 一层 R2</span><a href="architecture/index.html">建筑 · 基础至一层</a><a href="l05/index.html?run=L05-I1">结构 · 五层</a><a href="l05/index.html?run=L05-A10">建筑 · 五层</a></nav>' +
         '<nav class="desk-nav" aria-label="项目导航"><a href="选型对照.html">首轮样张</a>' +
         b("guide", "info", "样本说明") +
         "</nav></header>"

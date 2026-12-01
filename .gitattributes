@@ -11,3 +11,5 @@ prototypes/web-showcase/assets/sources/**/*.svg -text -diff -whitespace
 prototypes/web-showcase/assets/sources/**/*.pdf binary
 prototypes/web-showcase/l05/data/source-documents/**/*.html -text -whitespace
 prototypes/web-showcase/l05/data/source-documents/**/*.pdf binary
+prototypes/web-showcase/whole-building/data/** -text -whitespace
+prototypes/web-showcase/whole-building/data/**/*.pdf binary

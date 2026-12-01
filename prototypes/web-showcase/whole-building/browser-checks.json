@@ -1,0 +1,349 @@
+{
+  "offline": true,
+  "browser": "158.0.8127.37",
+  "overview": {
+    "status": "整栋 · 八个范围单元 · 2 个模型包 · 3773 个显示对象",
+    "counts": "3773 个对象可见",
+    "canvasPickedGuid": "052dbd56-a735-4801-8ed3-e55de811b8c6"
+  },
+  "classification": {
+    "defaultSummary": "合栋原件 6,601 个原生对象 · 视口 3,773 个 · 只读参照 58 个（显示 0） · 另列待归属 2,770 个。物理构件数待工程核定。",
+    "referenceCount": "58 个匹配对象",
+    "afterReferences": "合栋原件 6,601 个原生对象 · 视口 3,831 个 · 只读参照 58 个（显示 58） · 另列待归属 2,770 个。物理构件数待工程核定。",
+    "referenceGuid": "50219451-040b-0b09-8c41-9451d0a19d82",
+    "pendingCount": "2770 个匹配对象",
+    "pendingGuid": "991ce86c-94b0-041b-57f8-3eeaafa58002",
+    "pendingSource": "P01 · 13DB/18AA\n1#楼_t9.dwg · 图号 P01 · 13DB/18AA · B01",
+    "aboveGroundOverlay": "合栋原件 6,601 个原生对象 · 视口 6,226 个 · 只读参照 58 个（显示 0） · 另列待归属 2,770 个。物理构件数待工程核定。",
+    "pendingStillUnplaced": true
+  },
+  "modelVersions": 26,
+  "scopeChecks": [
+    {
+      "discipline": "structure",
+      "unit": "FOUNDATION",
+      "hasModel": true,
+      "status": "基础 · FOUNDATION · 1 个模型包 · 46 个显示对象"
+    },
+    {
+      "discipline": "structure",
+      "unit": "B01",
+      "hasModel": true,
+      "status": "负一层 · B01 · 1 个模型包 · 46 个显示对象"
+    },
+    {
+      "discipline": "structure",
+      "unit": "L01",
+      "hasModel": true,
+      "status": "一层 · L01 · 1 个模型包 · 398 个显示对象"
+    },
+    {
+      "discipline": "structure",
+      "unit": "L02",
+      "hasModel": true,
+      "status": "二层 · L02 · 1 个模型包 · 398 个显示对象"
+    },
+    {
+      "discipline": "structure",
+      "unit": "L03",
+      "hasModel": true,
+      "status": "三层 · L03 · 1 个模型包 · 384 个显示对象"
+    },
+    {
+      "discipline": "structure",
+      "unit": "L04",
+      "hasModel": true,
+      "status": "四层 · L04 · 1 个模型包 · 384 个显示对象"
+    },
+    {
+      "discipline": "structure",
+      "unit": "L05",
+      "hasModel": true,
+      "status": "五层 · L05 · 1 个模型包 · 358 个显示对象"
+    },
+    {
+      "discipline": "structure",
+      "unit": "RF",
+      "hasModel": true,
+      "status": "屋面 · RF · 1 个模型包 · 247 个显示对象"
+    },
+    {
+      "discipline": "structure",
+      "unit": "cross",
+      "hasModel": true,
+      "status": "全部跨层接口 · 8 个模型包 · 301 个显示对象"
+    },
+    {
+      "discipline": "architecture",
+      "unit": "FOUNDATION",
+      "hasModel": false,
+      "status": "基础 · FOUNDATION · 0 个模型包 · 0 个显示对象"
+    },
+    {
+      "discipline": "architecture",
+      "unit": "B01",
+      "hasModel": true,
+      "status": "负一层 · B01 · 1 个模型包 · 138 个显示对象"
+    },
+    {
+      "discipline": "architecture",
+      "unit": "L01",
+      "hasModel": true,
+      "status": "一层 · L01 · 1 个模型包 · 335 个显示对象"
+    },
+    {
+      "discipline": "architecture",
+      "unit": "L02",
+      "hasModel": true,
+      "status": "二层 · L02 · 1 个模型包 · 337 个显示对象"
+    },
+    {
+      "discipline": "architecture",
+      "unit": "L03",
+      "hasModel": true,
+      "status": "三层 · L03 · 1 个模型包 · 337 个显示对象"
+    },
+    {
+      "discipline": "architecture",
+      "unit": "L04",
+      "hasModel": true,
+      "status": "四层 · L04 · 1 个模型包 · 337 个显示对象"
+    },
+    {
+      "discipline": "architecture",
+      "unit": "L05",
+      "hasModel": true,
+      "status": "五层 · L05 · 1 个模型包 · 282 个显示对象"
+    },
+    {
+      "discipline": "architecture",
+      "unit": "RF",
+      "hasModel": false,
+      "status": "屋面 · RF · 0 个模型包 · 0 个显示对象"
+    },
+    {
+      "discipline": "architecture",
+      "unit": "cross",
+      "hasModel": false,
+      "status": "全部跨层接口 · 6 个模型包 · 0 个显示对象"
+    },
+    {
+      "discipline": "all",
+      "unit": "FOUNDATION",
+      "hasModel": true,
+      "status": "基础 · FOUNDATION · 1 个模型包 · 46 个显示对象"
+    },
+    {
+      "discipline": "all",
+      "unit": "B01",
+      "hasModel": true,
+      "status": "负一层 · B01 · 2 个模型包 · 184 个显示对象"
+    },
+    {
+      "discipline": "all",
+      "unit": "L01",
+      "hasModel": true,
+      "status": "一层 · L01 · 2 个模型包 · 733 个显示对象"
+    },
+    {
+      "discipline": "all",
+      "unit": "L02",
+      "hasModel": true,
+      "status": "二层 · L02 · 2 个模型包 · 735 个显示对象"
+    },
+    {
+      "discipline": "all",
+      "unit": "L03",
+      "hasModel": true,
+      "status": "三层 · L03 · 2 个模型包 · 721 个显示对象"
+    },
+    {
+      "discipline": "all",
+      "unit": "L04",
+      "hasModel": true,
+      "status": "四层 · L04 · 2 个模型包 · 721 个显示对象"
+    },
+    {
+      "discipline": "all",
+      "unit": "L05",
+      "hasModel": true,
+      "status": "五层 · L05 · 2 个模型包 · 640 个显示对象"
+    },
+    {
+      "discipline": "all",
+      "unit": "RF",
+      "hasModel": true,
+      "status": "屋面 · RF · 1 个模型包 · 247 个显示对象"
+    },
+    {
+      "discipline": "all",
+      "unit": "cross",
+      "hasModel": true,
+      "status": "全部跨层接口 · 14 个模型包 · 301 个显示对象"
+    }
+  ],
+  "firstChecks": [
+    {
+      "discipline": "structure",
+      "unit": "FOUNDATION",
+      "hasModel": false,
+      "info": "首次运行、错误与来源可在范围台账及版本记录中核对。"
+    },
+    {
+      "discipline": "structure",
+      "unit": "B01",
+      "hasModel": false,
+      "info": "首次运行、错误与来源可在范围台账及版本记录中核对。"
+    },
+    {
+      "discipline": "structure",
+      "unit": "RF",
+      "hasModel": false,
+      "info": "首次运行、错误与来源可在范围台账及版本记录中核对。"
+    },
+    {
+      "discipline": "architecture",
+      "unit": "FOUNDATION",
+      "hasModel": false,
+      "info": "首次运行、错误与来源可在范围台账及版本记录中核对。"
+    },
+    {
+      "discipline": "architecture",
+      "unit": "B01",
+      "hasModel": true,
+      "info": "负一层 · B01 · 1 个模型包 · 391 个显示对象"
+    },
+    {
+      "discipline": "architecture",
+      "unit": "RF",
+      "hasModel": false,
+      "info": "首次运行、错误与来源可在范围台账及版本记录中核对。"
+    }
+  ],
+  "samples": [
+    {
+      "guid": "0bad1c63-c741-436b-9070-e4feda5f305f",
+      "id": "L02-B-0001",
+      "fields": 27,
+      "source": "dd222c68c53e8b3a2c85241155ca4e38dcc3b475a72112d5b1e148dcb132b099:666/690",
+      "discipline": "structure",
+      "unit": "L02",
+      "run": "WB-STRUCT-L02-first",
+      "sha256": "9e43b569a93ad569954246d0952c52782206a82fb9ada1ed42d64cb87db0019e",
+      "modes": [
+        "原图截窗",
+        "完整工程图",
+        "DWG 读取线稿截窗",
+        "图框范围读取线稿"
+      ],
+      "openedPDF": true
+    },
+    {
+      "guid": "728ddeb1-ebb5-41db-99c1-dce1fa76aad1",
+      "id": "FRAME-569E-56CA",
+      "fields": 17,
+      "source": "9417fd76210309e955c0d61694cf980f6c4a967a905514ad51c8dd28baec5b8d:569E/56CA",
+      "discipline": "architecture",
+      "unit": "L02",
+      "run": "L02-A2",
+      "sha256": "c74a92ef4a463995d802559f7d21a959c64a33dfab04b68728a7dbaf5f7404c0",
+      "modes": [
+        "DWG 读取线稿截窗",
+        "图框范围读取线稿"
+      ],
+      "openedPDF": false
+    }
+  ],
+  "independentCaseDeepLink": true,
+  "reviewPicks": [
+    {
+      "discipline": "structure",
+      "unit": "L01",
+      "object": "e8d1a033-9160-4bbd-9d69-fa729daeec61"
+    },
+    {
+      "discipline": "structure",
+      "unit": "L02",
+      "object": "9d92cbf5-7fae-44a5-bc31-24deadcb7a38"
+    },
+    {
+      "discipline": "structure",
+      "unit": "L03",
+      "object": "84a68b9f-ebb9-4b67-ba9a-8bae66dc18da"
+    },
+    {
+      "discipline": "structure",
+      "unit": "L04",
+      "object": "02c6d7ae-fa6c-41bd-a35b-40efef4acfe4"
+    },
+    {
+      "discipline": "structure",
+      "unit": "L05",
+      "object": "57df0a6c-71a3-4088-a502-87628edd2fee"
+    },
+    {
+      "discipline": "structure",
+      "unit": "L05",
+      "object": "L05-P-0144-1"
+    },
+    {
+      "discipline": "structure",
+      "unit": "L05",
+      "object": "L05-P-0144-1"
+    },
+    {
+      "discipline": "structure",
+      "unit": "L05",
+      "object": "L05-P-0168-1"
+    },
+    {
+      "discipline": "structure",
+      "unit": "RF",
+      "object": "a7beefa0-e73f-4339-a9c6-2f015e257666"
+    },
+    {
+      "discipline": "architecture",
+      "unit": "L02",
+      "object": "OP-569E-5E02"
+    },
+    {
+      "discipline": "architecture",
+      "unit": "L02",
+      "object": "76a72939-353d-4a2e-9c41-dac8b0502b3b"
+    },
+    {
+      "discipline": "architecture",
+      "unit": "L03",
+      "object": "OP-569E-5E02"
+    },
+    {
+      "discipline": "architecture",
+      "unit": "L03",
+      "object": "804e3f48-cc9a-4871-b881-5ca843846874"
+    },
+    {
+      "discipline": "architecture",
+      "unit": "L04",
+      "object": "OP-569E-5E02"
+    },
+    {
+      "discipline": "architecture",
+      "unit": "L04",
+      "object": "94b94738-cfad-4da5-af4e-fab4f03de8ff"
+    },
+    {
+      "discipline": "architecture",
+      "unit": "L05",
+      "object": "OP-5E77-67AA"
+    },
+    {
+      "discipline": "architecture",
+      "unit": "L05",
+      "object": "e329ef44-e80c-4b6d-8469-626436d4559c"
+    }
+  ],
+  "mobileWidth": 390,
+  "applicationFiles": 70,
+  "externalRequests": 0,
+  "browserErrors": []
+}

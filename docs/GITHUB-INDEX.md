@@ -6,6 +6,8 @@
 
 整栋实验由 [#19](https://github.com/ISA-AnXiaoYan/DwgModel-RD/issues/19) 统筹。五层任务保留原阶段版次与状态，冻结规则、八个单元和七线交接以[整栋执行决定](WHOLE-BUILDING-EXPERIMENT.md)为准。
 
+本次正式选版、分专业覆盖、独立复核指标与下一轮修复顺序见[整栋复盘](WHOLE-BUILDING-REVIEW.md)。[修复顺序审批 #22](https://github.com/ISA-AnXiaoYan/DwgModel-RD/issues/22) 单列待办。审核该建议前，五层冻结规则保持本次实验的基准。
+
 五层首版与修订的读回、字段核查结果和待核事项已形成分专业报告。结构 F0 和建筑 A1 是首个有实物可重开的版本，后续修订保留各自指纹。[本轮独立读回汇总](L05-INDEPENDENT-REVIEW.md) · [五层网页入口](../prototypes/web-showcase/l05/index.html)
 
 2026 年 12 月 2 日项目负责人已批准一层回归和 1# 楼五层整层验证，七条专业对话已接到各自的执行任务。生成、独立核对和网页展示各自按版本交接。批准口径、职责和验收见[五层整层执行决定](DECISION-2026-12-02-L05.md)。

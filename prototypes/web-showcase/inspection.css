@@ -36,6 +36,15 @@ body[data-theme="B"] {
 .model-switch a:hover {
   background: var(--line);
 }
+.model-switch .whole-building-link {
+  color: var(--ink);
+  border: 1px solid #71875b;
+  font-weight: 650;
+}
+@media (min-width:741px) and (max-width:920px) {
+  .model-switch > * { padding-inline: 6px; font-size: 12px; }
+  .model-mast { gap:8px; }
+}
 .guide-copy a {
   color: var(--accent);
   text-decoration: underline;
@@ -604,6 +613,7 @@ body[data-theme="B"]
     display: grid;
     grid-template-columns: repeat(2, 1fr);
   }
+  .model-switch .whole-building-link { grid-column: 1 / -1; }
   .model-switch > * {
     flex: 1;
     text-align: center;

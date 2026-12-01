@@ -1,0 +1,190 @@
+[
+  {
+    "interface_id": "FOUNDATION__B01",
+    "building_id": "B01",
+    "from_unit": "FOUNDATION",
+    "to_unit": "B01",
+    "source_families": [
+      "ARCH-PLAN-LOWER",
+      "ARCH-ELEVATION-SECTION",
+      "STRUCT-FOUNDATION",
+      "STRUCT-VERTICAL-BASE-L01",
+      "STRUCT-STAIRS"
+    ],
+    "check_topics": [
+      "真实上下界/局部另注",
+      "支承与开口/井道连续",
+      "楼梯平台与宿主归属",
+      "跨层唯一物理ID及计量"
+    ],
+    "input_state": "SOURCE_EVIDENCE_AVAILABLE_PARTIAL",
+    "geometry_check_status": "NOT_PERFORMED_BY_INPUT_LINE",
+    "adopted_values": null
+  },
+  {
+    "interface_id": "B01__L01",
+    "building_id": "B01",
+    "from_unit": "B01",
+    "to_unit": "L01",
+    "source_families": [
+      "ARCH-PLAN-LOWER",
+      "ARCH-PLAN-L01",
+      "ARCH-ELEVATION-SECTION",
+      "STRUCT-PLAN-L01",
+      "STRUCT-VERTICAL-BASE-L01",
+      "STRUCT-VERTICAL-L01-L04",
+      "STRUCT-STAIRS"
+    ],
+    "check_topics": [
+      "真实上下界/局部另注",
+      "支承与开口/井道连续",
+      "楼梯平台与宿主归属",
+      "跨层唯一物理ID及计量"
+    ],
+    "input_state": "SOURCE_EVIDENCE_AVAILABLE_PARTIAL",
+    "geometry_check_status": "NOT_PERFORMED_BY_INPUT_LINE",
+    "adopted_values": null
+  },
+  {
+    "interface_id": "L01__L02",
+    "building_id": "B01",
+    "from_unit": "L01",
+    "to_unit": "L02",
+    "source_families": [
+      "ARCH-PLAN-L01",
+      "ARCH-PLAN-SHARED-L02-L04",
+      "ARCH-ELEVATION-SECTION",
+      "STRUCT-PLAN-L01",
+      "STRUCT-PLAN-L02",
+      "STRUCT-VERTICAL-BASE-L01",
+      "STRUCT-VERTICAL-L01-L04",
+      "STRUCT-STAIRS"
+    ],
+    "check_topics": [
+      "真实上下界/局部另注",
+      "支承与开口/井道连续",
+      "楼梯平台与宿主归属",
+      "跨层唯一物理ID及计量"
+    ],
+    "input_state": "SOURCE_EVIDENCE_AVAILABLE_PARTIAL",
+    "geometry_check_status": "NOT_PERFORMED_BY_INPUT_LINE",
+    "adopted_values": null
+  },
+  {
+    "interface_id": "L02__L03",
+    "building_id": "B01",
+    "from_unit": "L02",
+    "to_unit": "L03",
+    "source_families": [
+      "ARCH-PLAN-SHARED-L02-L04",
+      "ARCH-ELEVATION-SECTION",
+      "STRUCT-PLAN-L02",
+      "STRUCT-PLAN-SHARED-L03-L04",
+      "STRUCT-VERTICAL-L01-L04",
+      "STRUCT-STAIRS"
+    ],
+    "check_topics": [
+      "真实上下界/局部另注",
+      "支承与开口/井道连续",
+      "楼梯平台与宿主归属",
+      "跨层唯一物理ID及计量"
+    ],
+    "input_state": "SOURCE_EVIDENCE_AVAILABLE_PARTIAL",
+    "geometry_check_status": "NOT_PERFORMED_BY_INPUT_LINE",
+    "adopted_values": null
+  },
+  {
+    "interface_id": "L03__L04",
+    "building_id": "B01",
+    "from_unit": "L03",
+    "to_unit": "L04",
+    "source_families": [
+      "ARCH-PLAN-SHARED-L02-L04",
+      "ARCH-ELEVATION-SECTION",
+      "STRUCT-PLAN-SHARED-L03-L04",
+      "STRUCT-VERTICAL-L01-L04",
+      "STRUCT-VERTICAL-L04-L05",
+      "STRUCT-STAIRS"
+    ],
+    "check_topics": [
+      "真实上下界/局部另注",
+      "支承与开口/井道连续",
+      "楼梯平台与宿主归属",
+      "跨层唯一物理ID及计量"
+    ],
+    "input_state": "SOURCE_EVIDENCE_AVAILABLE_PARTIAL",
+    "geometry_check_status": "NOT_PERFORMED_BY_INPUT_LINE",
+    "adopted_values": null
+  },
+  {
+    "interface_id": "L04__L05",
+    "building_id": "B01",
+    "from_unit": "L04",
+    "to_unit": "L05",
+    "source_families": [
+      "ARCH-PLAN-L05",
+      "ARCH-PLAN-SHARED-L02-L04",
+      "ARCH-ELEVATION-SECTION",
+      "STRUCT-PLAN-SHARED-L03-L04",
+      "STRUCT-PLAN-L05",
+      "STRUCT-VERTICAL-L01-L04",
+      "STRUCT-VERTICAL-L04-L05",
+      "STRUCT-VERTICAL-L05-RF",
+      "STRUCT-STAIRS"
+    ],
+    "check_topics": [
+      "真实上下界/局部另注",
+      "支承与开口/井道连续",
+      "楼梯平台与宿主归属",
+      "跨层唯一物理ID及计量"
+    ],
+    "input_state": "SOURCE_EVIDENCE_AVAILABLE_PARTIAL",
+    "geometry_check_status": "NOT_PERFORMED_BY_INPUT_LINE",
+    "adopted_values": null
+  },
+  {
+    "interface_id": "L05__RF",
+    "building_id": "B01",
+    "from_unit": "L05",
+    "to_unit": "RF",
+    "source_families": [
+      "ARCH-PLAN-L05",
+      "ARCH-PLAN-ROOF",
+      "ARCH-ROOF-PV",
+      "ARCH-ELEVATION-SECTION",
+      "STRUCT-PLAN-L05",
+      "STRUCT-PLAN-ROOF",
+      "STRUCT-VERTICAL-L04-L05",
+      "STRUCT-VERTICAL-L05-RF",
+      "STRUCT-STAIRS"
+    ],
+    "check_topics": [
+      "真实上下界/局部另注",
+      "支承与开口/井道连续",
+      "楼梯平台与宿主归属",
+      "跨层唯一物理ID及计量"
+    ],
+    "input_state": "SOURCE_EVIDENCE_AVAILABLE_PARTIAL",
+    "geometry_check_status": "NOT_PERFORMED_BY_INPUT_LINE",
+    "adopted_values": null
+  },
+  {
+    "interface_id": "RF__TOP_TERMINATION",
+    "building_id": "B01",
+    "from_unit": "RF",
+    "to_unit": null,
+    "source_families": [
+      "ARCH-PLAN-ROOF",
+      "STRUCT-PLAN-ROOF",
+      "STRUCT-VERTICAL-L05-RF",
+      "STRUCT-STAIRS"
+    ],
+    "check_topics": [
+      "屋面梁板/墙柱终点/井道顶部",
+      "不得虚设L06或屋面上层补充参数"
+    ],
+    "input_state": "SOURCE_EVIDENCE_AVAILABLE_PARTIAL",
+    "geometry_check_status": "NOT_PERFORMED_BY_INPUT_LINE",
+    "adopted_values": null
+  }
+]
