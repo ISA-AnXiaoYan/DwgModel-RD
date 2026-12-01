@@ -1,0 +1,40 @@
+{
+  "model_sha256": "3185aa9a86ec4c667d057c035c2b77f9c354387b1812f5197223a33509fb955b",
+  "model": {
+    "objects": 1582,
+    "roles": {
+      "STRUCTURE": 368,
+      "locator_only": 43,
+      "ACCEPTED_SAMPLE": 15,
+      "FULL_ARCH_WALL": 358,
+      "UPPER_BOUNDARY": 267,
+      "LOWER_STAIR": 10,
+      "SYMBOL_DOOR": 80,
+      "ROOM_VOLUME": 71,
+      "FINISH_SURFACE_REVIEW": 108,
+      "UPPER_XY_ONLY": 9,
+      "UNBUILT_XY": 72,
+      "FORCED_XY_ONLY": 3,
+      "LOCATOR_ONLY": 14,
+      "OPENING_REFERENCE": 121,
+      "ROOM_PLAN": 43
+    },
+    "solid_readback_meshes": 1098,
+    "file3dm_supplemental_meshes": 179,
+    "file3dm_lines_points": 305
+  },
+  "source": {
+    "sheet": "P02 · 7352",
+    "dwg_sha256": "9417fd76210309e955c0d61694cf980f6c4a967a905514ad51c8dd28baec5b8d",
+    "pdf_sha256": "ae940f7721413ce30388be3fcaf6b41a7cec3fbf54c4219e764ff151fa13b6f2",
+    "anchors": 14,
+    "max_error_pt": 0.2151,
+    "source_line_count": 4352,
+    "screen_linewidth_operators": 11527,
+    "engineering_origin_wcs_mm": [
+      281563.6839375999,
+      27195.12730722122
+    ],
+    "clickable_paths": 668
+  }
+}

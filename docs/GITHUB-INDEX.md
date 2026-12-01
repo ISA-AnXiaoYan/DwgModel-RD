@@ -2,6 +2,18 @@
 
 [私有仓库](https://github.com/ISA-AnXiaoYan/DwgModel-RD) · [私有看板](https://github.com/users/ISA-AnXiaoYan/projects/3) · [里程碑](https://github.com/ISA-AnXiaoYan/DwgModel-RD/milestones)
 
+## 当前执行范围
+
+2026 年 12 月 2 日项目负责人已批准一层回归和 1# 楼五层整层验证，七条专业对话已接到各自的执行任务。生成、独立核对和网页展示各自按版本交接。批准口径、职责和验收见[五层整层执行决定](DECISION-2026-12-02-L05.md)。
+
+| 工作线 | 看板条目 |
+| --- | --- |
+| 图纸、通用配置、字段及参照规则 | [#3](https://github.com/ISA-AnXiaoYan/DwgModel-RD/issues/3)、[#4](https://github.com/ISA-AnXiaoYan/DwgModel-RD/issues/4)、[#6](https://github.com/ISA-AnXiaoYan/DwgModel-RD/issues/6) |
+| 一层回归、五层结构与建筑生成 | [#10](https://github.com/ISA-AnXiaoYan/DwgModel-RD/issues/10)、[#7](https://github.com/ISA-AnXiaoYan/DwgModel-RD/issues/7)、[#15](https://github.com/ISA-AnXiaoYan/DwgModel-RD/issues/15) |
+| 独立复核、网页图模与字段核对 | [#9](https://github.com/ISA-AnXiaoYan/DwgModel-RD/issues/9)、[#8](https://github.com/ISA-AnXiaoYan/DwgModel-RD/issues/8) |
+
+## 立项时的记录
+
 2026-12-01 建立 4 个里程碑、13 项 Issue。当日建档时看板为 Done 1 项、Todo 12 项。下表保留创建时的任务范围和初始状态。
 
 | Issue | 内容 | 里程碑 | 初始状态 |
@@ -24,7 +36,7 @@
 
 Refs #8、#10。已选的[深色模型台](../prototypes/web-showcase/index.html)提供本地模型浏览、源图对照、事项分类和构件反查。#8 可参考图模联动、核定单裁片与建筑二维证据的呈现方式。#10 可参考 170 条结构事项如何把核定单、实体、仅定位候选及几何检查分别对账。另有 8 条建筑代表区记录。[样本范围与追查示例](../prototypes/web-showcase/README.md)。
 
-反馈持久化、按答复修订模型和独立工程验收属于后续工作。Issue 的实时状态由 GitHub 记录。
+一层已完成过试点答复、修订与独立复核。五层的模型首跑、复核和工程师签认分别登记。Issue 的实时状态由 GitHub 记录。
 
 运行记录：[首次离线 CI](https://github.com/ISA-AnXiaoYan/DwgModel-RD/actions/runs/46665516598)。它证明仓库快照和记录对账通过，不代表重新执行 CAD / Rhino 或完成图纸语义验收。
 
