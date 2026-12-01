@@ -601,6 +601,8 @@ body[data-theme="B"]
   .model-switch {
     order: 1;
     flex-basis: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
   }
   .model-switch > * {
     flex: 1;

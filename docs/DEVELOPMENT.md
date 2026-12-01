@@ -30,6 +30,8 @@
 
 ## 网页展示与排查
 
+五层模型现按首版实物和修订版分别交付。结构为 F0／I1；建筑 A0 没有模型，首份实物为 A1，当前审查版为 A10。程序能否找到图据、模型字段是否标作推测、配筋和材质是否属于正确构件，分别登记。几何读回完成与专业工程师签认使用不同状态。[五层模型台](../prototypes/web-showcase/l05/index.html) · [双专业独立读回及问题明细](L05-INDEPENDENT-REVIEW.md)
+
 [B「深色模型台」](../prototypes/web-showcase/index.html)同时提供一层结构 R2 和[基础至一层建筑模型](../prototypes/web-showcase/architecture/index.html)入口。原图、属性按需展开。用下表定位当前可以核对的交付。
 
 | 对象 | 冻结版本与范围 | 核查口径 |

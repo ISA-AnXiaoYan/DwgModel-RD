@@ -1,0 +1,74 @@
+{
+  "browser": "158.0.8127.37",
+  "offline": true,
+  "versions": [
+    {
+      "run": "L05-F0",
+      "modelSha256": "d93009017bc65ad8403b7838161f1ed8f480c38e3f60316fa1cb19760497026c",
+      "objects": 352,
+      "canvasPick": true,
+      "guid": "26f579de-a863-4ad2-b6a2-b26a1a6bb3db",
+      "fields": 18,
+      "drawingModes": [
+        "原图截窗",
+        "整张图纸",
+        "原生线稿"
+      ],
+      "locatorObjects": 49
+    },
+    {
+      "run": "L05-I1",
+      "modelSha256": "21241af944160a689d65912e6ee03df11841010af701922ebdf9b1f6276012da",
+      "objects": 358,
+      "canvasPick": true,
+      "guid": "f3ed7209-472a-4c80-b74f-22ebf96354aa",
+      "fields": 41,
+      "drawingModes": [
+        "原图截窗",
+        "整张图纸",
+        "原生线稿"
+      ],
+      "locatorObjects": 49
+    },
+    {
+      "run": "L05-A0",
+      "modelSha256": null,
+      "objects": 0,
+      "preservedNoModel": true
+    },
+    {
+      "run": "L05-A1",
+      "modelSha256": "e71126eb61f745ab7a4df4e0bc61cb983f7034735fa96d491be03bc138a1f102",
+      "objects": 594,
+      "canvasPick": true,
+      "guid": "838e7803-d7de-465b-8e4a-6b79c3d63da4",
+      "fields": 5,
+      "drawingModes": [
+        "DWG 读取线稿截窗",
+        "整幅读取线稿"
+      ],
+      "locatorObjects": 189
+    },
+    {
+      "run": "L05-A10",
+      "modelSha256": "1db49cd8a286fc28ff4fbbc93f2f241bf7a118cde8f7435b670b6cd328233610",
+      "objects": 706,
+      "canvasPick": true,
+      "guid": "e60131a0-12d9-46c1-b6f1-01e92e1a58f9",
+      "fields": 21,
+      "drawingModes": [
+        "原图截窗",
+        "整张图纸",
+        "原生线稿"
+      ],
+      "locatorObjects": 166
+    }
+  ],
+  "navigationWidths": [
+    390,
+    820,
+    1440
+  ],
+  "externalRequests": 0,
+  "browserErrors": []
+}
