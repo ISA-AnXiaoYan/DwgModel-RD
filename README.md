@@ -6,6 +6,8 @@
 
 ## 先看实际成果
 
+已批准以五层冻结规则执行 1# 楼整栋实验。建筑与结构从基础、负一层至屋面分单元运行，独立读回后统一复盘、提交修复顺序。[整栋执行决定](docs/WHOLE-BUILDING-EXPERIMENT.md) · [总任务 #19](https://github.com/ISA-AnXiaoYan/DwgModel-RD/issues/19)
+
 五层独立审查发现的板筋错绑、洞腔受阻、推测漏标及参照错侧，已对照冻结程序和模型实物记录了原因与复验用例。[五层独审根因记录](docs/L05-ROOT-CAUSES.md)
 
 **[五层双专业模型台](prototypes/web-showcase/l05/index.html)** 可查看结构首次实物 F0、修订 I1，以及建筑首次实物 A1 和修订 A10。建筑首次运行 A0 在选图阶段停止，保留无模型记录。核对参照、推测漏标和配筋材质归属时，请从[五层独立读回汇总](docs/L05-INDEPENDENT-REVIEW.md)选择对应版次。
