@@ -502,7 +502,7 @@
     "review-structure/field-coverage.json": "80daa5bdf5fc75fb9f141a43d0bea72525321132de4ed48fdd66d44b716b5e45",
     "review-architecture/cavity-source-crosswalk.json": "18272d60c86750ca6e6c7572b8eea27cccff2fb6b9bf01cfc7f9baebcddaf7f9",
     "review-architecture/known-and-new-locations.json": "9e32e498f9620cb968f95f7f459cc9be6865b850afbce54131e0e436ec0f80f9",
-    "web/REVIEW-HANDOFF.json": "166ae6f480920dbdbf2e50e62d69a1ee07c90dd45c3e6af8955420aa6c951aa4"
+    "web/REVIEW-HANDOFF.json": "87b58795af0cba0820b81b7f0a938145e7b556c3968c6e6bb3b5975c947fec6a"
   },
   "structural_binding_checks": {
     "levels": [
