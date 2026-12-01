@@ -122,7 +122,8 @@
         icon("logo") +
         '</span><span>建筑图集<small>MODEL ATLAS</small></span></div><span class="mast-divider"></span><span class="model-project">' +
         project +
-        '</span><nav class="desk-nav" aria-label="项目导航"><a href="选型对照.html">首轮样张</a>' +
+        '</span><nav class="model-switch" aria-label="专业模型"><span aria-current="page">结构 · 一层 R2</span><a href="architecture/index.html">建筑 · 基础至一层</a></nav>' +
+        '<nav class="desk-nav" aria-label="项目导航"><a href="选型对照.html">首轮样张</a>' +
         b("guide", "info", "样本说明") +
         "</nav></header>"
       );
@@ -217,7 +218,7 @@
           )
         : "") +
       (theme === "C" ? b("layers", "layers", "构件图层") : "") +
-      b("catalog", "index", "构件索引", 'class="catalog-tool"') +
+      b("catalog", "index", "构件索引", 'class="catalog-tool" aria-label="构件索引"') +
       "</div></div>"
     );
   }
@@ -800,7 +801,7 @@
         ? '<label class="find-part">' +
           icon("search") +
           '<input id="searchPart" type="search" placeholder="搜索构件编号或类别" aria-label="搜索构件编号或类别"></label><div class="list-summary" id="resultCount"></div><div class="part-list" id="partList"></div>'
-        : '<div class="guide-copy"><h3>结构全层</h3><p>本次展示仁寿县普惠型养老项目（一期）1# 楼结构一层 R2，包含基础、上下支承、一层主体和楼梯。364 个实体取自同一份 Rhino 模型。</p><h3>审查进度</h3><p>391 个候选中，313 个已通过图据复核，77 个待核，1 个排除。候选数与实体数分别统计。构件属性保留建模采用的标高、待核状态及原始说明。</p><h3>建筑专业范围</h3><p>本页的建筑证据取自 2026 年 12 月 1 日的建筑墙体 R2 代表区。图窗记录整墙和局部的未建范围。主画布展示独立的结构一层 R2。</p><h3>来源记录</h3><p class="mono">L01-20261201-R2 / review / model.3dm</p><p>源图为 S-1#楼_t3.dwg。构件编号可回查 Rhino GUID，图纸对照保留工程图号、标题句柄和定位依据。</p><details><summary>模型 SHA-256</summary><code>' +
+        : '<div class="guide-copy"><h3>结构全层</h3><p>本次展示仁寿县普惠型养老项目（一期）1# 楼结构一层 R2，包含基础、上下支承、一层主体和楼梯。364 个实体取自同一份 Rhino 模型。</p><h3>审查进度</h3><p>391 个候选中，313 个已通过图据复核，77 个待核，1 个排除。候选数与实体数分别统计。构件属性保留建模采用的标高、待核状态及原始说明。</p><h3>建筑专业范围</h3><p>本页问题清单保留了建筑墙体 R2 代表区的 8 条缺资料记录。查看整层建筑墙体及其结构参考，请打开<a href="architecture/index.html">建筑 · 基础至一层</a>。</p><h3>来源记录</h3><p class="mono">L01-20261201-R2 / review / model.3dm</p><p>源图为 S-1#楼_t3.dwg。构件编号可回查 Rhino GUID，图纸对照保留工程图号、标题句柄和定位依据。</p><details><summary>模型 SHA-256</summary><code>' +
           escape(window.R2Snapshot?.hash || "") +
           "</code></details></div>");
     $("#dialog").setAttribute("aria-labelledby", "dialogTitle");

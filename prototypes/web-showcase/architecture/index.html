@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark"><link rel="icon" href="data:,">
+<title>1# 楼建筑模型 · 基础至一层</title>
+<link rel="stylesheet" href="viewer.css">
+</head>
+<body>
+<header class="mast"><div class="brand"><span class="mark" aria-hidden="true"></span><div><strong>建筑模型</strong><small>仁寿县普惠型养老项目（一期）</small></div></div><div class="mast-links"><button id="paperToggle" aria-expanded="false" aria-controls="paperPanel">查看图纸</button><a href="../index.html">返回成果页</a></div></header>
+<main>
+<aside class="catalog">
+  <div class="panel-heading"><span>图层</span><span class="mono" id="total"></span></div>
+  <div class="presets"><button id="mainLayers">实体视图</button><button id="allLayers">全部</button></div>
+  <div id="layerList" class="layers"></div>
+  <label class="search-label" for="search">查找构件</label>
+  <input type="search" id="search" placeholder="编号、源句柄或 GUID" autocomplete="off">
+  <div id="searchStatus" class="muted" aria-live="polite"></div>
+  <div id="results" class="results"></div>
+</aside>
+<section class="scene">
+  <header class="scene-head"><div><span class="eyebrow">1# 楼 / 建筑专业</span><h1>基础至一层</h1></div><span class="review">整层待人工核定</span></header>
+  <div id="stage"><canvas id="model" tabindex="0" aria-label="三维建筑模型，拖动旋转、Shift 拖动平移、滚轮缩放、点选对象"></canvas><canvas id="ink" aria-hidden="true"></canvas><span id="noModel" hidden>当前没有可见对象</span></div>
+  <div class="modelbar"><div class="poses"><button id="angle">轴测视图</button><button id="modelFit">复位</button></div><span id="viewCount" class="mono"></span></div>
+  <div class="gesture">拖动旋转　·　Shift 拖动平移　·　滚轮缩放</div>
+</section>
+<aside class="inspector"><div class="panel-heading"><span>构件信息</span><span class="mono">mm</span></div><div id="properties" aria-live="polite"></div></aside>
+<section id="paperPanel" hidden aria-label="关联图纸">
+  <div class="paper-head"><div><span class="eyebrow">图纸证据</span><h2 id="paperTitle">关联图纸</h2></div><button id="paperClose">关闭</button></div>
+  <div class="paper-tools"><select id="paperKind" aria-label="选择图纸"></select><button id="paperFit">构件位置</button><button id="paperAll">全幅</button><a id="paperFile" target="_blank" rel="noopener">打开原图 PDF</a></div>
+  <div class="paper-stage"><canvas id="paper" tabindex="0" aria-label="原图预览。拖动平移，滚轮缩放"></canvas><object id="pdfViewer" type="application/pdf" hidden></object></div>
+  <footer id="paperNote"></footer>
+</section></main>
+<script src="assets/geometry.js"></script><script src="assets/properties.js"></script><script src="assets/papers.js"></script><script src="assets/camera.js"></script><script src="viewer.js"></script><script src="paper.js"></script>
+</body></html>
