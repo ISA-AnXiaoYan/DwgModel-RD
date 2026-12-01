@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="data:," />
+    <title>1# 楼 · 五层验证模型台</title>
+    <link rel="stylesheet" href="viewer.css" />
+    <link rel="stylesheet" href="evidence.css" />
+    <script defer src="data/catalog.js"></script>
+    <script defer src="data/sealed.js"></script>
+    <script defer src="data/admissions.js"></script>
+    <script defer src="portable.js"></script>
+    <script defer src="evidence.js"></script>
+    <script defer src="scene.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header class="mast">
+      <div class="brand">
+        <span class="mark" aria-hidden="true">▰</span
+        ><strong>建筑图集<small>MODEL ATLAS</small></strong>
+      </div>
+      <span class="project">仁寿县普惠型养老项目（一期）</span
+      ><a class="home-link" href="../index.html">返回成果主页</a><button id="about" type="button">样本与指纹</button>
+    </header>
+    <main>
+      <section class="heading">
+        <div>
+          <p class="overline"><i></i>1# 楼　/　独立验证</p>
+          <h1 id="title">五层成果阅览</h1>
+        </div>
+        <div class="selectors">
+          <label
+            >楼层<select id="floor">
+              <option value="L05">五层 · L05</option>
+              <option value="L01">一层 · 回归</option>
+            </select></label
+          >
+          <label
+            >专业<select id="discipline">
+              <option value="structure">结构</option>
+              <option value="architecture">建筑</option>
+            </select></label
+          >
+          <label>交付版本<select id="version"></select></label>
+        </div>
+      </section>
+      <article class="workspace">
+        <div class="bar">
+          <div class="bar-title">
+            <span class="sigil"></span><b id="workspaceName">结构模型</b
+            ><code id="floorTag">L05</code>
+          </div>
+          <nav aria-label="阅览工具">
+            <button type="button" data-action="layers">图层与对象</button
+            ><button type="button" data-action="issues">待核与缺项</button
+            ><button type="button" data-action="paper">图模对照</button>
+          </nav>
+        </div>
+        <p id="runWarning" hidden></p>
+        <div id="layout">
+          <aside id="objects" class="side" hidden>
+            <div class="pane-head">
+              <h2>图层与对象</h2>
+              <button
+                type="button"
+                data-action="layers"
+                aria-label="收起对象索引"
+              >
+                ×
+              </button>
+            </div>
+            <div id="layers"></div>
+            <label class="search"
+              ><span>查找构件</span
+              ><input
+                id="search"
+                type="search"
+                placeholder="编号、GUID、属性或推测依据" /></label
+            ><select id="fieldFilter" aria-label="对象的参数与属性范围">
+              <option value="all">全部对象</option>
+              <option value="inferred">含推测参数</option>
+              <option value="read">含实读绑定属性</option>
+              <option value="xy">曲线或点定位</option>
+            </select>
+            <p id="matches" class="muted"></p>
+            <div id="results"></div>
+          </aside>
+          <section class="stage" id="stage" aria-label="三维视口">
+            <div id="canvasSlot"></div>
+            <div id="sceneTag">
+              <span id="viewTag">模型视口</span><span id="unitTag"></span>
+            </div>
+            <section class="empty" id="empty" aria-live="polite">
+              <div class="filemark" aria-hidden="true">
+                <svg
+                  viewBox="0 0 40 40"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                >
+                  <path
+                    d="M10 4h14l7 7v25H10zM24 4v8h7M15 18h11m-11 5h7m-7 5h5"
+                  />
+                </svg>
+              </div>
+              <small id="emptyCode"></small>
+              <h2 id="emptyTitle"></h2>
+              <p id="emptyText"></p>
+              <div id="emptyLinks"></div>
+            </section>
+            <div id="camera" class="camera" hidden>
+              <button type="button" data-action="reset">复位</button
+              ><button type="button" data-action="plan">俯视</button
+              ><button type="button" data-action="minus" aria-label="缩小模型">
+                −</button
+              ><button type="button" data-action="plus" aria-label="放大模型">
+                ＋
+              </button>
+            </div>
+          </section>
+          <aside id="details" class="side" hidden>
+            <div class="pane-head">
+              <h2 id="detailsTitle">对象属性</h2>
+              <button
+                data-action="clear"
+                type="button"
+                aria-label="收起属性或事项"
+              >
+                ×
+              </button>
+            </div>
+            <div id="detailContent"></div>
+            <div id="detailActions"></div>
+          </aside>
+          <section id="paper" class="paper" hidden>
+            <div class="pane-head">
+              <h2>图纸与定位依据</h2>
+              <button data-action="paper" type="button" aria-label="收起图纸">
+                ×
+              </button>
+            </div>
+            <div id="paperContent"></div>
+          </section>
+        </div>
+        <footer class="status">
+          <span><i></i><span id="stageStatus" role="status"></span></span
+          ><span id="cameraStatus"></span>
+        </footer>
+      </article>
+      <div class="bottom">
+        <span id="batchLabel"></span
+        ><button id="refresh" type="button" title="重新读取本地交付索引">
+          重新读取交付
+        </button>
+      </div>
+    </main>
+    <dialog id="info">
+      <form method="dialog">
+        <h2>样本与指纹</h2>
+        <button aria-label="关闭版本说明">×</button>
+      </form>
+      <div id="infoContent"></div>
+    </dialog>
+    <noscript>离线三维浏览需要浏览器启用 JavaScript。</noscript>
+  </body>
+</html>

@@ -1,0 +1,62 @@
+[
+  {
+    "runId": "L05-F0",
+    "modelSha256": "d93009017bc65ad8403b7838161f1ed8f480c38e3f60316fa1cb19760497026c",
+    "objects": 352,
+    "sourceReferences": 1940,
+    "lineworkCropsAndFrames": 851,
+    "producerReadbackPassed": false,
+    "contractStatus": "fail",
+    "errors": 704,
+    "warnings": 366,
+    "humanAcceptance": "NOT_ASSESSED"
+  },
+  {
+    "runId": "L05-I1",
+    "modelSha256": "21241af944160a689d65912e6ee03df11841010af701922ebdf9b1f6276012da",
+    "objects": 358,
+    "sourceReferences": 2427,
+    "lineworkCropsAndFrames": 886,
+    "producerReadbackPassed": true,
+    "contractStatus": "pass",
+    "errors": 0,
+    "warnings": 190,
+    "humanAcceptance": "NOT_ASSESSED"
+  },
+  {
+    "runId": "L05-A0",
+    "modelSha256": null,
+    "objects": 0,
+    "sourceReferences": 0,
+    "lineworkCropsAndFrames": 0,
+    "producerReadbackPassed": null,
+    "contractStatus": "fail",
+    "errors": 1,
+    "warnings": 3,
+    "humanAcceptance": "NOT_ASSESSED"
+  },
+  {
+    "runId": "L05-A1",
+    "modelSha256": "e71126eb61f745ab7a4df4e0bc61cb983f7034735fa96d491be03bc138a1f102",
+    "objects": 594,
+    "sourceReferences": 1250,
+    "lineworkCropsAndFrames": 288,
+    "producerReadbackPassed": false,
+    "contractStatus": "fail",
+    "errors": 1189,
+    "warnings": 61,
+    "humanAcceptance": "NOT_ASSESSED"
+  },
+  {
+    "runId": "L05-A10",
+    "modelSha256": "1db49cd8a286fc28ff4fbbc93f2f241bf7a118cde8f7435b670b6cd328233610",
+    "objects": 706,
+    "sourceReferences": 2726,
+    "lineworkCropsAndFrames": 922,
+    "producerReadbackPassed": true,
+    "contractStatus": "fail",
+    "errors": 1,
+    "warnings": 3,
+    "humanAcceptance": "NOT_ASSESSED"
+  }
+]

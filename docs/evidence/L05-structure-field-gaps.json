@@ -1,0 +1,1827 @@
+{
+  "scope": "契约已登记为 inferred、独立打开 .3dm 后缺少显式状态的结构字段。按同一版稳定构件号和字段名匹配。未登记却应为推测的字段由独立语义检查另列。",
+  "versions": {
+    "L05-F0": {
+      "model_sha256": "d93009017bc65ad8403b7838161f1ed8f480c38e3f60316fa1cb19760497026c",
+      "contract_sha256": "7ecfecdc2786d901ec2414fa3a9673efaeb47a13acb5989b1f22dedaec7f1ea6",
+      "independent_native_field_audit_sha256": "c98878c1538e8da8ae4e9f6446d95364558f1fbeff913b516c983878a21feb76",
+      "declared_inferred_fields": 295,
+      "explicit_in_native_model": 236,
+      "missing_explicit_native_mark": [
+        {
+          "id": "L05-B-0001",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "26f579de-a863-4ad2-b6a2-b26a1a6bb3db"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "FBA"
+          ]
+        },
+        {
+          "id": "L05-B-0001",
+          "field": "beam_name",
+          "adopted": "LLk14(2)",
+          "unit": null,
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "26f579de-a863-4ad2-b6a2-b26a1a6bb3db"
+          ],
+          "sources": [
+            "AB54"
+          ]
+        },
+        {
+          "id": "L05-B-0008",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "501f2f88-a902-4c3b-91ba-b70c93ed6ca7"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "FBA"
+          ]
+        },
+        {
+          "id": "L05-B-0008",
+          "field": "beam_name",
+          "adopted": "LLk12(2)",
+          "unit": null,
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "501f2f88-a902-4c3b-91ba-b70c93ed6ca7"
+          ],
+          "sources": [
+            "AB48"
+          ]
+        },
+        {
+          "id": "L05-B-0019",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "5b5db9ae-54c0-4db7-8d88-d2c7c420f429"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "FBA"
+          ]
+        },
+        {
+          "id": "L05-B-0019",
+          "field": "beam_name",
+          "adopted": "KL11(2)",
+          "unit": null,
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "5b5db9ae-54c0-4db7-8d88-d2c7c420f429"
+          ],
+          "sources": [
+            "AEED"
+          ]
+        },
+        {
+          "id": "L05-B-0021",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "cbc204dc-8713-4fca-ae6b-43dcce6448a5"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "FBA"
+          ]
+        },
+        {
+          "id": "L05-B-0021",
+          "field": "beam_name",
+          "adopted": "KL11(2)",
+          "unit": null,
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "cbc204dc-8713-4fca-ae6b-43dcce6448a5"
+          ],
+          "sources": [
+            "AEED"
+          ]
+        },
+        {
+          "id": "L05-B-0040",
+          "field": "top_mm",
+          "adopted": 14300.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "5eb7c4eb-aaec-4608-99f9-93cfd5852729"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "1CAB/1CC2",
+            "FBA",
+            "9D75"
+          ]
+        },
+        {
+          "id": "L05-B-0043",
+          "field": "top_mm",
+          "adopted": 14300.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "f6d56b78-6340-45c8-a1f7-4d2f3b0309c0"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "1CAB/1CBD",
+            "FBA",
+            "9D75"
+          ]
+        },
+        {
+          "id": "L05-B-0044",
+          "field": "top_mm",
+          "adopted": 14300.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "deaadc06-ca66-4daa-87ba-d1550f3b23ed"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "1CAB/1CC1",
+            "FBA",
+            "9D75"
+          ]
+        },
+        {
+          "id": "L05-B-0056",
+          "field": "top_mm",
+          "adopted": 14300.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "100009d4-93e7-4267-95a1-6628385e91d9"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "1CAB/1CBB",
+            "FBA",
+            "9D75"
+          ]
+        },
+        {
+          "id": "L05-B-0057",
+          "field": "top_mm",
+          "adopted": 14300.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "0e8dd44f-a585-4f95-84cc-3914f8ed11e2"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "1CAB/1CBF",
+            "FBA",
+            "9D75"
+          ]
+        },
+        {
+          "id": "L05-B-0073",
+          "field": "top_mm",
+          "adopted": 14300.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "f308e121-6beb-47b7-bb30-14056a69eb02"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "1CAB/1CB9",
+            "FBA",
+            "9D75"
+          ]
+        },
+        {
+          "id": "L05-B-0086",
+          "field": "top_mm",
+          "adopted": 14300.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "b2ae0241-087e-4430-bbb8-c6e4eb9fc228"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "1CAB/1CB7",
+            "FBA",
+            "9D75"
+          ]
+        },
+        {
+          "id": "L05-B-0091",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "a7136018-96c3-44b2-bb11-8a038e0a4d4a"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "FBA"
+          ]
+        },
+        {
+          "id": "L05-B-0091",
+          "field": "beam_name",
+          "adopted": "LLk17(4)",
+          "unit": null,
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "a7136018-96c3-44b2-bb11-8a038e0a4d4a"
+          ],
+          "sources": [
+            "AB6E"
+          ]
+        },
+        {
+          "id": "L05-B-0092",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "6001387e-b153-4602-a545-08357205f5ba"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "FBA"
+          ]
+        },
+        {
+          "id": "L05-B-0092",
+          "field": "beam_name",
+          "adopted": "LLk17(4)",
+          "unit": null,
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "6001387e-b153-4602-a545-08357205f5ba"
+          ],
+          "sources": [
+            "AB6E"
+          ]
+        },
+        {
+          "id": "L05-B-0094",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "cb478bfb-5a2e-4082-a76e-a6b03319bcc9"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "FBA"
+          ]
+        },
+        {
+          "id": "L05-B-0094",
+          "field": "beam_name",
+          "adopted": "LLk17(4)",
+          "unit": null,
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "cb478bfb-5a2e-4082-a76e-a6b03319bcc9"
+          ],
+          "sources": [
+            "AB6E"
+          ]
+        },
+        {
+          "id": "L05-B-0095",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "1698e323-88cc-465b-b196-b098bfbd9496"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "FBA"
+          ]
+        },
+        {
+          "id": "L05-B-0095",
+          "field": "beam_name",
+          "adopted": "KL8(3)",
+          "unit": null,
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "1698e323-88cc-465b-b196-b098bfbd9496"
+          ],
+          "sources": [
+            "AB7F"
+          ]
+        },
+        {
+          "id": "L05-B-0096",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "4a32ed50-24b8-49d7-8f44-2636b234b607"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "FBA"
+          ]
+        },
+        {
+          "id": "L05-B-0096",
+          "field": "beam_name",
+          "adopted": "KL8(3)",
+          "unit": null,
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "4a32ed50-24b8-49d7-8f44-2636b234b607"
+          ],
+          "sources": [
+            "AB7F"
+          ]
+        },
+        {
+          "id": "L05-B-0103",
+          "field": "top_mm",
+          "adopted": 14300.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "b3e36f92-1dc8-4696-b424-bdaf3f4e23a8"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "1CAB/1CB3",
+            "1CAB/1CB4",
+            "1CAB/1CB5",
+            "1CAB/1CB6",
+            "FBA",
+            "9D75"
+          ]
+        },
+        {
+          "id": "L05-B-0106",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "1aae699a-760f-4c41-9641-39f6e9184d2d"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "FBA"
+          ]
+        },
+        {
+          "id": "L05-B-0106",
+          "field": "beam_name",
+          "adopted": "KL7(4)",
+          "unit": null,
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "1aae699a-760f-4c41-9641-39f6e9184d2d"
+          ],
+          "sources": [
+            "AB6A"
+          ]
+        },
+        {
+          "id": "L05-B-0116",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "035e0bb5-ec8e-4dbe-8930-c5f7475ffdbc"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "FBA"
+          ]
+        },
+        {
+          "id": "L05-B-0116",
+          "field": "beam_name",
+          "adopted": "LLk19(3)",
+          "unit": null,
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "035e0bb5-ec8e-4dbe-8930-c5f7475ffdbc"
+          ],
+          "sources": [
+            "AB5D"
+          ]
+        },
+        {
+          "id": "L05-B-0118",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "3f38bfba-4fd5-48b1-84ae-ee48b7190fa7"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "FBA"
+          ]
+        },
+        {
+          "id": "L05-B-0118",
+          "field": "beam_name",
+          "adopted": "LLk19(3)",
+          "unit": null,
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "3f38bfba-4fd5-48b1-84ae-ee48b7190fa7"
+          ],
+          "sources": [
+            "AB5D"
+          ]
+        },
+        {
+          "id": "L05-B-0132",
+          "field": "top_mm",
+          "adopted": 14300.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "03486411-c3a6-4efc-b3ae-5e03db0517d6"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "1CAB/1CB0",
+            "1CAB/1CB1",
+            "1CAB/1CB2",
+            "FBA",
+            "9D75"
+          ]
+        },
+        {
+          "id": "L05-B-0142",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "78fbb0a3-d331-48c6-b4ca-458bfa887c69"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "FBA"
+          ]
+        },
+        {
+          "id": "L05-B-0142",
+          "field": "beam_name",
+          "adopted": "LLk18(3)",
+          "unit": null,
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "78fbb0a3-d331-48c6-b4ca-458bfa887c69"
+          ],
+          "sources": [
+            "AB65"
+          ]
+        },
+        {
+          "id": "L05-B-0144",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "9da9648c-bcf4-4a5d-b08d-8df8c3014398"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "FBA"
+          ]
+        },
+        {
+          "id": "L05-B-0144",
+          "field": "beam_name",
+          "adopted": "LLk18(3)",
+          "unit": null,
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "9da9648c-bcf4-4a5d-b08d-8df8c3014398"
+          ],
+          "sources": [
+            "AB65"
+          ]
+        },
+        {
+          "id": "L05-P-0033-1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "e94ab0ec-eb35-4037-8d53-ba43fc285cf1"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/C91",
+            "ACE/C92"
+          ]
+        },
+        {
+          "id": "L05-P-0034-1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "ded1672e-e18d-4638-be8b-744691476ee5"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/C93",
+            "ACE/C94"
+          ]
+        },
+        {
+          "id": "L05-P-0035-1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "bf40b537-f256-4ab3-b6e3-d629b20bb4a6"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/C95",
+            "ACE/C96"
+          ]
+        },
+        {
+          "id": "L05-P-0036-1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "6c5a8450-5c9c-4133-9d07-6f6ecc7ea672"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/C97",
+            "ACE/C98"
+          ]
+        },
+        {
+          "id": "L05-P-0037-1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "3651f541-5795-4a95-8b3a-7348b44c49d8"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/C99",
+            "ACE/C9A"
+          ]
+        },
+        {
+          "id": "L05-P-0038-1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "b7794d90-2894-4eb5-906a-b28ccb6253ff"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/C9B",
+            "ACE/C9C"
+          ]
+        },
+        {
+          "id": "L05-P-0048-1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "f941d76e-87cb-48ff-9b66-02357c204287"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/C8D",
+            "ACE/C90"
+          ]
+        },
+        {
+          "id": "L05-P-0049-1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "2536e83e-8e5e-4e13-bc73-045438c9cc44"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/C9D",
+            "ACE/C9E"
+          ]
+        },
+        {
+          "id": "L05-P-0052-1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "271465d8-d2b0-40fe-8ab0-e951cc821580"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/CD3",
+            "ACE/CD2"
+          ]
+        },
+        {
+          "id": "L05-P-0101-1-t1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "ab6e6821-3def-41eb-9fc3-c927281f329a"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/CC0",
+            "ACE/CBF"
+          ]
+        },
+        {
+          "id": "L05-P-0101-1-t2",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "1bab4f5e-6b72-4bf2-98bf-16dbf6644026"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/CC0",
+            "ACE/CBF"
+          ]
+        },
+        {
+          "id": "L05-P-0105-1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "9bb1c824-e5b6-4ec5-a4d0-bcb9225d4b63"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/CAB",
+            "ACE/CAC"
+          ]
+        },
+        {
+          "id": "L05-P-0107-1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "1bbc868b-9eaf-40e3-9bad-2e3668e91fe9"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/C9F",
+            "ACE/CA0"
+          ]
+        },
+        {
+          "id": "L05-P-0108-1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "c38f804e-9bdf-404d-b0f8-173dd32a34aa"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/CA9",
+            "ACE/CAA"
+          ]
+        },
+        {
+          "id": "L05-P-0122-1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "d03a925a-ec53-40f3-b861-dddb14209023"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/CA1",
+            "ACE/CA2"
+          ]
+        },
+        {
+          "id": "L05-P-0123-1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "d98c599f-c6f5-4eae-9670-746d0fc34c4d"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/CA3",
+            "ACE/CA4"
+          ]
+        },
+        {
+          "id": "L05-P-0124-1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "a91d746d-14ad-4345-919e-d53183a9d7f3"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/CA5",
+            "ACE/CA6"
+          ]
+        },
+        {
+          "id": "L05-P-0125-1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "8d4386d5-98cf-48f1-b997-e335a2d8eb06"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/CA7",
+            "ACE/CA8"
+          ]
+        },
+        {
+          "id": "L05-P-0126-1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "a02b95af-0868-4d49-b756-af6a60c01dfa"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/C9F",
+            "ACE/CA0"
+          ]
+        },
+        {
+          "id": "L05-P-0137-2-t1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "db622f03-f8a1-4e65-8d8b-a3fe5e4d5176"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/CC0",
+            "ACE/CBF"
+          ]
+        },
+        {
+          "id": "L05-P-0137-2-t2",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "4a53b168-02bc-47b2-8afd-441aac82c480"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/CC0",
+            "ACE/CBF"
+          ]
+        },
+        {
+          "id": "L05-P-0144-1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "17fad047-f0a7-41e3-9c41-3f3db5c48fbd"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/C9F",
+            "ACE/CA0"
+          ]
+        }
+      ]
+    },
+    "L05-I1": {
+      "model_sha256": "21241af944160a689d65912e6ee03df11841010af701922ebdf9b1f6276012da",
+      "contract_sha256": "2c4b20aa619c44bbc656cae2bf7b134467feaaaa0744fec94bc802aa11ea1fb4",
+      "independent_native_field_audit_sha256": "83ccf075a757a2a091a32366c6fc838f1275af8063d11d1ac8260e3b00ea2ccc",
+      "declared_inferred_fields": 323,
+      "explicit_in_native_model": 264,
+      "missing_explicit_native_mark": [
+        {
+          "id": "L05-B-0001",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "f3ed7209-472a-4c80-b74f-22ebf96354aa"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "FBA"
+          ]
+        },
+        {
+          "id": "L05-B-0001",
+          "field": "beam_name",
+          "adopted": "LLk14(2)",
+          "unit": null,
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "f3ed7209-472a-4c80-b74f-22ebf96354aa"
+          ],
+          "sources": [
+            "AB54"
+          ]
+        },
+        {
+          "id": "L05-B-0008",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "d48e96d6-6e86-4857-98bf-c1b9020b6808"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "FBA"
+          ]
+        },
+        {
+          "id": "L05-B-0008",
+          "field": "beam_name",
+          "adopted": "LLk12(2)",
+          "unit": null,
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "d48e96d6-6e86-4857-98bf-c1b9020b6808"
+          ],
+          "sources": [
+            "AB48"
+          ]
+        },
+        {
+          "id": "L05-B-0019",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "8e3caacb-3842-4121-abee-410cc9dec37e"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "FBA"
+          ]
+        },
+        {
+          "id": "L05-B-0019",
+          "field": "beam_name",
+          "adopted": "KL11(2)",
+          "unit": null,
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "8e3caacb-3842-4121-abee-410cc9dec37e"
+          ],
+          "sources": [
+            "AEED"
+          ]
+        },
+        {
+          "id": "L05-B-0021",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "b0048371-5841-4229-98f6-0e5464038708"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "FBA"
+          ]
+        },
+        {
+          "id": "L05-B-0021",
+          "field": "beam_name",
+          "adopted": "KL11(2)",
+          "unit": null,
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "b0048371-5841-4229-98f6-0e5464038708"
+          ],
+          "sources": [
+            "AEED"
+          ]
+        },
+        {
+          "id": "L05-B-0040",
+          "field": "top_mm",
+          "adopted": 14300.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "e0f6ed1f-afe0-4740-82af-fbab32a2b716"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "1CAB/1CC2",
+            "FBA",
+            "9D75"
+          ]
+        },
+        {
+          "id": "L05-B-0043",
+          "field": "top_mm",
+          "adopted": 14300.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "6099c089-7b42-4be1-b6f1-e1164ae4293a"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "1CAB/1CBD",
+            "FBA",
+            "9D75"
+          ]
+        },
+        {
+          "id": "L05-B-0044",
+          "field": "top_mm",
+          "adopted": 14300.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "2735f8ee-ec09-46cc-b346-5383c5d422ec"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "1CAB/1CC1",
+            "FBA",
+            "9D75"
+          ]
+        },
+        {
+          "id": "L05-B-0056",
+          "field": "top_mm",
+          "adopted": 14300.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "266e30f1-4740-468f-9b1c-624f2dcfeb11"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "1CAB/1CBB",
+            "FBA",
+            "9D75"
+          ]
+        },
+        {
+          "id": "L05-B-0057",
+          "field": "top_mm",
+          "adopted": 14300.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "25e41504-d6b4-4dbb-b73d-49ecebeb3961"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "1CAB/1CBF",
+            "FBA",
+            "9D75"
+          ]
+        },
+        {
+          "id": "L05-B-0073",
+          "field": "top_mm",
+          "adopted": 14300.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "8d61769c-8c95-44eb-9610-d37c45f7b08b"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "1CAB/1CB9",
+            "FBA",
+            "9D75"
+          ]
+        },
+        {
+          "id": "L05-B-0086",
+          "field": "top_mm",
+          "adopted": 14300.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "5fa5bdd1-fbb4-4cff-9ca7-17f941594b3f"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "1CAB/1CB7",
+            "FBA",
+            "9D75"
+          ]
+        },
+        {
+          "id": "L05-B-0091",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "f1a4ce02-7270-4c7e-a2c6-2d37ee06d40f"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "FBA"
+          ]
+        },
+        {
+          "id": "L05-B-0091",
+          "field": "beam_name",
+          "adopted": "LLk17(4)",
+          "unit": null,
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "f1a4ce02-7270-4c7e-a2c6-2d37ee06d40f"
+          ],
+          "sources": [
+            "AB6E"
+          ]
+        },
+        {
+          "id": "L05-B-0092",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "2b1b661d-3c56-443a-ac76-6e715ba2bbaa"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "FBA"
+          ]
+        },
+        {
+          "id": "L05-B-0092",
+          "field": "beam_name",
+          "adopted": "LLk17(4)",
+          "unit": null,
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "2b1b661d-3c56-443a-ac76-6e715ba2bbaa"
+          ],
+          "sources": [
+            "AB6E"
+          ]
+        },
+        {
+          "id": "L05-B-0094",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "1a4355ac-f9cb-413a-97d5-56d96776e9a4"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "FBA"
+          ]
+        },
+        {
+          "id": "L05-B-0094",
+          "field": "beam_name",
+          "adopted": "LLk17(4)",
+          "unit": null,
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "1a4355ac-f9cb-413a-97d5-56d96776e9a4"
+          ],
+          "sources": [
+            "AB6E"
+          ]
+        },
+        {
+          "id": "L05-B-0095",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "6eaaf01b-5180-42b6-86ef-3454f2b00570"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "FBA"
+          ]
+        },
+        {
+          "id": "L05-B-0095",
+          "field": "beam_name",
+          "adopted": "KL8(3)",
+          "unit": null,
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "6eaaf01b-5180-42b6-86ef-3454f2b00570"
+          ],
+          "sources": [
+            "AB7F"
+          ]
+        },
+        {
+          "id": "L05-B-0096",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "99d69b25-0c5c-4616-8f85-e433571bb104"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "FBA"
+          ]
+        },
+        {
+          "id": "L05-B-0096",
+          "field": "beam_name",
+          "adopted": "KL8(3)",
+          "unit": null,
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "99d69b25-0c5c-4616-8f85-e433571bb104"
+          ],
+          "sources": [
+            "AB7F"
+          ]
+        },
+        {
+          "id": "L05-B-0103",
+          "field": "top_mm",
+          "adopted": 14300.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "db0a24c7-1ac6-40d5-a6a9-16e68c0463f0"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "1CAB/1CB3",
+            "1CAB/1CB4",
+            "1CAB/1CB5",
+            "1CAB/1CB6",
+            "FBA",
+            "9D75"
+          ]
+        },
+        {
+          "id": "L05-B-0106",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "0dcbb947-fc55-4625-a021-0e17c884e2ce"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "FBA"
+          ]
+        },
+        {
+          "id": "L05-B-0106",
+          "field": "beam_name",
+          "adopted": "KL7(4)",
+          "unit": null,
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "0dcbb947-fc55-4625-a021-0e17c884e2ce"
+          ],
+          "sources": [
+            "AB6A"
+          ]
+        },
+        {
+          "id": "L05-B-0116",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "31bd9f4f-8085-4413-8f16-52c18078693b"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "FBA"
+          ]
+        },
+        {
+          "id": "L05-B-0116",
+          "field": "beam_name",
+          "adopted": "LLk19(3)",
+          "unit": null,
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "31bd9f4f-8085-4413-8f16-52c18078693b"
+          ],
+          "sources": [
+            "AB5D"
+          ]
+        },
+        {
+          "id": "L05-B-0118",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "490e15c2-0bcd-4479-a34e-225ea11c1c1c"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "FBA"
+          ]
+        },
+        {
+          "id": "L05-B-0118",
+          "field": "beam_name",
+          "adopted": "LLk19(3)",
+          "unit": null,
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "490e15c2-0bcd-4479-a34e-225ea11c1c1c"
+          ],
+          "sources": [
+            "AB5D"
+          ]
+        },
+        {
+          "id": "L05-B-0132",
+          "field": "top_mm",
+          "adopted": 14300.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "511a401e-c71c-4da3-ac89-d2508ee93f42"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "1CAB/1CB0",
+            "1CAB/1CB1",
+            "1CAB/1CB2",
+            "FBA",
+            "9D75"
+          ]
+        },
+        {
+          "id": "L05-B-0142",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "bb983735-1660-4997-ad04-76db63c7b1e5"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "FBA"
+          ]
+        },
+        {
+          "id": "L05-B-0142",
+          "field": "beam_name",
+          "adopted": "LLk18(3)",
+          "unit": null,
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "bb983735-1660-4997-ad04-76db63c7b1e5"
+          ],
+          "sources": [
+            "AB65"
+          ]
+        },
+        {
+          "id": "L05-B-0144",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "0f698bad-93f9-455e-8518-047362c8cd4e"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBB",
+            "FBA"
+          ]
+        },
+        {
+          "id": "L05-B-0144",
+          "field": "beam_name",
+          "adopted": "LLk18(3)",
+          "unit": null,
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "0f698bad-93f9-455e-8518-047362c8cd4e"
+          ],
+          "sources": [
+            "AB65"
+          ]
+        },
+        {
+          "id": "L05-P-0033-1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "f62e630d-a45f-4aa9-96c0-d0bc1fcd6e21"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/C91",
+            "ACE/C92"
+          ]
+        },
+        {
+          "id": "L05-P-0034-1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "62be38fb-4caf-4354-8405-58c5c1228e82"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/C93",
+            "ACE/C94"
+          ]
+        },
+        {
+          "id": "L05-P-0035-1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "b8c606b0-ed74-4985-b46f-49ca35f8962c"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/C95",
+            "ACE/C96"
+          ]
+        },
+        {
+          "id": "L05-P-0036-1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "5333fe00-d83a-4b35-bb69-94a2b6860ba3"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/C97",
+            "ACE/C98"
+          ]
+        },
+        {
+          "id": "L05-P-0037-1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "6dd0dc79-74d8-47cf-a061-8071f6b53fc9"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/C99",
+            "ACE/C9A"
+          ]
+        },
+        {
+          "id": "L05-P-0038-1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "314136e7-c7a9-4f79-b9fd-8a0a064741ec"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/C9B",
+            "ACE/C9C"
+          ]
+        },
+        {
+          "id": "L05-P-0048-1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "18d4b97f-4141-436a-b936-8859c6bc7562"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/C8D",
+            "ACE/C90"
+          ]
+        },
+        {
+          "id": "L05-P-0049-1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "48a96d67-b8c7-4542-87ac-de84a9f82223"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/C9D",
+            "ACE/C9E"
+          ]
+        },
+        {
+          "id": "L05-P-0052-1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "32367959-890b-4d9e-926a-f41f437d8545"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/CD3",
+            "ACE/CD2"
+          ]
+        },
+        {
+          "id": "L05-P-0101-1-t1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "f5f4e3a2-dff2-428f-bc99-e8b13a98d9cc"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/CC0",
+            "ACE/CBF"
+          ]
+        },
+        {
+          "id": "L05-P-0101-1-t2",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "3c268800-ecf5-4ddb-b89f-955e49745320"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/CC0",
+            "ACE/CBF"
+          ]
+        },
+        {
+          "id": "L05-P-0105-1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "19ec0d0f-951d-445c-8326-c6af3c089c7b"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/CAB",
+            "ACE/CAC"
+          ]
+        },
+        {
+          "id": "L05-P-0107-1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "90961fcf-1f6e-43a9-b16f-78ab6e8927da"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/C9F",
+            "ACE/CA0"
+          ]
+        },
+        {
+          "id": "L05-P-0108-1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "f7e17fff-71b9-437e-a191-747f7ac53f6b"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/CA9",
+            "ACE/CAA"
+          ]
+        },
+        {
+          "id": "L05-P-0122-1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "39ebcbf0-c141-4cf0-b4f3-0a986c66a4ee"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/CA1",
+            "ACE/CA2"
+          ]
+        },
+        {
+          "id": "L05-P-0123-1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "0b9728ce-797f-463e-8c5c-92d6e80e6fa6"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/CA3",
+            "ACE/CA4"
+          ]
+        },
+        {
+          "id": "L05-P-0124-1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "a0945fca-1071-4568-a733-18e84716425a"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/CA5",
+            "ACE/CA6"
+          ]
+        },
+        {
+          "id": "L05-P-0125-1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "ac8bbb78-82ef-4686-95ed-adba19a876e3"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/CA7",
+            "ACE/CA8"
+          ]
+        },
+        {
+          "id": "L05-P-0126-1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "a185bef0-b3d0-4cf3-8320-3247a06dd5ea"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/C9F",
+            "ACE/CA0"
+          ]
+        },
+        {
+          "id": "L05-P-0137-2-t1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "c8094760-d162-4875-a2cc-36c974f4847b"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/CC0",
+            "ACE/CBF"
+          ]
+        },
+        {
+          "id": "L05-P-0137-2-t2",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "7d825544-702c-4aca-b2ed-b4ba8d892cd8"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/CC0",
+            "ACE/CBF"
+          ]
+        },
+        {
+          "id": "L05-P-0144-1",
+          "field": "top_mm",
+          "adopted": 14350.0,
+          "unit": "mm",
+          "model_field_status": "未显式分类",
+          "model_guid": [
+            "e7a65f5f-2b34-4bf8-9aef-86bbfd9e78cf"
+          ],
+          "sources": [
+            "399/3E5",
+            "FBA",
+            "ACE/C9F",
+            "ACE/CA0"
+          ]
+        }
+      ]
+    }
+  }
+}
