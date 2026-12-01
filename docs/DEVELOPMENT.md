@@ -17,6 +17,8 @@
 
 项目看板：Todo → In Progress → Done。`status:decision` 表示等待范围 / 预算决定；`status:proposed` 表示未排期；`type:risk` 表示必须跟踪的技术风险。Issue 创建并不授权其执行。
 
+[私有看板](https://github.com/users/ISA-AnXiaoYan/projects/3) 已关联本仓库，[任务索引](GITHUB-INDEX.md)列出所有条目。远端已启用离线 CI；分支 / PR 约定目前是流程要求，尚未设置服务器端分支保护规则。未指定人员和截止日，避免把建议当作已承诺排期。
+
 ## 验收层次
 
 1. **文件 / 仓库层**：哈希、导入清单、JSON 对账、代码静态语法、文档链接。GitHub Actions 只证明这一层。

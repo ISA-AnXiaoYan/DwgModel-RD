@@ -1,0 +1,146 @@
+{
+  "repository": "ISA-AnXiaoYan/DwgModel-RD",
+  "date": "2026-12-01",
+  "labels": [
+    "type:decision",
+    "type:research",
+    "type:risk",
+    "type:baseline",
+    "status:decision",
+    "status:proposed",
+    "priority:P0",
+    "priority:P1",
+    "priority:P2"
+  ],
+  "milestones": [
+    {
+      "number": 1,
+      "title": "M0 研发基线与决策",
+      "url": "https://github.com/ISA-AnXiaoYan/DwgModel-RD/milestone/1"
+    },
+    {
+      "number": 2,
+      "title": "M1 可复用流程",
+      "url": "https://github.com/ISA-AnXiaoYan/DwgModel-RD/milestone/2"
+    },
+    {
+      "number": 3,
+      "title": "M2 独立样本验证",
+      "url": "https://github.com/ISA-AnXiaoYan/DwgModel-RD/milestone/3"
+    },
+    {
+      "number": 4,
+      "title": "M3 后备方向评估",
+      "url": "https://github.com/ISA-AnXiaoYan/DwgModel-RD/milestone/4"
+    }
+  ],
+  "project": {
+    "closed": false,
+    "fields": {
+      "totalCount": 13
+    },
+    "id": "PVT_kwHOA0C4tc4BuGXB",
+    "items": {
+      "totalCount": 13
+    },
+    "number": 3,
+    "owner": {
+      "login": "ISA-AnXiaoYan",
+      "type": "User"
+    },
+    "public": false,
+    "readme": "",
+    "shortDescription": "可复用 DWG→Rhino 流程。基线已建立；研发任务待范围与投入决策。",
+    "title": "DwgModel-RD 研发管理",
+    "url": "https://github.com/users/ISA-AnXiaoYan/projects/3"
+  },
+  "issues": [
+    {
+      "number": 1,
+      "url": "https://github.com/ISA-AnXiaoYan/DwgModel-RD/issues/1",
+      "item_id": "PVTI_lAHOA0C4tc4BuGXBzhNcK18",
+      "status": "Todo"
+    },
+    {
+      "number": 2,
+      "url": "https://github.com/ISA-AnXiaoYan/DwgModel-RD/issues/2",
+      "item_id": "PVTI_lAHOA0C4tc4BuGXBzhNcLAA",
+      "status": "Done"
+    },
+    {
+      "number": 3,
+      "url": "https://github.com/ISA-AnXiaoYan/DwgModel-RD/issues/3",
+      "item_id": "PVTI_lAHOA0C4tc4BuGXBzhNcLJ0",
+      "status": "Todo"
+    },
+    {
+      "number": 4,
+      "url": "https://github.com/ISA-AnXiaoYan/DwgModel-RD/issues/4",
+      "item_id": "PVTI_lAHOA0C4tc4BuGXBzhNcLSM",
+      "status": "Todo"
+    },
+    {
+      "number": 5,
+      "url": "https://github.com/ISA-AnXiaoYan/DwgModel-RD/issues/5",
+      "item_id": "PVTI_lAHOA0C4tc4BuGXBzhNcLa8",
+      "status": "Todo"
+    },
+    {
+      "number": 6,
+      "url": "https://github.com/ISA-AnXiaoYan/DwgModel-RD/issues/6",
+      "item_id": "PVTI_lAHOA0C4tc4BuGXBzhNcLow",
+      "status": "Todo"
+    },
+    {
+      "number": 7,
+      "url": "https://github.com/ISA-AnXiaoYan/DwgModel-RD/issues/7",
+      "item_id": "PVTI_lAHOA0C4tc4BuGXBzhNcLzo",
+      "status": "Todo"
+    },
+    {
+      "number": 8,
+      "url": "https://github.com/ISA-AnXiaoYan/DwgModel-RD/issues/8",
+      "item_id": "PVTI_lAHOA0C4tc4BuGXBzhNcL9Y",
+      "status": "Todo"
+    },
+    {
+      "number": 9,
+      "url": "https://github.com/ISA-AnXiaoYan/DwgModel-RD/issues/9",
+      "item_id": "PVTI_lAHOA0C4tc4BuGXBzhNcMHk",
+      "status": "Todo"
+    },
+    {
+      "number": 10,
+      "url": "https://github.com/ISA-AnXiaoYan/DwgModel-RD/issues/10",
+      "item_id": "PVTI_lAHOA0C4tc4BuGXBzhNcMRU",
+      "status": "Todo"
+    },
+    {
+      "number": 11,
+      "url": "https://github.com/ISA-AnXiaoYan/DwgModel-RD/issues/11",
+      "item_id": "PVTI_lAHOA0C4tc4BuGXBzhNcMbo",
+      "status": "Todo"
+    },
+    {
+      "number": 12,
+      "url": "https://github.com/ISA-AnXiaoYan/DwgModel-RD/issues/12",
+      "item_id": "PVTI_lAHOA0C4tc4BuGXBzhNcMmo",
+      "status": "Todo"
+    },
+    {
+      "number": 13,
+      "url": "https://github.com/ISA-AnXiaoYan/DwgModel-RD/issues/13",
+      "item_id": "PVTI_lAHOA0C4tc4BuGXBzhNcM1E",
+      "status": "Todo"
+    }
+  ],
+  "repository_verification": {
+    "defaultBranchRef": {
+      "name": "main"
+    },
+    "isPrivate": true,
+    "nameWithOwner": "ISA-AnXiaoYan/DwgModel-RD",
+    "url": "https://github.com/ISA-AnXiaoYan/DwgModel-RD",
+    "visibility": "PRIVATE"
+  }
+}

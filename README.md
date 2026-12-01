@@ -6,7 +6,11 @@
 
 | 入口 | 内容 |
 | --- | --- |
+| [私有研发看板](https://github.com/users/ISA-AnXiaoYan/projects/3) | 4 个里程碑、13 项任务；1 项基线完成，12 项待决策 / 待排期 |
+| [决策 Issue #1](https://github.com/ISA-AnXiaoYan/DwgModel-RD/issues/1) | 选择下一阶段投入、样本与复核责任 |
+| [任务索引](docs/GITHUB-INDEX.md) | 具体研发任务与依赖 |
 | [方向横比与决策建议](docs/DECISION-2026-12-01.md) | 五条技术 / 产品路线、证据、投入和推荐 |
+| [本地浏览报告](docs/决策报告.html) | 克隆后在浏览器打开；GitHub 页面中可直接阅读上方 Markdown 版 |
 | [研发管理](docs/DEVELOPMENT.md) | 里程碑、Issue 流程、质量门、统计口径 |
 | [目标架构](docs/ARCHITECTURE.md) | 原生读取、统一证据、语义规则、Rhino 实体、审查闭环 |
 | [当前基线](baseline/2026-12-01/README.md) | 代码快照、验收记录、已知缺陷、原始路径与哈希 |
