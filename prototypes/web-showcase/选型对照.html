@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>三款样张对照 · 建筑图集</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #f8f9f5;
+        color: #273029;
+        font:
+          16px/1.65 "Microsoft YaHei UI",
+          "Microsoft YaHei",
+          sans-serif;
+      }
+      main {
+        max-width: 2000px;
+        margin: auto;
+        padding: clamp(18px, 3vw, 56px);
+      }
+      header {
+        border-top: 3px solid #445b46;
+        border-bottom: 1px solid #aeb7ab;
+        padding: 23px 0;
+        margin-bottom: 25px;
+      }
+      header p {
+        margin: 0;
+        color: #59675a;
+        font-size: 14px;
+      }
+      h1 {
+        font:
+          700 clamp(29px, 3.5vw, 52px) / 1.25 SimSun,
+          serif;
+        margin: 8px 0;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: clamp(12px, 1.5vw, 24px);
+      }
+      article {
+        display: flex;
+        flex-direction: column;
+        background: #fff;
+        border: 1px solid #cdd4ca;
+      }
+      img {
+        width: 100%;
+        height: auto;
+        display: block;
+        border-bottom: 1px solid #d7dcd5;
+      }
+      .body {
+        padding: 18px;
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+      }
+      h2 {
+        font-size: 21px;
+        margin: 0;
+      }
+      .body p {
+        margin: 7px 0 18px;
+        color: #505d50;
+        font-size: 14px;
+        flex: 1;
+      }
+      .links {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        font-size: 14px;
+      }
+      a {
+        color: #3b513e;
+        text-underline-offset: 4px;
+      }
+      .enter {
+        background: #394f3c;
+        color: white;
+        padding: 6px 12px;
+        text-decoration: none;
+        border-radius: 2px;
+      }
+      a:focus-visible {
+        outline: 3px solid #596f54;
+        outline-offset: 3px;
+      }
+      @media (max-width: 800px) {
+        .grid {
+          grid-template-columns: 1fr;
+        }
+        main {
+          max-width: 620px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <p>仁寿县普惠型养老项目（一期） / 1# 楼</p>
+        <h1>首轮成果展示样张</h1>
+        <p>
+          结构一层 R2，364 个实体。同一初始轴测视角，浏览器实拍 1600 × 1000。
+        </p>
+      </header>
+      <div class="grid">
+        <article>
+          <a href="screenshots/A-建筑作品集.png"
+            ><img
+              src="screenshots/A-建筑作品集.png"
+              alt="A 建筑作品集。白色目录式画布和暖色结构轴测。"
+          /></a>
+          <div class="body">
+            <h2>A　建筑作品集</h2>
+            <p>白底、大模型与可收起的构件图例，适合项目汇报和对外展示。</p>
+            <div class="links">
+              <a class="enter" href="index.html#A">操作 A 方案</a
+              ><a href="screenshots/A-建筑作品集.png">查看原尺寸</a>
+            </div>
+          </div>
+        </article>
+        <article>
+          <a href="screenshots/B-深色模型台.png"
+            ><img
+              src="screenshots/B-深色模型台.png"
+              alt="B 深色模型台。深色模型视口及右侧图层与属性栏。"
+          /></a>
+          <div class="body">
+            <h2>B　深色模型台</h2>
+            <p>高对比选中、紧凑图层与常驻属性栏，适合技术演示和逐件核查。</p>
+            <div class="links">
+              <a class="enter" href="index.html#B">进入 B 深化版</a
+              ><a href="screenshots/B-深色模型台.png">查看原尺寸</a>
+            </div>
+          </div>
+        </article>
+        <article>
+          <a href="screenshots/C-图纸阅览室.png"
+            ><img
+              src="screenshots/C-图纸阅览室.png"
+              alt="C 图纸阅览室。浅灰网格、工程标题栏及灰蓝模型。"
+          /></a>
+          <div class="body">
+            <h2>C　图纸阅览室</h2>
+            <p>
+              用工程图框组织模型和视图工具，按需展开原图，适合图模会审和设计沟通。
+            </p>
+            <div class="links">
+              <a class="enter" href="index.html#C">操作 C 方案</a
+              ><a href="screenshots/C-图纸阅览室.png">查看原尺寸</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </main>
+  </body>
+</html>

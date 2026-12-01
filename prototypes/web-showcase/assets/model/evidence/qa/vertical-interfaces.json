@@ -1,0 +1,433 @@
+[
+  {
+    "id": "U-16C",
+    "contacts": [
+      {
+        "lower": "B-109",
+        "xy_contact_mm2": 360000.0,
+        "z_gap_mm": 0.0
+      }
+    ],
+    "status": "上下截面有接触"
+  },
+  {
+    "id": "U-16F",
+    "contacts": [
+      {
+        "lower": "B-10C",
+        "xy_contact_mm2": 360000.0,
+        "z_gap_mm": 0.0
+      }
+    ],
+    "status": "上下截面有接触"
+  },
+  {
+    "id": "U-170",
+    "contacts": [
+      {
+        "lower": "B-10D",
+        "xy_contact_mm2": 360000.0,
+        "z_gap_mm": 0.0
+      }
+    ],
+    "status": "上下截面有接触"
+  },
+  {
+    "id": "U-171",
+    "contacts": [
+      {
+        "lower": "B-10E",
+        "xy_contact_mm2": 360000.0,
+        "z_gap_mm": 0.0
+      }
+    ],
+    "status": "上下截面有接触"
+  },
+  {
+    "id": "U-172",
+    "contacts": [
+      {
+        "lower": "B-112",
+        "xy_contact_mm2": 580000.0,
+        "z_gap_mm": 0.0
+      }
+    ],
+    "status": "上下截面有接触"
+  },
+  {
+    "id": "U-173",
+    "contacts": [],
+    "status": "支承归属或起止标高待核"
+  },
+  {
+    "id": "U-174",
+    "contacts": [
+      {
+        "lower": "B-115",
+        "xy_contact_mm2": 1330000.0,
+        "z_gap_mm": 0.0
+      }
+    ],
+    "status": "上下截面有接触"
+  },
+  {
+    "id": "U-175",
+    "contacts": [
+      {
+        "lower": "B-114",
+        "xy_contact_mm2": 1060000.0,
+        "z_gap_mm": 0.0
+      }
+    ],
+    "status": "上下截面有接触"
+  },
+  {
+    "id": "U-176",
+    "contacts": [
+      {
+        "lower": "B-137",
+        "xy_contact_mm2": 410000.0,
+        "z_gap_mm": 0.0
+      }
+    ],
+    "status": "上下截面有接触"
+  },
+  {
+    "id": "U-177",
+    "contacts": [
+      {
+        "lower": "B-135",
+        "xy_contact_mm2": 600000.0,
+        "z_gap_mm": 0.0
+      }
+    ],
+    "status": "上下截面有接触"
+  },
+  {
+    "id": "U-178",
+    "contacts": [
+      {
+        "lower": "B-134",
+        "xy_contact_mm2": 520000.0,
+        "z_gap_mm": 0.0
+      }
+    ],
+    "status": "上下截面有接触"
+  },
+  {
+    "id": "U-179",
+    "contacts": [
+      {
+        "lower": "B-133",
+        "xy_contact_mm2": 490000.0,
+        "z_gap_mm": 0.0
+      }
+    ],
+    "status": "上下截面有接触"
+  },
+  {
+    "id": "U-17A",
+    "contacts": [
+      {
+        "lower": "B-117",
+        "xy_contact_mm2": 490000.0,
+        "z_gap_mm": 0.0
+      }
+    ],
+    "status": "上下截面有接触"
+  },
+  {
+    "id": "U-17B",
+    "contacts": [],
+    "status": "支承归属或起止标高待核"
+  },
+  {
+    "id": "U-17C",
+    "contacts": [
+      {
+        "lower": "B-132",
+        "xy_contact_mm2": 490000.0,
+        "z_gap_mm": 0.0
+      }
+    ],
+    "status": "上下截面有接触"
+  },
+  {
+    "id": "U-17D",
+    "contacts": [
+      {
+        "lower": "B-131",
+        "xy_contact_mm2": 490000.0,
+        "z_gap_mm": 0.0
+      }
+    ],
+    "status": "上下截面有接触"
+  },
+  {
+    "id": "U-17E",
+    "contacts": [
+      {
+        "lower": "B-130",
+        "xy_contact_mm2": 800000.0,
+        "z_gap_mm": 0.0
+      }
+    ],
+    "status": "上下截面有接触"
+  },
+  {
+    "id": "U-17F",
+    "contacts": [
+      {
+        "lower": "B-138",
+        "xy_contact_mm2": 490000.0,
+        "z_gap_mm": 0.0
+      }
+    ],
+    "status": "上下截面有接触"
+  },
+  {
+    "id": "U-180",
+    "contacts": [
+      {
+        "lower": "B-12F",
+        "xy_contact_mm2": 520000.0,
+        "z_gap_mm": 0.0
+      }
+    ],
+    "status": "上下截面有接触"
+  },
+  {
+    "id": "U-181",
+    "contacts": [
+      {
+        "lower": "B-12E",
+        "xy_contact_mm2": 520000.0,
+        "z_gap_mm": 0.0
+      }
+    ],
+    "status": "上下截面有接触"
+  },
+  {
+    "id": "U-182",
+    "contacts": [
+      {
+        "lower": "B-12D",
+        "xy_contact_mm2": 490000.0,
+        "z_gap_mm": 0.0
+      }
+    ],
+    "status": "上下截面有接触"
+  },
+  {
+    "id": "U-183",
+    "contacts": [
+      {
+        "lower": "B-12C",
+        "xy_contact_mm2": 520000.0,
+        "z_gap_mm": 0.0
+      }
+    ],
+    "status": "上下截面有接触"
+  },
+  {
+    "id": "U-184",
+    "contacts": [
+      {
+        "lower": "B-12B",
+        "xy_contact_mm2": 520000.0,
+        "z_gap_mm": 0.0
+      }
+    ],
+    "status": "上下截面有接触"
+  },
+  {
+    "id": "U-185",
+    "contacts": [
+      {
+        "lower": "B-12A",
+        "xy_contact_mm2": 520000.0,
+        "z_gap_mm": 0.0
+      }
+    ],
+    "status": "上下截面有接触"
+  },
+  {
+    "id": "U-186",
+    "contacts": [
+      {
+        "lower": "B-129",
+        "xy_contact_mm2": 490000.0,
+        "z_gap_mm": 0.0
+      }
+    ],
+    "status": "上下截面有接触"
+  },
+  {
+    "id": "U-187",
+    "contacts": [
+      {
+        "lower": "B-128",
+        "xy_contact_mm2": 490000.0,
+        "z_gap_mm": 0.0
+      }
+    ],
+    "status": "上下截面有接触"
+  },
+  {
+    "id": "U-188",
+    "contacts": [
+      {
+        "lower": "B-127",
+        "xy_contact_mm2": 490000.0,
+        "z_gap_mm": 0.0
+      }
+    ],
+    "status": "上下截面有接触"
+  },
+  {
+    "id": "U-189",
+    "contacts": [
+      {
+        "lower": "B-118",
+        "xy_contact_mm2": 1000000.0,
+        "z_gap_mm": 0.0
+      }
+    ],
+    "status": "上下截面有接触"
+  },
+  {
+    "id": "U-18A",
+    "contacts": [],
+    "status": "支承归属或起止标高待核"
+  },
+  {
+    "id": "U-18B",
+    "contacts": [
+      {
+        "lower": "B-125",
+        "xy_contact_mm2": 410000.0,
+        "z_gap_mm": 0.0
+      }
+    ],
+    "status": "上下截面有接触"
+  },
+  {
+    "id": "U-18C",
+    "contacts": [
+      {
+        "lower": "B-124",
+        "xy_contact_mm2": 410000.0,
+        "z_gap_mm": 0.0
+      }
+    ],
+    "status": "上下截面有接触"
+  },
+  {
+    "id": "U-18D",
+    "contacts": [
+      {
+        "lower": "B-123",
+        "xy_contact_mm2": 380000.0,
+        "z_gap_mm": 0.0
+      }
+    ],
+    "status": "上下截面有接触"
+  },
+  {
+    "id": "U-18E",
+    "contacts": [
+      {
+        "lower": "B-122",
+        "xy_contact_mm2": 410000.0,
+        "z_gap_mm": 0.0
+      }
+    ],
+    "status": "上下截面有接触"
+  },
+  {
+    "id": "U-18F",
+    "contacts": [
+      {
+        "lower": "B-136",
+        "xy_contact_mm2": 410000.0,
+        "z_gap_mm": 0.0
+      }
+    ],
+    "status": "上下截面有接触"
+  },
+  {
+    "id": "U-190",
+    "contacts": [
+      {
+        "lower": "B-121",
+        "xy_contact_mm2": 410000.0,
+        "z_gap_mm": 0.0
+      }
+    ],
+    "status": "上下截面有接触"
+  },
+  {
+    "id": "U-191",
+    "contacts": [],
+    "status": "支承归属或起止标高待核"
+  },
+  {
+    "id": "U-192",
+    "contacts": [
+      {
+        "lower": "B-11F",
+        "xy_contact_mm2": 410000.0,
+        "z_gap_mm": 0.0
+      }
+    ],
+    "status": "上下截面有接触"
+  },
+  {
+    "id": "U-193",
+    "contacts": [],
+    "status": "支承归属或起止标高待核"
+  },
+  {
+    "id": "U-194",
+    "contacts": [
+      {
+        "lower": "B-119",
+        "xy_contact_mm2": 410000.0,
+        "z_gap_mm": 0.0
+      }
+    ],
+    "status": "上下截面有接触"
+  },
+  {
+    "id": "U-195",
+    "contacts": [],
+    "status": "支承归属或起止标高待核"
+  },
+  {
+    "id": "U-196",
+    "contacts": [],
+    "status": "支承归属或起止标高待核"
+  },
+  {
+    "id": "U-197",
+    "contacts": [
+      {
+        "lower": "B-11B",
+        "xy_contact_mm2": 410000.0,
+        "z_gap_mm": 0.0
+      }
+    ],
+    "status": "上下截面有接触"
+  },
+  {
+    "id": "U-198",
+    "contacts": [
+      {
+        "lower": "B-11A",
+        "xy_contact_mm2": 800000.0,
+        "z_gap_mm": 0.0
+      }
+    ],
+    "status": "上下截面有接触"
+  }
+]

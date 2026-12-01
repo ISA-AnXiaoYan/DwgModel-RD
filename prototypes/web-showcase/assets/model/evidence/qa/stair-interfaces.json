@@ -1,0 +1,118 @@
+[
+  {
+    "flight": "LT1-S-LT1-FLIGHT",
+    "end": "a",
+    "station_mm": 13089.788540000001,
+    "slice_transverse": 2900.00427,
+    "nearest": [
+      {
+        "id": "LT1-O-EDGE",
+        "gap_in_section_mm": 0.0
+      },
+      {
+        "id": "LT1-O-HOST",
+        "gap_in_section_mm": 200.1835
+      }
+    ],
+    "status": "剖面接触；节点仍待设计核定"
+  },
+  {
+    "flight": "LT1-S-LT1-FLIGHT",
+    "end": "b",
+    "station_mm": 17249.788540000005,
+    "slice_transverse": 2900.00427,
+    "nearest": [
+      {
+        "id": "LT1-S-LT1-LOWER",
+        "gap_in_section_mm": 0.0
+      }
+    ],
+    "status": "剖面接触；节点仍待设计核定"
+  },
+  {
+    "flight": "LT1-FLIGHT-LOW",
+    "end": "a",
+    "station_mm": 13089.788500000002,
+    "slice_transverse": 1000.0,
+    "nearest": [
+      {
+        "id": "L-042",
+        "gap_in_section_mm": 0.0
+      },
+      {
+        "id": "S-087-0",
+        "gap_in_section_mm": 189.79
+      }
+    ],
+    "status": "剖面接触；节点仍待设计核定"
+  },
+  {
+    "flight": "LT1-FLIGHT-LOW",
+    "end": "b",
+    "station_mm": 17249.788500000002,
+    "slice_transverse": 1000.0,
+    "nearest": [
+      {
+        "id": "LT1-S-LT1-LOWER",
+        "gap_in_section_mm": 0.0
+      }
+    ],
+    "status": "剖面接触；节点仍待设计核定"
+  },
+  {
+    "flight": "LT2-FLIGHT-HIGH",
+    "end": "a",
+    "station_mm": 36700.1369,
+    "slice_transverse": 18599.781525000002,
+    "nearest": [
+      {
+        "id": "LT2-MID",
+        "gap_in_section_mm": 0.0031
+      }
+    ],
+    "status": "剖面接触；节点仍待设计核定"
+  },
+  {
+    "flight": "LT2-FLIGHT-HIGH",
+    "end": "b",
+    "station_mm": 40860.1369,
+    "slice_transverse": 18599.781525000002,
+    "nearest": [
+      {
+        "id": "LT2-UPPER",
+        "gap_in_section_mm": 0.0
+      }
+    ],
+    "status": "剖面接触；节点仍待设计核定"
+  },
+  {
+    "flight": "LT2-FLIGHT-LOW",
+    "end": "a",
+    "station_mm": 36700.1369,
+    "slice_transverse": 17099.781525000002,
+    "nearest": [
+      {
+        "id": "LT2-MID",
+        "gap_in_section_mm": 0.0031
+      }
+    ],
+    "status": "剖面接触；节点仍待设计核定"
+  },
+  {
+    "flight": "LT2-FLIGHT-LOW",
+    "end": "b",
+    "station_mm": 40860.1369,
+    "slice_transverse": 17099.781525000002,
+    "nearest": [
+      {
+        "id": "L-041",
+        "gap_in_section_mm": 0.0
+      },
+      {
+        "id": "S-138-0",
+        "gap_in_section_mm": 199.86
+      }
+    ],
+    "status": "剖面接触；节点仍待设计核定"
+  }
+]

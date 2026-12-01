@@ -1,0 +1,827 @@
+{
+  "sample": "AP-B01-L01-WALL-R2-20261201-231852",
+  "source_dwg": {
+    "file": "1#楼_t9.dwg",
+    "sha256": "9417fd76210309e955c0d61694cf980f6c4a967a905514ad51c8dd28baec5b8d"
+  },
+  "sheet_entry": {
+    "frame_handle": "7352",
+    "frame_name": "yct-1051-594-105100-59400-100-1002.0",
+    "bbox": [
+      259654.6509258228,
+      11818.24454550739,
+      0,
+      364754.6509258228,
+      76553.44007623364,
+      0
+    ],
+    "titles": [
+      {
+        "handle": "D163",
+        "text": "一层平面图"
+      },
+      {
+        "handle": "D164",
+        "text": "1:100"
+      },
+      {
+        "handle": "D165",
+        "text": "P02"
+      },
+      {
+        "handle": "D18A",
+        "text": "1#楼"
+      }
+    ]
+  },
+  "source_files": {
+    "05_review/issues.json": "b7b5f2edac9866b184c094728164e514768f4954de2aeaf64d2d287ca631b249",
+    "02_topology/source-status.json": "08807a64c30880c92dafd9bda49624659347ab2336029644227c3c488ec74883",
+    "02_topology/profile-evidence.json": "e014cb52d0317735c17710b5018659db8e3e984f477cf60665a6544c0553e958",
+    "02_topology/local-z-map.json": "c51d90868ac671a00949eac01c04f3510c00902843f4f35654f06763faf234ac",
+    "03_specs/bodies.json": "566958b97ff27be8ebbc327c3ed807015b50d8a377a5fb96bb51195bd05c3bc7",
+    "06_qa/readback.json": "1884e4fcbfc140d33afd040236f43674c923b72070e764036b6328f6c0eb08f2",
+    "00_input/r1/02_registry/registration.json": "9cae70fbd2884026375ffab0c3a0ce468a0e88cca60ee3c27d55dd470d0ea025",
+    "00_input/r1/01_evidence/architecture-p02-exact-lines.json": "1fc88a6df4effc6bface9fc9ecf7baafd7ae19e378ca91fdedaf8c01d6b37df8"
+  },
+  "source_status": {
+    "candidate_id": "A-2409-2B0B-3D6D",
+    "path": "2409/2B0B/3D6D",
+    "canonical_id": "W2-020",
+    "xy_status": "RECOVERED_REVIEW",
+    "gross_area_mm2": 125000.02000000005,
+    "built_footprint_area_mm2": 20000.0,
+    "structure_occupied_area_mm2": 0.0,
+    "pending_area_mm2": 105000.0,
+    "pending_geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            8700.0,
+            11500.0
+          ],
+          [
+            8800.0,
+            11500.0
+          ],
+          [
+            8900.0,
+            11600.0
+          ],
+          [
+            8900.0,
+            11000.0
+          ],
+          [
+            8700.0,
+            11000.0
+          ],
+          [
+            8700.0,
+            11500.0
+          ]
+        ]
+      ]
+    },
+    "pending_reasons": [
+      "NO_LOCAL_UPPER_FACE"
+    ],
+    "body_ids": [
+      "R2-B-033"
+    ],
+    "acceptance": "PENDING"
+  },
+  "issue": {
+    "code": "UNBUILT_REGION",
+    "object": "A-2409-2B0B-3D6D",
+    "description": "NO_LOCAL_UPPER_FACE",
+    "area_mm2": 105000.0
+  },
+  "unknown_upper_cells": [
+    {
+      "id": "Z-CELL-0063",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              8700.0,
+              11000.0
+            ],
+            [
+              8700.0,
+              11000.01
+            ],
+            [
+              8700.0,
+              11500.0
+            ],
+            [
+              8800.0,
+              11500.0
+            ],
+            [
+              8900.0,
+              11600.0
+            ],
+            [
+              8900.0,
+              11000.0
+            ],
+            [
+              8700.0,
+              11000.0
+            ]
+          ]
+        ]
+      },
+      "area_mm2": 105000.0,
+      "owners": [
+        "W2-020"
+      ],
+      "lower": {
+        "status": "UNKNOWN_LOCAL_SLAB_Z",
+        "refs": [
+          "L01:S-106-0"
+        ],
+        "candidate_values": [
+          -50
+        ]
+      },
+      "upper_refs": [],
+      "structure_refs": [],
+      "status": "NO_LOCAL_UPPER_FACE"
+    }
+  ],
+  "built_cells": [
+    {
+      "id": "Z-CELL-0064",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              8900.0,
+              11000.0
+            ],
+            [
+              8900.0,
+              10800.0
+            ],
+            [
+              8700.0,
+              11000.0
+            ],
+            [
+              8900.0,
+              11000.0
+            ]
+          ]
+        ]
+      },
+      "area_mm2": 20000.0,
+      "owners": [
+        "W2-020"
+      ],
+      "lower": {
+        "status": "KNOWN_TOP_FACE",
+        "z": -50,
+        "refs": [
+          "L01:L-026"
+        ],
+        "method": "all locally covering top-face evidence agrees"
+      },
+      "upper_refs": [
+        "P1:M-B-D1"
+      ],
+      "structure_refs": [],
+      "status": "BUILD_REVIEW_WALL_TOP",
+      "bottom": -50,
+      "top": 2950,
+      "selected_upper": [
+        "P1:M-B-D1"
+      ]
+    }
+  ],
+  "body_specs": [
+    {
+      "id": "R2-B-033",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              8900.0,
+              11000.0
+            ],
+            [
+              8900.0,
+              10800.0
+            ],
+            [
+              8700.0,
+              11000.0
+            ],
+            [
+              8900.0,
+              11000.0
+            ]
+          ]
+        ]
+      },
+      "area_mm2": 20000.0,
+      "bottom": -50,
+      "top": 2950,
+      "expected_volume_mm3": 60000000.0,
+      "volume_slices": [
+        {
+          "bottom": -50,
+          "top": 2950,
+          "net_area_mm2": 20000.0,
+          "volume_mm3": 60000000.0
+        }
+      ],
+      "openings": [],
+      "wall_ids": [
+        "W2-020"
+      ],
+      "source_candidate_ids": [
+        "A-2409-2B0B-3D6D"
+      ],
+      "source_paths": [
+        "2409/2B0B/3D6D"
+      ],
+      "materials_raw": [
+        "砖"
+      ],
+      "geometry_role": "ARCH_WALL_REVIEW",
+      "status": "PENDING_TOP_MATERIAL_AND_SOURCE_CAP_REVIEW",
+      "source_cells": [
+        "Z-CELL-0064"
+      ],
+      "upper_refs": [
+        "P1:M-B-D1"
+      ],
+      "lower_refs": [
+        "L01:L-026"
+      ]
+    }
+  ],
+  "body_readback": [
+    {
+      "id": "R2-B-033",
+      "passed": true,
+      "expected_volume_mm3": 60000000,
+      "actual_volume_mm3": 60000000.000001505,
+      "parts": 1,
+      "bboxes": [
+        [
+          8700,
+          10800,
+          -50,
+          8900,
+          11000,
+          2950
+        ]
+      ]
+    }
+  ],
+  "source_profile": {
+    "candidate_id": "A-2409-2B0B-3D6D",
+    "source_path": "2409/2B0B/3D6D",
+    "raw_material": "砖",
+    "raw_external": "内墙",
+    "raw_left_right_mm": [
+      100.0,
+      100.0
+    ],
+    "matrix_handedness": 1,
+    "native_endpoint_order_known": false,
+    "result": "XY_RECOVERED_REVIEW",
+    "hypotheses": [
+      {
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                8700.0,
+                11000.0
+              ],
+              [
+                8700.0,
+                11500.0002
+              ],
+              [
+                8800.0,
+                11500.0
+              ],
+              [
+                8900.0,
+                11600.0002
+              ],
+              [
+                8900.0,
+                10800.0
+              ],
+              [
+                8700.0,
+                11000.0
+              ]
+            ]
+          ]
+        },
+        "area_mm2": 125000.02000000005,
+        "raw_area_residual_mm2": 0.020000000047730282,
+        "base_ref": "2409/2B0B/3D6D/#3",
+        "base_line": [
+          [
+            8800.0,
+            10900.0
+          ],
+          [
+            8800.0,
+            11500.0
+          ]
+        ],
+        "axis": 1,
+        "offset_sign_in_engineering_frame": 1,
+        "physical_sides_mm": [
+          8700.0,
+          8900.0
+        ],
+        "base_may_coincide_with_side": false,
+        "cap_via_native_baseline_endpoint": [
+          false,
+          true
+        ],
+        "side_evidence_refs": [
+          "2409/2B0B/3D6D/#1",
+          "2409/2B0B/3D6D/#2"
+        ],
+        "inferred_caps_not_direct_native_curves": true,
+        "equivalent_base_refs": [
+          "2409/2B0B/3D6D/#3",
+          "2409/2B0B/3D6D/#3",
+          "2409/2B0B/3D6D/#3",
+          "2409/2B0B/3D6D/#3",
+          "2409/2B0B/3D6D/#3",
+          "2409/2B0B/3D6D/#3",
+          "2409/2B0B/3D6D/#3"
+        ]
+      }
+    ],
+    "raw_gross_area_mm2": 125000.0,
+    "raw_area_rounding_bound_mm2": 335.3333333333333,
+    "raw_volume_is_internal_consistency_only": true,
+    "area_mm2": 125000.02000000005,
+    "raw_area_residual_mm2": 0.020000000047730282,
+    "base_ref": "2409/2B0B/3D6D/#3",
+    "base_line": [
+      [
+        8800.0,
+        10900.0
+      ],
+      [
+        8800.0,
+        11500.0
+      ]
+    ],
+    "axis": 1,
+    "offset_sign_in_engineering_frame": 1,
+    "physical_sides_mm": [
+      8700.0,
+      8900.0
+    ],
+    "base_may_coincide_with_side": false,
+    "cap_via_native_baseline_endpoint": [
+      false,
+      true
+    ],
+    "side_evidence_refs": [
+      "2409/2B0B/3D6D/#1",
+      "2409/2B0B/3D6D/#2"
+    ],
+    "inferred_caps_not_direct_native_curves": true,
+    "equivalent_base_refs": [
+      "2409/2B0B/3D6D/#3",
+      "2409/2B0B/3D6D/#3",
+      "2409/2B0B/3D6D/#3",
+      "2409/2B0B/3D6D/#3",
+      "2409/2B0B/3D6D/#3",
+      "2409/2B0B/3D6D/#3",
+      "2409/2B0B/3D6D/#3"
+    ],
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            8700.0,
+            11000.0
+          ],
+          [
+            8700.0,
+            11500.0002
+          ],
+          [
+            8800.0,
+            11500.0
+          ],
+          [
+            8900.0,
+            11600.0002
+          ],
+          [
+            8900.0,
+            10800.0
+          ],
+          [
+            8700.0,
+            11000.0
+          ]
+        ]
+      ]
+    },
+    "evidence_grade": "NATIVE_SIDES_PLUS_CONSTRAINED_CAP_INFERENCE_NOT_HUMAN_TRUTH",
+    "canonical_id": "W2-020"
+  },
+  "registered_side_lines": [
+    {
+      "path": "2409/2B0B/3D6D/#1",
+      "parent_path": "2409/2B0B/3D6D",
+      "layer": "A-仁寿养老院-1#楼-标准层左平面图$0$Q_墙线-砖墙",
+      "points": [
+        [
+          290463.68393755885,
+          37995.127287585165,
+          0
+        ],
+        [
+          290463.68393966276,
+          38795.12750902239,
+          0
+        ]
+      ],
+      "type": "LINE",
+      "method": "axis_aligned_native_leaf",
+      "visible": true,
+      "source_journal": "P02-recovery-20261201/native_recovery.json",
+      "source_record_status": "EMITTED"
+    },
+    {
+      "path": "2409/2B0B/3D6D/#2",
+      "parent_path": "2409/2B0B/3D6D",
+      "layer": "A-仁寿养老院-1#楼-标准层左平面图$0$Q_墙线-砖墙",
+      "points": [
+        [
+          290263.68393782276,
+          38195.12728804635,
+          0
+        ],
+        [
+          290263.6839391377,
+          38695.127509022685,
+          0
+        ]
+      ],
+      "type": "LINE",
+      "method": "axis_aligned_native_leaf",
+      "visible": true,
+      "source_journal": "P02-recovery-20261201/native_recovery.json",
+      "source_record_status": "EMITTED"
+    }
+  ],
+  "registration": {
+    "unit": "mm",
+    "engineering_origin_in_DWG_WCS": [
+      281563.6839375999,
+      27195.12730722122
+    ],
+    "local_pdf": {
+      "verified": true,
+      "window": [
+        288406.1839375999,
+        37045.12730722122,
+        292321.1839375999,
+        39945.12730722122
+      ],
+      "page_pt": [
+        1191.0,
+        842.0
+      ],
+      "clip_pt": [
+        91.88,
+        48.56000000000006,
+        1098.32,
+        794.0
+      ],
+      "anchors": [
+        {
+          "ref": "2409/2B0B/3580/#2",
+          "wcs": [
+            288863.68393921206,
+            38195.12729126802
+          ],
+          "pdf_pt": [
+            209.48,
+            498.44
+          ],
+          "error_pt": 0.0468
+        },
+        {
+          "ref": "2409/2B0B/3581/#2",
+          "wcs": [
+            288863.68393899745,
+            37995.127294277234
+          ],
+          "pdf_pt": [
+            209.48,
+            549.9200000000001
+          ],
+          "error_pt": 0.1164
+        },
+        {
+          "ref": "2409/2B0B/3D6D/#2",
+          "wcs": [
+            290263.68393782276,
+            38195.12728804635
+          ],
+          "pdf_pt": [
+            569.36,
+            498.44
+          ],
+          "error_pt": 0.0561
+        },
+        {
+          "ref": "2409/2B0B/3D6E/#2",
+          "wcs": [
+            292163.68394159887,
+            38795.12730439317
+          ],
+          "pdf_pt": [
+            1057.76,
+            344.24
+          ],
+          "error_pt": 0.1029
+        },
+        {
+          "ref": "2409/2B0B/46F5/#1",
+          "wcs": [
+            289463.68393881706,
+            38195.12728804635
+          ],
+          "pdf_pt": [
+            363.68,
+            498.44
+          ],
+          "error_pt": 0.071
+        },
+        {
+          "ref": "2409/2B0B/46F9/#1",
+          "wcs": [
+            289463.68393881526,
+            38795.127509023296
+          ],
+          "pdf_pt": [
+            363.68,
+            344.24
+          ],
+          "error_pt": 0.0923
+        },
+        {
+          "ref": "2409/2B0B/46FA/#1",
+          "wcs": [
+            289263.6839388161,
+            38195.12729126802
+          ],
+          "pdf_pt": [
+            312.32,
+            498.44
+          ],
+          "error_pt": 0.0455
+        },
+        {
+          "ref": "2409/2B0B/470F/#1",
+          "wcs": [
+            290263.68393782276,
+            38695.127509023405
+          ],
+          "pdf_pt": [
+            569.36,
+            369.92
+          ],
+          "error_pt": 0.0595
+        },
+        {
+          "ref": "2409/2B0B/478B",
+          "wcs": [
+            290648.6839043591,
+            38795.127286076255
+          ],
+          "pdf_pt": [
+            668.36,
+            344.24
+          ],
+          "error_pt": 0.0747
+        }
+      ],
+      "max_error_pt": 0.1164
+    },
+    "full_pdf": {
+      "verified": true,
+      "window": [
+        259454.6509258228,
+        11618.24454550739,
+        364954.6509258228,
+        76753.44007623364
+      ],
+      "page_pt": [
+        1191.0,
+        842.0
+      ],
+      "clip_pt": [
+        14.0,
+        62.48000000000002,
+        1176.2,
+        779.96
+      ],
+      "anchors": [
+        {
+          "ref": "2409/240E/#2",
+          "wcs": [
+            281463.688209991,
+            37595.12638578748
+          ],
+          "pdf_pt": [
+            256.4,
+            493.88
+          ],
+          "error_pt": 0.082
+        },
+        {
+          "ref": "2409/24A0/#2",
+          "wcs": [
+            329163.68393882306,
+            54295.12730721546
+          ],
+          "pdf_pt": [
+            781.76,
+            309.9200000000001
+          ],
+          "error_pt": 0.1721
+        },
+        {
+          "ref": "2409/24D4/24D9/#1",
+          "wcs": [
+            270463.68394068425,
+            28895.127306990267
+          ],
+          "pdf_pt": [
+            135.32,
+            589.64
+          ],
+          "error_pt": 0.0446
+        },
+        {
+          "ref": "2409/24D4/28DD/#1",
+          "wcs": [
+            269863.683940633,
+            37995.12730702986
+          ],
+          "pdf_pt": [
+            128.6,
+            489.44
+          ],
+          "error_pt": 0.0726
+        },
+        {
+          "ref": "2409/24D4/2A95/#1",
+          "wcs": [
+            268463.8617017402,
+            27095.127307048075
+          ],
+          "pdf_pt": [
+            113.11999999999999,
+            609.3199999999999
+          ],
+          "error_pt": 0.2027
+        },
+        {
+          "ref": "2409/2AF7",
+          "wcs": [
+            340663.70242828166,
+            38695.33658823323
+          ],
+          "pdf_pt": [
+            908.6,
+            481.64
+          ],
+          "error_pt": 0.0598
+        },
+        {
+          "ref": "2409/2AFB/#1",
+          "wcs": [
+            322413.6839388312,
+            46695.12730719419
+          ],
+          "pdf_pt": [
+            707.72,
+            393.68
+          ],
+          "error_pt": 0.1856
+        },
+        {
+          "ref": "2409/2B0B/2B10/2B18/#1",
+          "wcs": [
+            281463.6839388124,
+            27295.12730721064
+          ],
+          "pdf_pt": [
+            256.4,
+            607.4
+          ],
+          "error_pt": 0.1359
+        },
+        {
+          "ref": "2409/2B0B/2B10/2B62/#1",
+          "wcs": [
+            285363.6839388443,
+            34995.1273072721
+          ],
+          "pdf_pt": [
+            299.36,
+            522.56
+          ],
+          "error_pt": 0.1168
+        },
+        {
+          "ref": "2409/2B0B/346F/2B18/#1",
+          "wcs": [
+            289263.6839388124,
+            27295.12730721064
+          ],
+          "pdf_pt": [
+            342.32,
+            607.28
+          ],
+          "error_pt": 0.0599
+        },
+        {
+          "ref": "2409/2B0B/346F/2B62/#1",
+          "wcs": [
+            293163.6839388443,
+            34995.1273072721
+          ],
+          "pdf_pt": [
+            385.28,
+            522.56
+          ],
+          "error_pt": 0.1197
+        },
+        {
+          "ref": "2409/2B0B/3470/2B62/#1",
+          "wcs": [
+            300963.6839388144,
+            27295.12730727211
+          ],
+          "pdf_pt": [
+            471.2,
+            607.28
+          ],
+          "error_pt": 0.0684
+        },
+        {
+          "ref": "2409/2B0B/3470/2B62/#2",
+          "wcs": [
+            301163.6839388451,
+            35195.12730727527
+          ],
+          "pdf_pt": [
+            473.47999999999996,
+            520.04
+          ],
+          "error_pt": 0.2151
+        },
+        {
+          "ref": "2409/2B0B/3473/2B18/#1",
+          "wcs": [
+            297163.683938877,
+            46495.12730721221
+          ],
+          "pdf_pt": [
+            429.32,
+            395.84000000000003
+          ],
+          "error_pt": 0.1042
+        }
+      ],
+      "max_error_pt": 0.2151
+    }
+  },
+  "pdf_hashes": {
+    "W2-020.pdf": "36238051fe2773d5925428ccdbe8287dbfefe2eacc38765d16605592548b5d71",
+    "P02-full.pdf": "ae940f7721413ce30388be3fcaf6b41a7cec3fbf54c4219e764ff151fa13b6f2"
+  }
+}
