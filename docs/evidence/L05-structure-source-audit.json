@@ -1,6 +1,6 @@
 {
   "scope": "独立复核从源图反查实际需推测的字段、材料适用列及板筋宿主；与原生字段缺显式状态的清单口径不同。",
-  "source_sha256": "26fe53b0af48c082584d82148b4d48cfa38950c3c9b43388e61ae5c9ea5bcfe0",
+  "source_sha256": "693e458a40df34ac4e440f2141a952387caf2fc46af50ca901bb0a1f3b02c19d",
   "versions": {
     "L05-F0": {
       "model_sha256": "d93009017bc65ad8403b7838161f1ed8f480c38e3f60316fa1cb19760497026c",
@@ -1747,7 +1747,8 @@
         ],
         "partial_coverage": 29
       },
-      "scope_limit": "局部错绑分母只用可独立配对的板筋几何；其余绑定原文逐对还原，不给全域宿主错绑率。"
+      "scope_limit": "局部错绑分母只用可独立配对的板筋几何；其余绑定原文逐对还原，不给全域宿主错绑率。",
+      "independent_evidence_sha256": "d0ae6588092a01b5a0b5c9d1cd0ea7ae596c144d071680c502c50f697d6ef3f4"
     },
     "L05-I1": {
       "model_sha256": "21241af944160a689d65912e6ee03df11841010af701922ebdf9b1f6276012da",
@@ -4638,7 +4639,8 @@
         ],
         "partial_coverage": 29
       },
-      "scope_limit": "局部错绑分母只用可独立配对的板筋几何；其余绑定原文逐对还原，不给全域宿主错绑率。"
+      "scope_limit": "局部错绑分母只用可独立配对的板筋几何；其余绑定原文逐对还原，不给全域宿主错绑率。",
+      "independent_evidence_sha256": "cfa8a4c0ca4096721b3b6eef4e34a0b22bee969c3436c90f4f3ca43627bafbad"
     }
   }
 }
