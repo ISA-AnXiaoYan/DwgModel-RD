@@ -258,7 +258,17 @@
       if(!selectedIssue)return false;
       object=null;showList=false;focusSource=null;scope="crop";refresh();return true;
     }
-    const pane={showObject,showIssue,showIssues(){object=null;selectedIssue=null;showList=true;refresh();},showPaper(target){paperHost=target||null;paintPaper();},records,refresh,
+    function focusReference(reference) {
+      const catalog=cat();
+      const matches=sourceIds(rec()).filter(id=>{
+        const source=catalog?.refs.get(id);
+        return source && [id,source.handle,source.matchedPath].includes(reference);
+      });
+      if(matches.length!==1) return false;
+      focusSource=matches[0]; scope="crop"; onSource?.(); paintPaper();
+      return true;
+    }
+    const pane={showObject,showIssue,focusReference,showIssues(){object=null;selectedIssue=null;showList=true;refresh();},showPaper(target){paperHost=target||null;paintPaper();},records,refresh,
       destroy(){mounted.delete(pane);host.replaceChildren();host.classList.remove("l5ev");if(paperHost){paperHost.replaceChildren();paperHost.classList.remove("l5ev-paper");}}
     };
     mounted.add(pane);refresh();return pane;

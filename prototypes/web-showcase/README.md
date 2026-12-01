@@ -10,6 +10,7 @@
 | [建筑 · 基础至一层](architecture/index.html) | 查看整层建筑批次的墙体和结构 R3 参考，再切回结构 R2 展示样本 |
 | [结构 · 五层 I1](l05/index.html?run=L05-I1) · [首跑 F0](l05/index.html?run=L05-F0) | 对照 352 和 358 个原生对象的两次交付，查配筋、材质、参数依据及原图 |
 | [建筑 · 五层 A10](l05/index.html?run=L05-A10) · [首份几何 A1](l05/index.html?run=L05-A1) · [首跑 A0](l05/index.html?run=L05-A0) | A0 保留无模型记录。A1 有 594 个原生对象，A10 有 706 个；查墙体、洞口、空间定位及属性 |
+| [五层独立核查](l05/review.html) | 从漏标、板筋归属、窗洞占体及内外墙来源冲突直接定位到被查构件。完整字段表可逐项对照 F0 与 I1。 |
 | [B 深化版实机截图](screenshots/B-深化模型台.png) · [问题排查截图](screenshots/B-问题排查.png) | 在介绍材料中预览三维浏览和排查界面 |
 | [首轮 A / B / C 选型](选型对照.html) | 比较同一 R2 模型、同一初始轴测视角下的建筑作品集、深色模型台和图纸阅览室。选型页保留首轮截图，B 的可操作入口进入深化版 |
 
@@ -57,6 +58,8 @@
 | [findings.js](findings.js) · [inspection.css](inspection.css) | 事项清单、分类筛选、文本检索、直接对象与参照对象反查 |
 | [sources.js](sources.js) · [sources.css](sources.css) · [assets/sources/](assets/sources/) | 模型投影与原图配准、构件定位截窗、86 张核定单裁片、结构整图以及建筑墙证据页 |
 | [screenshots/](screenshots/) | 首轮三种视觉方案和 B 深化版的真实浏览器截图 |
+| [五层版本表](l05/versions.json) · [离线浏览器检查](l05/browser-checks.json) | 核对各运行 SHA-256、来源记录、读回状态以及实际点选和图纸切换结果 |
+| [五层打包脚本](l05/tools/package_data.py) · [浏览器检查脚本](l05/tools/check_viewer.cjs) | 由生产网页目录打包所选运行的几何、属性与图源，以相对路径离线复测。完整源 DWG 和 3DM 由本地交付目录保存 |
 
 接入另一批成果时，先核对模型与源图哈希，再对齐候选 ID、实体 ID、GUID、原图句柄和坐标注册。问题记录的 `objectIds` 表示直接适用实体，`relatedObjectIds` 表示参照实体；建筑墙通过完整块实例链区分相同叶句柄。证据按实际精度落到原图截窗、完整图纸或文字记录。改变图幅、裁片或模型后，应重新验证构件点选、图纸定位和原始来源链接。
 

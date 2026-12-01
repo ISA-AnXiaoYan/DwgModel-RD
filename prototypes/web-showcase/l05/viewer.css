@@ -677,3 +677,8 @@ dialog a {
   white-space: nowrap;
 }
 .mast .home-link + button { margin-left: 0; }
+.mast .home-link + .home-link { margin-left: 0; }
+@media (max-width: 600px) {
+  .mast { gap: 8px; }
+  .mast .home-link, .mast #about { font-size: 12px; }
+}

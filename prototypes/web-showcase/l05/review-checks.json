@@ -1,0 +1,102 @@
+{
+  "browser": "158.0.8127.37",
+  "offline": true,
+  "fieldRows": 59,
+  "boundFieldLinks": 118,
+  "cases": [
+    {
+      "run": "L05-I1",
+      "object": "L05-B-0001",
+      "field": "parameter.top_mm",
+      "source": null
+    },
+    {
+      "run": "L05-I1",
+      "object": "L05-B-0001",
+      "field": "parameter.beam_name",
+      "source": null
+    },
+    {
+      "run": "L05-F0",
+      "object": "L05-B-0001",
+      "field": null,
+      "source": null
+    },
+    {
+      "run": "L05-I1",
+      "object": "L05-P-0144-1",
+      "field": "rebar_source_pairs",
+      "source": "B7B6"
+    },
+    {
+      "run": "L05-I1",
+      "object": "L05-P-0168-1",
+      "field": null,
+      "source": null
+    },
+    {
+      "run": "L05-F0",
+      "object": "L05-P-0144-1",
+      "field": null,
+      "source": null
+    },
+    {
+      "run": "L05-I1",
+      "object": "L05-B-0007",
+      "field": "concrete_grade",
+      "source": null
+    },
+    {
+      "run": "L05-A10",
+      "object": "OP-5E77-67AA",
+      "field": null,
+      "source": "5E77/67AA"
+    },
+    {
+      "run": "L05-A10",
+      "object": "W-5E77-6584-351E",
+      "field": null,
+      "source": null
+    },
+    {
+      "run": "L05-A10",
+      "object": "OP-5E77-5F5A-5F60",
+      "field": "宿主",
+      "source": null
+    },
+    {
+      "run": "L05-A10",
+      "object": "OP-5E77-5E7C",
+      "field": "规格交叉检查",
+      "source": null
+    },
+    {
+      "run": "L05-A10",
+      "object": "W-5E77-6584-2B10-2B65",
+      "field": "外内墙",
+      "source": "5E77/6584/3718"
+    },
+    {
+      "run": "L05-A10",
+      "object": "W-5E77-6584-2B10-2B6C",
+      "field": "外内墙",
+      "source": "5E77/6584/3719"
+    },
+    {
+      "run": "L05-F0",
+      "object": "26f579de-a863-4ad2-b6a2-b26a1a6bb3db",
+      "field": "parameter.top_mm",
+      "source": null
+    },
+    {
+      "run": "L05-I1",
+      "object": "e7a65f5f-2b34-4bf8-9aef-86bbfd9e78cf",
+      "field": "parameter.top_mm",
+      "source": null
+    }
+  ],
+  "versionSwitchClearsObject": true,
+  "mobileWidth": 390,
+  "externalRequests": 0,
+  "browserErrors": []
+}

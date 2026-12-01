@@ -1,0 +1,4644 @@
+{
+  "scope": "独立复核从源图反查实际需推测的字段、材料适用列及板筋宿主；与原生字段缺显式状态的清单口径不同。",
+  "source_sha256": "26fe53b0af48c082584d82148b4d48cfa38950c3c9b43388e61ae5c9ea5bcfe0",
+  "versions": {
+    "L05-F0": {
+      "model_sha256": "d93009017bc65ad8403b7838161f1ed8f480c38e3f60316fa1cb19760497026c",
+      "contract_parameters_checked": 2687,
+      "rule_affected_components": 75,
+      "independent_semantic_leaks": [
+        {
+          "component": "L05-B-0001",
+          "field": "section_height_mm",
+          "guid": "26f579de-a863-4ad2-b6a2-b26a1a6bb3db",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AB54"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0001",
+          "field": "reinforcement",
+          "guid": "26f579de-a863-4ad2-b6a2-b26a1a6bb3db",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB54"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0008",
+          "field": "section_height_mm",
+          "guid": "501f2f88-a902-4c3b-91ba-b70c93ed6ca7",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AB48"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0008",
+          "field": "reinforcement",
+          "guid": "501f2f88-a902-4c3b-91ba-b70c93ed6ca7",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB48"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0019",
+          "field": "section_height_mm",
+          "guid": "5b5db9ae-54c0-4db7-8d88-d2c7c420f429",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AEED"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0019",
+          "field": "reinforcement",
+          "guid": "5b5db9ae-54c0-4db7-8d88-d2c7c420f429",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AEED"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0021",
+          "field": "section_height_mm",
+          "guid": "cbc204dc-8713-4fca-ae6b-43dcce6448a5",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AEED"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0021",
+          "field": "reinforcement",
+          "guid": "cbc204dc-8713-4fca-ae6b-43dcce6448a5",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AEED"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0039",
+          "field": "section_height_mm",
+          "guid": "798f78cd-9e38-4427-a371-b51b76c778e1",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "BA70"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0039",
+          "field": "reinforcement",
+          "guid": "798f78cd-9e38-4427-a371-b51b76c778e1",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "BA70"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0040",
+          "field": "section_height_mm",
+          "guid": "5eb7c4eb-aaec-4608-99f9-93cfd5852729",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AC48"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0040",
+          "field": "reinforcement",
+          "guid": "5eb7c4eb-aaec-4608-99f9-93cfd5852729",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AC48"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0042",
+          "field": "section_height_mm",
+          "guid": "1dd85ce6-df91-4a17-a724-1bc572a7dc9e",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "ABEE"
+          ],
+          "donor_refs": [
+            "AB2C"
+          ]
+        },
+        {
+          "component": "L05-B-0042",
+          "field": "reinforcement",
+          "guid": "1dd85ce6-df91-4a17-a724-1bc572a7dc9e",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "ABEE"
+          ],
+          "donor_refs": [
+            "AB2C"
+          ]
+        },
+        {
+          "component": "L05-B-0043",
+          "field": "section_height_mm",
+          "guid": "f6d56b78-6340-45c8-a1f7-4d2f3b0309c0",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AC3B"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0043",
+          "field": "reinforcement",
+          "guid": "f6d56b78-6340-45c8-a1f7-4d2f3b0309c0",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AC3B"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0044",
+          "field": "section_height_mm",
+          "guid": "deaadc06-ca66-4daa-87ba-d1550f3b23ed",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AC46"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0044",
+          "field": "reinforcement",
+          "guid": "deaadc06-ca66-4daa-87ba-d1550f3b23ed",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AC46"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0048",
+          "field": "section_height_mm",
+          "guid": "375e766d-b594-4f6c-8464-b38ca1d62de5",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "ABEA"
+          ],
+          "donor_refs": [
+            "ABE1"
+          ]
+        },
+        {
+          "component": "L05-B-0048",
+          "field": "reinforcement",
+          "guid": "375e766d-b594-4f6c-8464-b38ca1d62de5",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "ABEA"
+          ],
+          "donor_refs": [
+            "ABE1"
+          ]
+        },
+        {
+          "component": "L05-B-0049",
+          "field": "section_height_mm",
+          "guid": "aa615310-d4b7-45e1-9aba-49590e736807",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "ABEC"
+          ],
+          "donor_refs": [
+            "AB44"
+          ]
+        },
+        {
+          "component": "L05-B-0049",
+          "field": "reinforcement",
+          "guid": "aa615310-d4b7-45e1-9aba-49590e736807",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "ABEC"
+          ],
+          "donor_refs": [
+            "AB44"
+          ]
+        },
+        {
+          "component": "L05-B-0052",
+          "field": "section_height_mm",
+          "guid": "3478e049-06fe-4826-9bc2-8d0ade712367",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AC39"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0052",
+          "field": "reinforcement",
+          "guid": "3478e049-06fe-4826-9bc2-8d0ade712367",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AC39"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0053",
+          "field": "section_height_mm",
+          "guid": "710cde65-11fc-44ef-af6c-55a05de24802",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AC44"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0053",
+          "field": "reinforcement",
+          "guid": "710cde65-11fc-44ef-af6c-55a05de24802",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AC44"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0056",
+          "field": "section_height_mm",
+          "guid": "100009d4-93e7-4267-95a1-6628385e91d9",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AC37"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0056",
+          "field": "reinforcement",
+          "guid": "100009d4-93e7-4267-95a1-6628385e91d9",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AC37"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0057",
+          "field": "section_height_mm",
+          "guid": "0e8dd44f-a585-4f95-84cc-3914f8ed11e2",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AC42"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0057",
+          "field": "reinforcement",
+          "guid": "0e8dd44f-a585-4f95-84cc-3914f8ed11e2",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AC42"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0065",
+          "field": "section_height_mm",
+          "guid": "d7f9e246-f619-4172-94fe-5612c1d38e77",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AAC8"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0065",
+          "field": "reinforcement",
+          "guid": "d7f9e246-f619-4172-94fe-5612c1d38e77",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AAC8"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0066",
+          "field": "section_height_mm",
+          "guid": "b30b1ad2-7076-4517-b11d-87369e083a7d",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AC40"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0066",
+          "field": "reinforcement",
+          "guid": "b30b1ad2-7076-4517-b11d-87369e083a7d",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AC40"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0067",
+          "field": "section_height_mm",
+          "guid": "0e7ecf27-c279-44db-8d62-6ccc58e4d5a3",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AC08"
+          ],
+          "donor_refs": [
+            "AB40"
+          ]
+        },
+        {
+          "component": "L05-B-0067",
+          "field": "reinforcement",
+          "guid": "0e7ecf27-c279-44db-8d62-6ccc58e4d5a3",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AC08"
+          ],
+          "donor_refs": [
+            "AB40"
+          ]
+        },
+        {
+          "component": "L05-B-0072",
+          "field": "section_height_mm",
+          "guid": "a02a1f0a-cb07-40b7-a3d6-55dd72f878d7",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "BA9A"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0072",
+          "field": "reinforcement",
+          "guid": "a02a1f0a-cb07-40b7-a3d6-55dd72f878d7",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "BA9A"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0073",
+          "field": "section_height_mm",
+          "guid": "f308e121-6beb-47b7-bb30-14056a69eb02",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AC35"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0073",
+          "field": "reinforcement",
+          "guid": "f308e121-6beb-47b7-bb30-14056a69eb02",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AC35"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0082",
+          "field": "section_height_mm",
+          "guid": "9e5c2614-5109-4f42-aeaf-4a324dc39879",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AC33"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0082",
+          "field": "reinforcement",
+          "guid": "9e5c2614-5109-4f42-aeaf-4a324dc39879",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AC33"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0086",
+          "field": "section_height_mm",
+          "guid": "b2ae0241-087e-4430-bbb8-c6e4eb9fc228",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AC31"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0086",
+          "field": "reinforcement",
+          "guid": "b2ae0241-087e-4430-bbb8-c6e4eb9fc228",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AC31"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0091",
+          "field": "section_height_mm",
+          "guid": "a7136018-96c3-44b2-bb11-8a038e0a4d4a",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AB6E"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0091",
+          "field": "reinforcement",
+          "guid": "a7136018-96c3-44b2-bb11-8a038e0a4d4a",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB6E"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0092",
+          "field": "section_height_mm",
+          "guid": "6001387e-b153-4602-a545-08357205f5ba",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AB6E"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0092",
+          "field": "reinforcement",
+          "guid": "6001387e-b153-4602-a545-08357205f5ba",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB6E"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0094",
+          "field": "section_height_mm",
+          "guid": "cb478bfb-5a2e-4082-a76e-a6b03319bcc9",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AB6E"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0094",
+          "field": "reinforcement",
+          "guid": "cb478bfb-5a2e-4082-a76e-a6b03319bcc9",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB6E"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0095",
+          "field": "section_height_mm",
+          "guid": "1698e323-88cc-465b-b196-b098bfbd9496",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AB7F"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0095",
+          "field": "reinforcement",
+          "guid": "1698e323-88cc-465b-b196-b098bfbd9496",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB7F"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0096",
+          "field": "section_height_mm",
+          "guid": "4a32ed50-24b8-49d7-8f44-2636b234b607",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AB7F"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0096",
+          "field": "reinforcement",
+          "guid": "4a32ed50-24b8-49d7-8f44-2636b234b607",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB7F"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0101",
+          "field": "section_height_mm",
+          "guid": "a609bf4f-a5d4-4eab-b20c-2c595ab7f059",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "BAD3"
+          ],
+          "donor_refs": [
+            "BACF"
+          ]
+        },
+        {
+          "component": "L05-B-0101",
+          "field": "reinforcement",
+          "guid": "a609bf4f-a5d4-4eab-b20c-2c595ab7f059",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "BAD3"
+          ],
+          "donor_refs": [
+            "BACF"
+          ]
+        },
+        {
+          "component": "L05-B-0106",
+          "field": "section_height_mm",
+          "guid": "1aae699a-760f-4c41-9641-39f6e9184d2d",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AB6A"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0106",
+          "field": "reinforcement",
+          "guid": "1aae699a-760f-4c41-9641-39f6e9184d2d",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB6A"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0108",
+          "field": "section_height_mm",
+          "guid": "97d9cd80-9975-42ab-beeb-5a613de55e45",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AC01"
+          ],
+          "donor_refs": [
+            "AAF8"
+          ]
+        },
+        {
+          "component": "L05-B-0108",
+          "field": "reinforcement",
+          "guid": "97d9cd80-9975-42ab-beeb-5a613de55e45",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AC01"
+          ],
+          "donor_refs": [
+            "AAF8"
+          ]
+        },
+        {
+          "component": "L05-B-0109",
+          "field": "section_height_mm",
+          "guid": "4a6d1864-df49-428b-a949-e003495090bf",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AAFD"
+          ],
+          "donor_refs": [
+            "AAF8"
+          ]
+        },
+        {
+          "component": "L05-B-0109",
+          "field": "reinforcement",
+          "guid": "4a6d1864-df49-428b-a949-e003495090bf",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AAFD"
+          ],
+          "donor_refs": [
+            "AAF8"
+          ]
+        },
+        {
+          "component": "L05-B-0116",
+          "field": "section_height_mm",
+          "guid": "035e0bb5-ec8e-4dbe-8930-c5f7475ffdbc",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AB5D"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0116",
+          "field": "reinforcement",
+          "guid": "035e0bb5-ec8e-4dbe-8930-c5f7475ffdbc",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB5D"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0118",
+          "field": "section_height_mm",
+          "guid": "3f38bfba-4fd5-48b1-84ae-ee48b7190fa7",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AB5D"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0118",
+          "field": "reinforcement",
+          "guid": "3f38bfba-4fd5-48b1-84ae-ee48b7190fa7",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB5D"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0121",
+          "field": "section_height_mm",
+          "guid": "4223a5c4-f4df-4c43-a398-b3f0ca4ee6c7",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "BA93"
+          ],
+          "donor_refs": [
+            "BA8F"
+          ]
+        },
+        {
+          "component": "L05-B-0121",
+          "field": "reinforcement",
+          "guid": "4223a5c4-f4df-4c43-a398-b3f0ca4ee6c7",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "BA93"
+          ],
+          "donor_refs": [
+            "BA8F"
+          ]
+        },
+        {
+          "component": "L05-B-0123",
+          "field": "section_height_mm",
+          "guid": "2b3a51f2-e7de-41d6-b087-634665f44ad2",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AAF6"
+          ],
+          "donor_refs": [
+            "AAF1"
+          ]
+        },
+        {
+          "component": "L05-B-0123",
+          "field": "reinforcement",
+          "guid": "2b3a51f2-e7de-41d6-b087-634665f44ad2",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AAF6"
+          ],
+          "donor_refs": [
+            "AAF1"
+          ]
+        },
+        {
+          "component": "L05-B-0126",
+          "field": "section_height_mm",
+          "guid": "5b5f1b34-4169-41f1-bbfb-28d7970b1c13",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "ABD5"
+          ],
+          "donor_refs": [
+            "AACA"
+          ]
+        },
+        {
+          "component": "L05-B-0126",
+          "field": "reinforcement",
+          "guid": "5b5f1b34-4169-41f1-bbfb-28d7970b1c13",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "ABD5"
+          ],
+          "donor_refs": [
+            "AACA"
+          ]
+        },
+        {
+          "component": "L05-B-0131",
+          "field": "section_height_mm",
+          "guid": "dfd95bc8-52f5-47b2-b199-bb89a289912d",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AC17"
+          ],
+          "donor_refs": [
+            "AABC"
+          ]
+        },
+        {
+          "component": "L05-B-0131",
+          "field": "reinforcement",
+          "guid": "dfd95bc8-52f5-47b2-b199-bb89a289912d",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AC17"
+          ],
+          "donor_refs": [
+            "AABC"
+          ]
+        },
+        {
+          "component": "L05-B-0142",
+          "field": "section_height_mm",
+          "guid": "78fbb0a3-d331-48c6-b4ca-458bfa887c69",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AB65"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0142",
+          "field": "reinforcement",
+          "guid": "78fbb0a3-d331-48c6-b4ca-458bfa887c69",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB65"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0144",
+          "field": "section_height_mm",
+          "guid": "9da9648c-bcf4-4a5d-b08d-8df8c3014398",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AB65"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0144",
+          "field": "reinforcement",
+          "guid": "9da9648c-bcf4-4a5d-b08d-8df8c3014398",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB65"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0151",
+          "field": "section_height_mm",
+          "guid": "afbca08d-fcd8-441a-ae52-00e5c40bdbf5",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "ABFA"
+          ],
+          "donor_refs": [
+            "AB34"
+          ]
+        },
+        {
+          "component": "L05-B-0151",
+          "field": "reinforcement",
+          "guid": "afbca08d-fcd8-441a-ae52-00e5c40bdbf5",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "ABFA"
+          ],
+          "donor_refs": [
+            "AB34"
+          ]
+        },
+        {
+          "component": "L05-P-0013-1",
+          "field": "reinforcement",
+          "guid": "3bb27a78-c0a3-4d9f-ba39-f1268bcbd755",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0014-1",
+          "field": "reinforcement",
+          "guid": "f5651562-c0e4-4341-a73e-c249e7de0a1b",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0015-1",
+          "field": "reinforcement",
+          "guid": "51e27f6a-dcbb-4fd4-abe9-ec9b387b63f6",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0016-1",
+          "field": "reinforcement",
+          "guid": "a9555363-981f-4964-865f-54dc076a6ade",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0017-1",
+          "field": "reinforcement",
+          "guid": "d8fa5cd0-60ac-4b37-94a9-85b38fc2accb",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0018-1",
+          "field": "reinforcement",
+          "guid": "2334bd07-4d87-4f1e-ab29-caa917b5ec69",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0019-1",
+          "field": "reinforcement",
+          "guid": "fa4cce34-7260-4fcd-be22-ec16c6880c33",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0020-1-t1",
+          "field": "reinforcement",
+          "guid": "7ca82343-4abb-4636-8e39-c477faacaf8f",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0022-1-t1",
+          "field": "reinforcement",
+          "guid": "4bfe7dfd-6c2d-42e5-8c83-79e93d3383ae",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0024-1-t1",
+          "field": "reinforcement",
+          "guid": "f0e02678-5db4-4b9a-8c1a-1b271e31203d",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0026-2",
+          "field": "reinforcement",
+          "guid": "cfffe7b6-fa0d-47cc-a884-caacaeaec2f8",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0026-3",
+          "field": "reinforcement",
+          "guid": "1f5e73ee-7b62-402a-bc07-b0c2179c3e93",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0029-1-t1",
+          "field": "reinforcement",
+          "guid": "57851a9d-ca17-45c7-8499-f007769f328f",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0069-1",
+          "field": "reinforcement",
+          "guid": "e0f8efa2-14be-4804-af79-159961c14b7e",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0128-1-t2",
+          "field": "reinforcement",
+          "guid": "be344113-e059-4312-a8bd-7800b0f38d0d",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0129-1",
+          "field": "reinforcement",
+          "guid": "834b42a9-d092-4e0e-b865-b711562d058c",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0130-1",
+          "field": "reinforcement",
+          "guid": "926c20ea-974d-4ae2-81af-2fc98ed2bb53",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0138-1",
+          "field": "reinforcement",
+          "guid": "a8262508-f1f8-4d5b-aab1-86f5b8ceb716",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0144-1",
+          "field": "reinforcement",
+          "guid": "17fad047-f0a7-41e3-9c41-3f3db5c48fbd",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0145-1",
+          "field": "reinforcement",
+          "guid": "ef1d4a66-b210-4e1e-b386-0d62d184426a",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0146-1",
+          "field": "reinforcement",
+          "guid": "9333694c-4144-4f1e-b279-acdd32529837",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0147-1",
+          "field": "reinforcement",
+          "guid": "d351e51f-cc53-4b21-a1d0-3ea5b1437d22",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0148-1",
+          "field": "reinforcement",
+          "guid": "592d0caf-3ed3-4062-8cba-0240022465bd",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0149-1",
+          "field": "reinforcement",
+          "guid": "cca17ffb-75aa-4de1-b07e-df5a52f2327f",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0153-1-t2",
+          "field": "reinforcement",
+          "guid": "ed9cb3a6-94b2-4083-9484-524c11f07914",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0154-1",
+          "field": "reinforcement",
+          "guid": "cdb8257b-a80e-4726-bece-78e8ef52a41c",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0168-1",
+          "field": "reinforcement",
+          "guid": "bbd89a1a-d4f9-4485-a609-c68d2cb6505a",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0185-1-t1",
+          "field": "reinforcement",
+          "guid": "1d09fb12-3617-4735-91ce-eb529574574b",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0185-1-t2",
+          "field": "reinforcement",
+          "guid": "20f66f78-1501-419a-8255-09a7ad5ad61b",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0186-1",
+          "field": "reinforcement",
+          "guid": "1ea5a7c2-84a6-459e-8bd5-ccd8de9079bf",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0187-1-t1",
+          "field": "reinforcement",
+          "guid": "c23db4ab-df41-4f78-8707-8787bda78839",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0189-1-t1",
+          "field": "reinforcement",
+          "guid": "c2a7519f-19f4-4824-834b-d14e16168114",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0191-1",
+          "field": "reinforcement",
+          "guid": "2488fa5b-8111-485a-93b7-271db03f1c37",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0192-1",
+          "field": "reinforcement",
+          "guid": "840f8186-19f6-4b6e-9a9c-c61d295a4a45",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0194-1",
+          "field": "reinforcement",
+          "guid": "a052bcf6-0868-456b-86f2-299b26f99f5f",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        }
+      ],
+      "wrong_material_source_column": [
+        {
+          "id": "L05-B-0007",
+          "guid": "016b5d50-5cfc-47f5-b244-c228d216f68b",
+          "category": "梁",
+          "name": "LL5(1)",
+          "value": "C30",
+          "declared_refs": [
+            "399/3FB",
+            "NOTES:1FB86",
+            "NOTES:1FBD7",
+            "NOTES:1FBF1"
+          ],
+          "independent_refs": [
+            "9B88/9B7B",
+            "399/3F1",
+            "399/402",
+            "399/403"
+          ],
+          "classification": "LL_WRONG_SOURCE_COLUMN",
+          "label_refs": [
+            "AAAC"
+          ]
+        },
+        {
+          "id": "L05-B-0035",
+          "guid": "b29e2568-97e5-4a5c-be73-d8ce631ec9df",
+          "category": "梁",
+          "name": "LL4(1)",
+          "value": "C30",
+          "declared_refs": [
+            "399/3FB",
+            "NOTES:1FB86",
+            "NOTES:1FBD7",
+            "NOTES:1FBF1"
+          ],
+          "independent_refs": [
+            "9B88/9B7B",
+            "399/3F1",
+            "399/402",
+            "399/403"
+          ],
+          "classification": "LL_WRONG_SOURCE_COLUMN",
+          "label_refs": [
+            "AAB0"
+          ]
+        },
+        {
+          "id": "L05-B-0048",
+          "guid": "375e766d-b594-4f6c-8464-b38ca1d62de5",
+          "category": "梁",
+          "name": "LL3(1)",
+          "value": "C30",
+          "declared_refs": [
+            "399/3FB",
+            "NOTES:1FB86",
+            "NOTES:1FBD7",
+            "NOTES:1FBF1"
+          ],
+          "independent_refs": [
+            "9B88/9B7B",
+            "399/3F1",
+            "399/402",
+            "399/403"
+          ],
+          "classification": "LL_WRONG_SOURCE_COLUMN",
+          "label_refs": [
+            "ABEA"
+          ]
+        },
+        {
+          "id": "L05-B-0061",
+          "guid": "d4adb00d-6249-42aa-8e6d-3c551eddb96a",
+          "category": "梁",
+          "name": "LL3(1)",
+          "value": "C30",
+          "declared_refs": [
+            "399/3FB",
+            "NOTES:1FB86",
+            "NOTES:1FBD7",
+            "NOTES:1FBF1"
+          ],
+          "independent_refs": [
+            "9B88/9B7B",
+            "399/3F1",
+            "399/402",
+            "399/403"
+          ],
+          "classification": "LL_WRONG_SOURCE_COLUMN",
+          "label_refs": [
+            "ABE1"
+          ]
+        },
+        {
+          "id": "L05-B-0076",
+          "guid": "3a5ee354-738b-409b-866d-a3c2ab7846df",
+          "category": "梁",
+          "name": "LL2(1)",
+          "value": "C30",
+          "declared_refs": [
+            "399/3FB",
+            "NOTES:1FB86",
+            "NOTES:1FBD7",
+            "NOTES:1FBF1"
+          ],
+          "independent_refs": [
+            "9B88/9B7B",
+            "399/3F1",
+            "399/402",
+            "399/403"
+          ],
+          "classification": "LL_WRONG_SOURCE_COLUMN",
+          "label_refs": [
+            "AACD"
+          ]
+        },
+        {
+          "id": "L05-B-0089",
+          "guid": "3331551d-45a8-4a14-a613-7f0f74f8eb60",
+          "category": "梁",
+          "name": "LL1(1)",
+          "value": "C30",
+          "declared_refs": [
+            "399/3FB",
+            "NOTES:1FB86",
+            "NOTES:1FBD7",
+            "NOTES:1FBF1"
+          ],
+          "independent_refs": [
+            "9B88/9B7B",
+            "399/3F1",
+            "399/402",
+            "399/403"
+          ],
+          "classification": "LL_WRONG_SOURCE_COLUMN",
+          "label_refs": [
+            "AB73"
+          ]
+        },
+        {
+          "id": "L05-B-0112",
+          "guid": "4a385926-a3f3-45ef-be6d-acfb97bbb1a9",
+          "category": "梁",
+          "name": "LL6(1)",
+          "value": "C30",
+          "declared_refs": [
+            "399/3FB",
+            "NOTES:1FB86",
+            "NOTES:1FBD7",
+            "NOTES:1FBF1"
+          ],
+          "independent_refs": [
+            "9B88/9B7B",
+            "399/3F1",
+            "399/402",
+            "399/403"
+          ],
+          "classification": "LL_WRONG_SOURCE_COLUMN",
+          "label_refs": [
+            "ABA8"
+          ]
+        },
+        {
+          "id": "L05-B-0140",
+          "guid": "43d15910-f4f1-431b-84ef-2c530bf42fa7",
+          "category": "梁",
+          "name": "LL7(1)",
+          "value": "C30",
+          "declared_refs": [
+            "399/3FB",
+            "NOTES:1FB86",
+            "NOTES:1FBD7",
+            "NOTES:1FBF1"
+          ],
+          "independent_refs": [
+            "9B88/9B7B",
+            "399/3F1",
+            "399/402",
+            "399/403"
+          ],
+          "classification": "LL_WRONG_SOURCE_COLUMN",
+          "label_refs": [
+            "AB89"
+          ]
+        },
+        {
+          "id": "L05-B-0141",
+          "guid": "16e4c126-0c61-49a7-af88-b48b2f3d8f03",
+          "category": "梁",
+          "name": "LL8(1)",
+          "value": "C30",
+          "declared_refs": [
+            "399/3FB",
+            "NOTES:1FB86",
+            "NOTES:1FBD7",
+            "NOTES:1FBF1"
+          ],
+          "independent_refs": [
+            "9B88/9B7B",
+            "399/3F1",
+            "399/402",
+            "399/403"
+          ],
+          "classification": "LL_WRONG_SOURCE_COLUMN",
+          "label_refs": [
+            "AB8D"
+          ]
+        },
+        {
+          "id": "L05-B-0145",
+          "guid": "812e3f74-dccb-4304-84ac-f7fb95792fcc",
+          "category": "梁",
+          "name": "LL9(1)",
+          "value": "C30",
+          "declared_refs": [
+            "399/3FB",
+            "NOTES:1FB86",
+            "NOTES:1FBD7",
+            "NOTES:1FBF1"
+          ],
+          "independent_refs": [
+            "9B88/9B7B",
+            "399/3F1",
+            "399/402",
+            "399/403"
+          ],
+          "classification": "LL_WRONG_SOURCE_COLUMN",
+          "label_refs": [
+            "AB92"
+          ]
+        },
+        {
+          "id": "L05-B-0148",
+          "guid": "327a504e-36a6-40dd-a00d-397ed9790c2f",
+          "category": "梁",
+          "name": "LL11(1)",
+          "value": "C30",
+          "declared_refs": [
+            "399/3FB",
+            "NOTES:1FB86",
+            "NOTES:1FBD7",
+            "NOTES:1FBF1"
+          ],
+          "independent_refs": [
+            "9B88/9B7B",
+            "399/3F1",
+            "399/402",
+            "399/403"
+          ],
+          "classification": "LL_WRONG_SOURCE_COLUMN",
+          "label_refs": [
+            "ABF4"
+          ]
+        },
+        {
+          "id": "L05-B-0153",
+          "guid": "5f172c20-7cfb-416f-84a1-553e76776594",
+          "category": "梁",
+          "name": "LL10(1)",
+          "value": "C30",
+          "declared_refs": [
+            "399/3FB",
+            "NOTES:1FB86",
+            "NOTES:1FBD7",
+            "NOTES:1FBF1"
+          ],
+          "independent_refs": [
+            "9B88/9B7B",
+            "399/3F1",
+            "399/402",
+            "399/403"
+          ],
+          "classification": "LL_WRONG_SOURCE_COLUMN",
+          "label_refs": [
+            "ABA1"
+          ]
+        }
+      ],
+      "rebar_source_rows_by_layer": {
+        "beam/梁附加吊筋标注": {
+          "source": 6,
+          "bound_sources": 0,
+          "unbound_sources": 6,
+          "example_unbound": [
+            "99C2",
+            "99C7",
+            "99CA"
+          ]
+        },
+        "beam/0": {
+          "source": 3,
+          "bound_sources": 0,
+          "unbound_sources": 3,
+          "example_unbound": [
+            "9B88/9B75",
+            "9B88/9B7C",
+            "9B88/9B80"
+          ]
+        },
+        "beam/梁集中标注": {
+          "source": 188,
+          "bound_sources": 185,
+          "unbound_sources": 3,
+          "example_unbound": [
+            "ABC6",
+            "ABC7",
+            "BB0B"
+          ]
+        },
+        "beam/梁原位标注": {
+          "source": 162,
+          "bound_sources": 0,
+          "unbound_sources": 162,
+          "example_unbound": [
+            "AB7C",
+            "AB7D",
+            "AB7E"
+          ]
+        },
+        "slab_rebar/FSK_FTEXT": {
+          "source": 60,
+          "bound_sources": 54,
+          "unbound_sources": 6,
+          "example_unbound": [
+            "224B",
+            "224D",
+            "224E"
+          ]
+        },
+        "slab_rebar/FSK_ZTEXT": {
+          "source": 6,
+          "bound_sources": 6,
+          "unbound_sources": 0,
+          "example_unbound": []
+        },
+        "slab_rebar/0": {
+          "source": 5,
+          "bound_sources": 4,
+          "unbound_sources": 1,
+          "example_unbound": [
+            "2297"
+          ]
+        }
+      },
+      "rebar_geometry_screen": {
+        "eligible_source_records": 66,
+        "paired": 49,
+        "counts": {
+          "BOUND_HOST_INTERSECTS_BAR": 18,
+          "PARTIAL_HOST_COVERAGE": 29,
+          "UNVERIFIED_PAIR": 17,
+          "NO_BOUND_HOST_WITH_BAR_IN_SLAB": 1,
+          "BOUND_OUTSIDE_BAR_WITH_OTHER_HOST": 1
+        },
+        "confirmed_wrong_host_examples": [
+          {
+            "source": "B7B6",
+            "raw": "%%1328@200",
+            "model_hosts": [
+              "L05-P-0144-1"
+            ],
+            "sheet": "A240",
+            "class_": "BOUND_OUTSIDE_BAR_WITH_OTHER_HOST",
+            "line_ref": "B7B5",
+            "offset_mm": 90.0,
+            "source_axis_xy": [
+              [
+                9756.153,
+                18299.987
+              ],
+              [
+                9756.153,
+                17659.987
+              ]
+            ],
+            "insertion_xy": [
+              9666.153,
+              17429.558
+            ],
+            "align_xy": [
+              9666.153,
+              18414.943
+            ],
+            "intersections_mm": {
+              "L05-P-0168-1": 499.99
+            },
+            "outside_bound_hosts": [
+              "L05-P-0144-1"
+            ],
+            "missing_intersected_hosts": [
+              "L05-P-0168-1"
+            ],
+            "dimension_witness": {
+              "ref": "B7B7",
+              "raw": "500"
+            }
+          }
+        ],
+        "unbound_despite_bar_in_a_slab": [
+          {
+            "source": "B7AB",
+            "raw": "附加%%1328@400",
+            "model_hosts": [],
+            "sheet": "A240",
+            "class_": "NO_BOUND_HOST_WITH_BAR_IN_SLAB",
+            "line_ref": "B7AA",
+            "offset_mm": 90.0,
+            "source_axis_xy": [
+              [
+                7747.315,
+                15668.675
+              ],
+              [
+                8800.0,
+                15668.675
+              ]
+            ],
+            "insertion_xy": [
+              7771.832,
+              15758.675
+            ],
+            "align_xy": [
+              9177.217,
+              15758.675
+            ],
+            "intersections_mm": {
+              "L05-P-0144-1": 900.0
+            },
+            "outside_bound_hosts": [],
+            "missing_intersected_hosts": [
+              "L05-P-0144-1"
+            ],
+            "dimension_witness": {
+              "ref": "B7AC",
+              "raw": "900"
+            }
+          }
+        ],
+        "partial_coverage": 29
+      },
+      "scope_limit": "局部错绑分母只用可独立配对的板筋几何；其余绑定原文逐对还原，不给全域宿主错绑率。"
+    },
+    "L05-I1": {
+      "model_sha256": "21241af944160a689d65912e6ee03df11841010af701922ebdf9b1f6276012da",
+      "contract_parameters_checked": 3093,
+      "rule_affected_components": 120,
+      "independent_semantic_leaks": [
+        {
+          "component": "L05-B-0001",
+          "field": "reinforcement",
+          "guid": "f3ed7209-472a-4c80-b74f-22ebf96354aa",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB54"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0001",
+          "field": "section_height_mm",
+          "guid": "f3ed7209-472a-4c80-b74f-22ebf96354aa",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AB54"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0001",
+          "field": "in_situ_reinforcement",
+          "guid": "f3ed7209-472a-4c80-b74f-22ebf96354aa",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB54"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0002",
+          "field": "reinforcement",
+          "guid": "84ac97ea-8555-405d-a678-e9b509bada8d",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB54"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0002",
+          "field": "in_situ_reinforcement",
+          "guid": "84ac97ea-8555-405d-a678-e9b509bada8d",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB54"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0003",
+          "field": "reinforcement",
+          "guid": "b5150f5a-fe88-42d0-acde-cd202d2e1ede",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB59"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0003",
+          "field": "in_situ_reinforcement",
+          "guid": "b5150f5a-fe88-42d0-acde-cd202d2e1ede",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB59"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0004",
+          "field": "reinforcement",
+          "guid": "84396290-e627-4b6d-916f-6fb65ec3033b",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB0E"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0004",
+          "field": "in_situ_reinforcement",
+          "guid": "84396290-e627-4b6d-916f-6fb65ec3033b",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB0E"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0005",
+          "field": "reinforcement",
+          "guid": "10b3c971-76ee-4f34-aa40-22bc8d26ee8a",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "ABB2"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0005",
+          "field": "in_situ_reinforcement",
+          "guid": "10b3c971-76ee-4f34-aa40-22bc8d26ee8a",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "ABB2"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0006",
+          "field": "reinforcement",
+          "guid": "849bf716-3460-4565-a3f4-211d9cf75d6f",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AC5A"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0006",
+          "field": "in_situ_reinforcement",
+          "guid": "849bf716-3460-4565-a3f4-211d9cf75d6f",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AC5A"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0008",
+          "field": "reinforcement",
+          "guid": "d48e96d6-6e86-4857-98bf-c1b9020b6808",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB48"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0008",
+          "field": "section_height_mm",
+          "guid": "d48e96d6-6e86-4857-98bf-c1b9020b6808",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AB48"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0008",
+          "field": "in_situ_reinforcement",
+          "guid": "d48e96d6-6e86-4857-98bf-c1b9020b6808",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB48"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0009",
+          "field": "reinforcement",
+          "guid": "489b4a9d-2956-4fcb-a21a-bbb36b98f55d",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB48"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0009",
+          "field": "in_situ_reinforcement",
+          "guid": "489b4a9d-2956-4fcb-a21a-bbb36b98f55d",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB48"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0011",
+          "field": "reinforcement",
+          "guid": "d2f5bd06-d5fd-4253-9bca-345ab2b30855",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AC50"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0011",
+          "field": "in_situ_reinforcement",
+          "guid": "d2f5bd06-d5fd-4253-9bca-345ab2b30855",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AC50"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0019",
+          "field": "reinforcement",
+          "guid": "8e3caacb-3842-4121-abee-410cc9dec37e",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AEED"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0019",
+          "field": "section_height_mm",
+          "guid": "8e3caacb-3842-4121-abee-410cc9dec37e",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AEED"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0019",
+          "field": "in_situ_reinforcement",
+          "guid": "8e3caacb-3842-4121-abee-410cc9dec37e",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AEED"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0020",
+          "field": "reinforcement",
+          "guid": "f75172a1-1d90-4c49-ae27-d288081afe06",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AEED"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0020",
+          "field": "in_situ_reinforcement",
+          "guid": "f75172a1-1d90-4c49-ae27-d288081afe06",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AEED"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0021",
+          "field": "reinforcement",
+          "guid": "b0048371-5841-4229-98f6-0e5464038708",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AEED"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0021",
+          "field": "section_height_mm",
+          "guid": "b0048371-5841-4229-98f6-0e5464038708",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AEED"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0021",
+          "field": "in_situ_reinforcement",
+          "guid": "b0048371-5841-4229-98f6-0e5464038708",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AEED"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0023",
+          "field": "reinforcement",
+          "guid": "8f3b820d-d38f-4c5f-8db7-4414c8df64e9",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AC19"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0023",
+          "field": "in_situ_reinforcement",
+          "guid": "8f3b820d-d38f-4c5f-8db7-4414c8df64e9",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AC19"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0024",
+          "field": "reinforcement",
+          "guid": "aa6c2226-55e1-4389-bea1-c4ad3c1db7dd",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AC4A"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0024",
+          "field": "in_situ_reinforcement",
+          "guid": "aa6c2226-55e1-4389-bea1-c4ad3c1db7dd",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AC4A"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0025",
+          "field": "reinforcement",
+          "guid": "59f996be-394e-42f4-beca-99462767d82c",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB09"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0025",
+          "field": "in_situ_reinforcement",
+          "guid": "59f996be-394e-42f4-beca-99462767d82c",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB09"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0027",
+          "field": "reinforcement",
+          "guid": "5f87f2cb-8e81-4173-90a0-cf2f38dfaaec",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AAD1"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0027",
+          "field": "in_situ_reinforcement",
+          "guid": "5f87f2cb-8e81-4173-90a0-cf2f38dfaaec",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AAD1"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0028",
+          "field": "reinforcement",
+          "guid": "40a7e4a9-6060-4b52-8232-027c3709b860",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB4C"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0028",
+          "field": "in_situ_reinforcement",
+          "guid": "40a7e4a9-6060-4b52-8232-027c3709b860",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB4C"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0036",
+          "field": "reinforcement",
+          "guid": "448ef2cd-a526-419e-9ffa-57cbbb3008c2",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AAEC"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0036",
+          "field": "in_situ_reinforcement",
+          "guid": "448ef2cd-a526-419e-9ffa-57cbbb3008c2",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AAEC"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0039",
+          "field": "reinforcement",
+          "guid": "2700c7f9-6742-429a-a66a-0ea3d9088076",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "BA70"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0039",
+          "field": "section_height_mm",
+          "guid": "2700c7f9-6742-429a-a66a-0ea3d9088076",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "BA70"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0040",
+          "field": "reinforcement",
+          "guid": "e0f6ed1f-afe0-4740-82af-fbab32a2b716",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AC48"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0040",
+          "field": "section_height_mm",
+          "guid": "e0f6ed1f-afe0-4740-82af-fbab32a2b716",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AC48"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0041",
+          "field": "reinforcement",
+          "guid": "b9e937c2-9dd2-4289-8b81-828c280a1f68",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB27"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0041",
+          "field": "in_situ_reinforcement",
+          "guid": "b9e937c2-9dd2-4289-8b81-828c280a1f68",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB27"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0042",
+          "field": "reinforcement",
+          "guid": "d083d626-f882-4a0e-baaa-b33dbc482cd8",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "ABEE"
+          ],
+          "donor_refs": [
+            "AB2C"
+          ]
+        },
+        {
+          "component": "L05-B-0042",
+          "field": "section_height_mm",
+          "guid": "d083d626-f882-4a0e-baaa-b33dbc482cd8",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "ABEE"
+          ],
+          "donor_refs": [
+            "AB2C"
+          ]
+        },
+        {
+          "component": "L05-B-0043",
+          "field": "reinforcement",
+          "guid": "6099c089-7b42-4be1-b6f1-e1164ae4293a",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AC3B"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0043",
+          "field": "section_height_mm",
+          "guid": "6099c089-7b42-4be1-b6f1-e1164ae4293a",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AC3B"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0044",
+          "field": "reinforcement",
+          "guid": "2735f8ee-ec09-46cc-b346-5383c5d422ec",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AC46"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0044",
+          "field": "section_height_mm",
+          "guid": "2735f8ee-ec09-46cc-b346-5383c5d422ec",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AC46"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0047",
+          "field": "reinforcement",
+          "guid": "483612d3-1dd1-46b5-a7a3-7b5dde272d73",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB18"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0047",
+          "field": "in_situ_reinforcement",
+          "guid": "483612d3-1dd1-46b5-a7a3-7b5dde272d73",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB18"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0048",
+          "field": "reinforcement",
+          "guid": "4d6ec160-4d22-4861-b488-ac2d8f244872",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "ABEA"
+          ],
+          "donor_refs": [
+            "ABE1"
+          ]
+        },
+        {
+          "component": "L05-B-0048",
+          "field": "section_height_mm",
+          "guid": "4d6ec160-4d22-4861-b488-ac2d8f244872",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "ABEA"
+          ],
+          "donor_refs": [
+            "ABE1"
+          ]
+        },
+        {
+          "component": "L05-B-0049",
+          "field": "reinforcement",
+          "guid": "c0916856-4642-4579-8d97-e245c43e9cbe",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "ABEC"
+          ],
+          "donor_refs": [
+            "AB44"
+          ]
+        },
+        {
+          "component": "L05-B-0049",
+          "field": "section_height_mm",
+          "guid": "c0916856-4642-4579-8d97-e245c43e9cbe",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "ABEC"
+          ],
+          "donor_refs": [
+            "AB44"
+          ]
+        },
+        {
+          "component": "L05-B-0052",
+          "field": "reinforcement",
+          "guid": "d3b10059-419e-43f6-8408-276e715da8ad",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AC39"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0052",
+          "field": "section_height_mm",
+          "guid": "d3b10059-419e-43f6-8408-276e715da8ad",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AC39"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0053",
+          "field": "reinforcement",
+          "guid": "dabb1592-c184-4ccc-a6a7-c5e6f921d508",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AC44"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0053",
+          "field": "section_height_mm",
+          "guid": "dabb1592-c184-4ccc-a6a7-c5e6f921d508",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AC44"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0054",
+          "field": "reinforcement",
+          "guid": "c058e03e-1416-4ee2-9e80-defacbc746ce",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB40"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0054",
+          "field": "in_situ_reinforcement",
+          "guid": "c058e03e-1416-4ee2-9e80-defacbc746ce",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB40"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0055",
+          "field": "reinforcement",
+          "guid": "1cc48cd6-c75a-45c8-abb2-d853990151dc",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB30"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0055",
+          "field": "in_situ_reinforcement",
+          "guid": "1cc48cd6-c75a-45c8-abb2-d853990151dc",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB30"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0056",
+          "field": "reinforcement",
+          "guid": "266e30f1-4740-468f-9b1c-624f2dcfeb11",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AC37"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0056",
+          "field": "section_height_mm",
+          "guid": "266e30f1-4740-468f-9b1c-624f2dcfeb11",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AC37"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0057",
+          "field": "reinforcement",
+          "guid": "25e41504-d6b4-4dbb-b73d-49ecebeb3961",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AC42"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0057",
+          "field": "section_height_mm",
+          "guid": "25e41504-d6b4-4dbb-b73d-49ecebeb3961",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AC42"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0060",
+          "field": "reinforcement",
+          "guid": "a13fb9b2-673b-4877-bbc9-18fdd7adfdca",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB13"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0060",
+          "field": "in_situ_reinforcement",
+          "guid": "a13fb9b2-673b-4877-bbc9-18fdd7adfdca",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB13"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0062",
+          "field": "reinforcement",
+          "guid": "c15c49a4-4ff5-43c4-9b1f-f10303be079d",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB44"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0062",
+          "field": "in_situ_reinforcement",
+          "guid": "c15c49a4-4ff5-43c4-9b1f-f10303be079d",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB44"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0065",
+          "field": "reinforcement",
+          "guid": "14980c64-69e7-414f-aa72-c2c4915748bc",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AAC8"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0065",
+          "field": "section_height_mm",
+          "guid": "14980c64-69e7-414f-aa72-c2c4915748bc",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AAC8"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0066",
+          "field": "reinforcement",
+          "guid": "a07388db-e80e-4a52-a63b-5176f7f06770",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AC40"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0066",
+          "field": "section_height_mm",
+          "guid": "a07388db-e80e-4a52-a63b-5176f7f06770",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AC40"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0067",
+          "field": "reinforcement",
+          "guid": "66a976bb-b215-446c-9eeb-2c0017f654d2",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AC08"
+          ],
+          "donor_refs": [
+            "AB40"
+          ]
+        },
+        {
+          "component": "L05-B-0067",
+          "field": "section_height_mm",
+          "guid": "66a976bb-b215-446c-9eeb-2c0017f654d2",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AC08"
+          ],
+          "donor_refs": [
+            "AB40"
+          ]
+        },
+        {
+          "component": "L05-B-0068",
+          "field": "reinforcement",
+          "guid": "320423a7-15d5-4806-885e-acacd95b5bd4",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB2C"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0068",
+          "field": "in_situ_reinforcement",
+          "guid": "320423a7-15d5-4806-885e-acacd95b5bd4",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB2C"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0072",
+          "field": "reinforcement",
+          "guid": "7fd5bb1b-fd2f-4f9f-8d04-846e93a319e4",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "BA9A"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0072",
+          "field": "section_height_mm",
+          "guid": "7fd5bb1b-fd2f-4f9f-8d04-846e93a319e4",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "BA9A"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0073",
+          "field": "reinforcement",
+          "guid": "8d61769c-8c95-44eb-9610-d37c45f7b08b",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AC35"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0073",
+          "field": "section_height_mm",
+          "guid": "8d61769c-8c95-44eb-9610-d37c45f7b08b",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AC35"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0075",
+          "field": "reinforcement",
+          "guid": "5c52619a-3067-4118-ac40-bc68e9fbb37c",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB22"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0075",
+          "field": "in_situ_reinforcement",
+          "guid": "5c52619a-3067-4118-ac40-bc68e9fbb37c",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB22"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0082",
+          "field": "reinforcement",
+          "guid": "5ddbf919-9017-4f4a-b480-8c8f2db2f1cf",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AC33"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0082",
+          "field": "section_height_mm",
+          "guid": "5ddbf919-9017-4f4a-b480-8c8f2db2f1cf",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AC33"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0084",
+          "field": "reinforcement",
+          "guid": "f9cffb6c-908a-453c-a24f-881eee511d4a",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB3C"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0084",
+          "field": "in_situ_reinforcement",
+          "guid": "f9cffb6c-908a-453c-a24f-881eee511d4a",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB3C"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0085",
+          "field": "reinforcement",
+          "guid": "57cbba3a-24a2-40a8-9db3-fc5e5db4ca2f",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AAFF"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0085",
+          "field": "in_situ_reinforcement",
+          "guid": "57cbba3a-24a2-40a8-9db3-fc5e5db4ca2f",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AAFF"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0086",
+          "field": "reinforcement",
+          "guid": "5fa5bdd1-fbb4-4cff-9ca7-17f941594b3f",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AC31"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0086",
+          "field": "section_height_mm",
+          "guid": "5fa5bdd1-fbb4-4cff-9ca7-17f941594b3f",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AC31"
+          ],
+          "donor_refs": [
+            "AAC4"
+          ]
+        },
+        {
+          "component": "L05-B-0088",
+          "field": "reinforcement",
+          "guid": "54961bc6-1611-424a-93a4-09fb4c816164",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB77"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0088",
+          "field": "in_situ_reinforcement",
+          "guid": "54961bc6-1611-424a-93a4-09fb4c816164",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB77"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0091",
+          "field": "reinforcement",
+          "guid": "f1a4ce02-7270-4c7e-a2c6-2d37ee06d40f",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB6E"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0091",
+          "field": "section_height_mm",
+          "guid": "f1a4ce02-7270-4c7e-a2c6-2d37ee06d40f",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AB6E"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0091",
+          "field": "in_situ_reinforcement",
+          "guid": "f1a4ce02-7270-4c7e-a2c6-2d37ee06d40f",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB6E"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0092",
+          "field": "reinforcement",
+          "guid": "2b1b661d-3c56-443a-ac76-6e715ba2bbaa",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB6E"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0092",
+          "field": "section_height_mm",
+          "guid": "2b1b661d-3c56-443a-ac76-6e715ba2bbaa",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AB6E"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0092",
+          "field": "in_situ_reinforcement",
+          "guid": "2b1b661d-3c56-443a-ac76-6e715ba2bbaa",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB6E"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0093",
+          "field": "reinforcement",
+          "guid": "b3a349e8-504e-4d2d-862f-7f51f60d4008",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB6E"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0093",
+          "field": "in_situ_reinforcement",
+          "guid": "b3a349e8-504e-4d2d-862f-7f51f60d4008",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB6E"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0094",
+          "field": "reinforcement",
+          "guid": "1a4355ac-f9cb-413a-97d5-56d96776e9a4",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB6E"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0094",
+          "field": "section_height_mm",
+          "guid": "1a4355ac-f9cb-413a-97d5-56d96776e9a4",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AB6E"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0094",
+          "field": "in_situ_reinforcement",
+          "guid": "1a4355ac-f9cb-413a-97d5-56d96776e9a4",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB6E"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0095",
+          "field": "reinforcement",
+          "guid": "6eaaf01b-5180-42b6-86ef-3454f2b00570",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB7F"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0095",
+          "field": "section_height_mm",
+          "guid": "6eaaf01b-5180-42b6-86ef-3454f2b00570",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AB7F"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0095",
+          "field": "in_situ_reinforcement",
+          "guid": "6eaaf01b-5180-42b6-86ef-3454f2b00570",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB7F"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0096",
+          "field": "reinforcement",
+          "guid": "99d69b25-0c5c-4616-8f85-e433571bb104",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB7F"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0096",
+          "field": "section_height_mm",
+          "guid": "99d69b25-0c5c-4616-8f85-e433571bb104",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AB7F"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0096",
+          "field": "in_situ_reinforcement",
+          "guid": "99d69b25-0c5c-4616-8f85-e433571bb104",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB7F"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0097",
+          "field": "reinforcement",
+          "guid": "94128e4a-5bf5-4fad-a163-5530ab4a28e5",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB7F"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0097",
+          "field": "in_situ_reinforcement",
+          "guid": "94128e4a-5bf5-4fad-a163-5530ab4a28e5",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB7F"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0101",
+          "field": "reinforcement",
+          "guid": "23ff5c14-65f3-4b37-87ad-44090c5034d0",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "BAD3"
+          ],
+          "donor_refs": [
+            "BACF"
+          ]
+        },
+        {
+          "component": "L05-B-0101",
+          "field": "section_height_mm",
+          "guid": "23ff5c14-65f3-4b37-87ad-44090c5034d0",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "BAD3"
+          ],
+          "donor_refs": [
+            "BACF"
+          ]
+        },
+        {
+          "component": "L05-B-0103",
+          "field": "reinforcement",
+          "guid": "db0a24c7-1ac6-40d5-a6a9-16e68c0463f0",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AC25"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0103",
+          "field": "in_situ_reinforcement",
+          "guid": "db0a24c7-1ac6-40d5-a6a9-16e68c0463f0",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AC25"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0105",
+          "field": "reinforcement",
+          "guid": "6a0cadd9-7408-48db-8e35-a2e1cfb55403",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB6A"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0105",
+          "field": "in_situ_reinforcement",
+          "guid": "6a0cadd9-7408-48db-8e35-a2e1cfb55403",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB6A"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0106",
+          "field": "reinforcement",
+          "guid": "0dcbb947-fc55-4625-a021-0e17c884e2ce",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB6A"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0106",
+          "field": "section_height_mm",
+          "guid": "0dcbb947-fc55-4625-a021-0e17c884e2ce",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AB6A"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0106",
+          "field": "in_situ_reinforcement",
+          "guid": "0dcbb947-fc55-4625-a021-0e17c884e2ce",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB6A"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0107",
+          "field": "reinforcement",
+          "guid": "63c9e62d-d54d-41d9-99a0-f61d836c2fec",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB04"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0107",
+          "field": "in_situ_reinforcement",
+          "guid": "63c9e62d-d54d-41d9-99a0-f61d836c2fec",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB04"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0108",
+          "field": "reinforcement",
+          "guid": "d1770c5b-84e0-407f-b403-dc7746b22c49",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AC01"
+          ],
+          "donor_refs": [
+            "AAF8"
+          ]
+        },
+        {
+          "component": "L05-B-0108",
+          "field": "section_height_mm",
+          "guid": "d1770c5b-84e0-407f-b403-dc7746b22c49",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AC01"
+          ],
+          "donor_refs": [
+            "AAF8"
+          ]
+        },
+        {
+          "component": "L05-B-0109",
+          "field": "reinforcement",
+          "guid": "a3c322dd-1e16-4fcc-8bf1-36c564bd4314",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AAFD"
+          ],
+          "donor_refs": [
+            "AAF8"
+          ]
+        },
+        {
+          "component": "L05-B-0109",
+          "field": "section_height_mm",
+          "guid": "a3c322dd-1e16-4fcc-8bf1-36c564bd4314",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AAFD"
+          ],
+          "donor_refs": [
+            "AAF8"
+          ]
+        },
+        {
+          "component": "L05-B-0113",
+          "field": "reinforcement",
+          "guid": "3a51989f-0338-4291-94b4-fa3fc0ee62fd",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB50"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0113",
+          "field": "in_situ_reinforcement",
+          "guid": "3a51989f-0338-4291-94b4-fa3fc0ee62fd",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB50"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0114",
+          "field": "reinforcement",
+          "guid": "b605e1aa-8f7a-4fae-b92d-d92ede7cf12b",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AEFB"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0114",
+          "field": "in_situ_reinforcement",
+          "guid": "b605e1aa-8f7a-4fae-b92d-d92ede7cf12b",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AEFB"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0115",
+          "field": "reinforcement",
+          "guid": "2ae351eb-56f7-46a3-a154-bd4db50fc2bc",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AAF8"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0115",
+          "field": "in_situ_reinforcement",
+          "guid": "2ae351eb-56f7-46a3-a154-bd4db50fc2bc",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AAF8"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0116",
+          "field": "reinforcement",
+          "guid": "31bd9f4f-8085-4413-8f16-52c18078693b",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB5D"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0116",
+          "field": "section_height_mm",
+          "guid": "31bd9f4f-8085-4413-8f16-52c18078693b",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AB5D"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0116",
+          "field": "in_situ_reinforcement",
+          "guid": "31bd9f4f-8085-4413-8f16-52c18078693b",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB5D"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0117",
+          "field": "reinforcement",
+          "guid": "f8770d3c-2f87-4d9c-b513-61dc725d1259",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB5D"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0117",
+          "field": "in_situ_reinforcement",
+          "guid": "f8770d3c-2f87-4d9c-b513-61dc725d1259",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB5D"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0118",
+          "field": "reinforcement",
+          "guid": "490e15c2-0bcd-4479-a34e-225ea11c1c1c",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB5D"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0118",
+          "field": "section_height_mm",
+          "guid": "490e15c2-0bcd-4479-a34e-225ea11c1c1c",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AB5D"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0118",
+          "field": "in_situ_reinforcement",
+          "guid": "490e15c2-0bcd-4479-a34e-225ea11c1c1c",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB5D"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0119",
+          "field": "reinforcement",
+          "guid": "8b68c743-5e82-466c-ae2c-8e1e4047b9f7",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AADA"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0119",
+          "field": "in_situ_reinforcement",
+          "guid": "8b68c743-5e82-466c-ae2c-8e1e4047b9f7",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AADA"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0121",
+          "field": "reinforcement",
+          "guid": "efe69e24-d29e-4aef-af1d-bb24179ece20",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "BA93"
+          ],
+          "donor_refs": [
+            "BA8F"
+          ]
+        },
+        {
+          "component": "L05-B-0121",
+          "field": "section_height_mm",
+          "guid": "efe69e24-d29e-4aef-af1d-bb24179ece20",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "BA93"
+          ],
+          "donor_refs": [
+            "BA8F"
+          ]
+        },
+        {
+          "component": "L05-B-0123",
+          "field": "reinforcement",
+          "guid": "a2e4ba54-76a4-4fd9-9925-a37fc0d3264c",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AAF6"
+          ],
+          "donor_refs": [
+            "AAF1"
+          ]
+        },
+        {
+          "component": "L05-B-0123",
+          "field": "section_height_mm",
+          "guid": "a2e4ba54-76a4-4fd9-9925-a37fc0d3264c",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AAF6"
+          ],
+          "donor_refs": [
+            "AAF1"
+          ]
+        },
+        {
+          "component": "L05-B-0126",
+          "field": "reinforcement",
+          "guid": "88020216-8774-4acc-8d67-a4a4c06336be",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "ABD5"
+          ],
+          "donor_refs": [
+            "AACA"
+          ]
+        },
+        {
+          "component": "L05-B-0126",
+          "field": "section_height_mm",
+          "guid": "88020216-8774-4acc-8d67-a4a4c06336be",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "ABD5"
+          ],
+          "donor_refs": [
+            "AACA"
+          ]
+        },
+        {
+          "component": "L05-B-0131",
+          "field": "reinforcement",
+          "guid": "e2bfcf2f-779d-4770-be2e-8e5445bd1aa0",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AC17"
+          ],
+          "donor_refs": [
+            "AABC"
+          ]
+        },
+        {
+          "component": "L05-B-0131",
+          "field": "section_height_mm",
+          "guid": "e2bfcf2f-779d-4770-be2e-8e5445bd1aa0",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AC17"
+          ],
+          "donor_refs": [
+            "AABC"
+          ]
+        },
+        {
+          "component": "L05-B-0132",
+          "field": "reinforcement",
+          "guid": "511a401e-c71c-4da3-ac89-d2508ee93f42",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB61"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0132",
+          "field": "in_situ_reinforcement",
+          "guid": "511a401e-c71c-4da3-ac89-d2508ee93f42",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB61"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0133",
+          "field": "reinforcement",
+          "guid": "e00119a6-f0ec-4285-baf3-5ccaff7354fb",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB34"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0133",
+          "field": "in_situ_reinforcement",
+          "guid": "e00119a6-f0ec-4285-baf3-5ccaff7354fb",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB34"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0134",
+          "field": "reinforcement",
+          "guid": "48089113-5a93-45a8-977a-716f16f6859d",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AF03"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0134",
+          "field": "in_situ_reinforcement",
+          "guid": "48089113-5a93-45a8-977a-716f16f6859d",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AF03"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0136",
+          "field": "reinforcement",
+          "guid": "17e2b0ef-f938-4e29-bc62-f61454f6ce42",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AC1E"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0136",
+          "field": "in_situ_reinforcement",
+          "guid": "17e2b0ef-f938-4e29-bc62-f61454f6ce42",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AC1E"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0142",
+          "field": "reinforcement",
+          "guid": "bb983735-1660-4997-ad04-76db63c7b1e5",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB65"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0142",
+          "field": "section_height_mm",
+          "guid": "bb983735-1660-4997-ad04-76db63c7b1e5",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AB65"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0142",
+          "field": "in_situ_reinforcement",
+          "guid": "bb983735-1660-4997-ad04-76db63c7b1e5",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB65"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0143",
+          "field": "reinforcement",
+          "guid": "28776846-0123-4a30-bce5-9a4966d167ac",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB65"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0143",
+          "field": "in_situ_reinforcement",
+          "guid": "28776846-0123-4a30-bce5-9a4966d167ac",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB65"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0144",
+          "field": "reinforcement",
+          "guid": "0f698bad-93f9-455e-8518-047362c8cd4e",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB65"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0144",
+          "field": "section_height_mm",
+          "guid": "0f698bad-93f9-455e-8518-047362c8cd4e",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "AB65"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0144",
+          "field": "in_situ_reinforcement",
+          "guid": "0f698bad-93f9-455e-8518-047362c8cd4e",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB65"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0147",
+          "field": "reinforcement",
+          "guid": "96bcc755-4621-4b2a-af8d-ea81cd7bb069",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "ABBD"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0147",
+          "field": "in_situ_reinforcement",
+          "guid": "96bcc755-4621-4b2a-af8d-ea81cd7bb069",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "ABBD"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0149",
+          "field": "reinforcement",
+          "guid": "60aaaab9-e7b8-4c6a-be6d-43786b26c4f7",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB1D"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0149",
+          "field": "in_situ_reinforcement",
+          "guid": "60aaaab9-e7b8-4c6a-be6d-43786b26c4f7",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB1D"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0150",
+          "field": "reinforcement",
+          "guid": "06b836c3-f0e8-487c-b4bc-b48ae8036685",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB38"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0150",
+          "field": "in_situ_reinforcement",
+          "guid": "06b836c3-f0e8-487c-b4bc-b48ae8036685",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB38"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0151",
+          "field": "reinforcement",
+          "guid": "7d63b476-74ad-4e1c-83fc-90103e3bcaa4",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "ABFA"
+          ],
+          "donor_refs": [
+            "AB34"
+          ]
+        },
+        {
+          "component": "L05-B-0151",
+          "field": "section_height_mm",
+          "guid": "7d63b476-74ad-4e1c-83fc-90103e3bcaa4",
+          "declared": "observed",
+          "rule": "HEIGHT_HOST_OR_TYPE_TRANSFER",
+          "label_refs": [
+            "ABFA"
+          ],
+          "donor_refs": [
+            "AB34"
+          ]
+        },
+        {
+          "component": "L05-B-0152",
+          "field": "reinforcement",
+          "guid": "213c2f9b-b296-4b8d-bd8f-3eba8e4e5b4a",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AB9C"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0152",
+          "field": "in_situ_reinforcement",
+          "guid": "213c2f9b-b296-4b8d-bd8f-3eba8e4e5b4a",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AB9C"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0154",
+          "field": "reinforcement",
+          "guid": "92b371bc-3701-41ca-a2ee-9648b6bf7ea3",
+          "declared": "observed",
+          "rule": "REBAR_HOST_TRANSFER",
+          "label_refs": [
+            "AAF1"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-B-0154",
+          "field": "in_situ_reinforcement",
+          "guid": "92b371bc-3701-41ca-a2ee-9648b6bf7ea3",
+          "declared": "derived",
+          "rule": "IN_SITU_SPATIAL",
+          "label_refs": [
+            "AAF1"
+          ],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0013-1",
+          "field": "reinforcement",
+          "guid": "2024892d-1a71-4a2c-914b-953eb7d7111d",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0014-1",
+          "field": "reinforcement",
+          "guid": "c8ab8f8e-48c0-4f5b-a8dc-f690e8d98a93",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0015-1",
+          "field": "reinforcement",
+          "guid": "d60e65e6-0eac-430d-bd22-6943252cb582",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0016-1",
+          "field": "reinforcement",
+          "guid": "0052ecbc-f11a-4321-a383-a9b2a2e2703c",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0017-1",
+          "field": "reinforcement",
+          "guid": "f3718d36-1d31-4786-94ca-0147e7c14389",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0018-1",
+          "field": "reinforcement",
+          "guid": "a594aee6-02d3-43a4-9e52-f9933c4e0614",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0019-1",
+          "field": "reinforcement",
+          "guid": "65f07d52-4307-46e6-8c38-2a37c4eca6ef",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0020-1-t1",
+          "field": "reinforcement",
+          "guid": "d4bbccb5-118e-4c0b-b542-271432bed203",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0022-1-t1",
+          "field": "reinforcement",
+          "guid": "8438510a-2999-4462-a394-ec3a7b638176",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0024-1-t1",
+          "field": "reinforcement",
+          "guid": "a9b518b2-2db0-4c35-bbd4-7aba0906130d",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0026-2",
+          "field": "reinforcement",
+          "guid": "25798edb-cbe8-47bc-b70d-bb296219776f",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0026-3",
+          "field": "reinforcement",
+          "guid": "342b6e8c-53b8-4f3a-a2eb-952b75f77f90",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0029-1-t1",
+          "field": "reinforcement",
+          "guid": "0e51533f-d162-46f3-b53d-07ed60aadb08",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0069-1",
+          "field": "reinforcement",
+          "guid": "dd0c9d48-40e8-4e37-97fb-5fb5865b79cc",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0128-1-t2",
+          "field": "reinforcement",
+          "guid": "5212e4c3-7e26-490d-ad95-4409f559daca",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0129-1",
+          "field": "reinforcement",
+          "guid": "5bd150b2-efe7-4fe6-a2bb-bc785dac3ad2",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0130-1",
+          "field": "reinforcement",
+          "guid": "9c2d85f8-95c3-4c94-84f9-2f217acca771",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0138-1",
+          "field": "reinforcement",
+          "guid": "eb7984f9-6469-4021-a35b-a745b75db816",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0144-1",
+          "field": "reinforcement",
+          "guid": "e7a65f5f-2b34-4bf8-9aef-86bbfd9e78cf",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0145-1",
+          "field": "reinforcement",
+          "guid": "c32a046f-37d5-4df5-9e59-d945fdc4f6b6",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0146-1",
+          "field": "reinforcement",
+          "guid": "41d316ea-4940-4961-a5a5-c33c77f5e847",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0147-1",
+          "field": "reinforcement",
+          "guid": "d3b19079-7656-4473-84d0-d4621e68fe08",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0148-1",
+          "field": "reinforcement",
+          "guid": "7c54ded6-58bf-4c40-8640-75f345c81572",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0149-1",
+          "field": "reinforcement",
+          "guid": "c2008706-6038-422f-8eab-10c9f6d9ae96",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0153-1-t2",
+          "field": "reinforcement",
+          "guid": "b6ec4ec2-ae41-4c7f-8a1a-3895582bed31",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0154-1",
+          "field": "reinforcement",
+          "guid": "7defe76d-b464-4a77-923b-7cee437f8b84",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0168-1",
+          "field": "reinforcement",
+          "guid": "8e472232-0531-459e-a9c8-ddbe912ee88f",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0185-1-t1",
+          "field": "reinforcement",
+          "guid": "1266fef7-cbe4-4a3e-9062-62a294a11300",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0185-1-t2",
+          "field": "reinforcement",
+          "guid": "7742281a-b6e4-4c6d-a560-c648130cab2b",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0186-1",
+          "field": "reinforcement",
+          "guid": "7caa65a2-864b-4ae2-a568-8a5b69b54d06",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0187-1-t1",
+          "field": "reinforcement",
+          "guid": "521bee79-ab5d-44f5-95c8-bf735b3e63a1",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0189-1-t1",
+          "field": "reinforcement",
+          "guid": "0b927d08-cce6-4dd8-b1f0-eaaeb618510f",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0191-1",
+          "field": "reinforcement",
+          "guid": "0e44678d-d4ff-4edc-a10b-09368f1331bc",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0192-1",
+          "field": "reinforcement",
+          "guid": "b7f19169-ef05-4c0a-8c76-08a6711a5147",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        },
+        {
+          "component": "L05-P-0194-1",
+          "field": "reinforcement",
+          "guid": "bc41476f-19dc-453e-8b3b-cb49cb406550",
+          "declared": "observed",
+          "rule": "SLAB_TEXT_POSITION_HOST",
+          "label_refs": [],
+          "donor_refs": []
+        }
+      ],
+      "wrong_material_source_column": [
+        {
+          "id": "L05-B-0007",
+          "guid": "28ac9da0-1702-4b0f-abdc-f38676afe2c9",
+          "category": "梁",
+          "name": "LL5(1)",
+          "value": "C30",
+          "declared_refs": [
+            "399/3FB",
+            "NOTES:1FB86",
+            "NOTES:1FBD7",
+            "NOTES:1FBF1"
+          ],
+          "independent_refs": [
+            "9B88/9B7B",
+            "399/3F1",
+            "399/402",
+            "399/403"
+          ],
+          "classification": "LL_WRONG_SOURCE_COLUMN",
+          "label_refs": [
+            "AAAC"
+          ]
+        },
+        {
+          "id": "L05-B-0035",
+          "guid": "afbf8fb0-39c4-445b-8c17-2008eab6669f",
+          "category": "梁",
+          "name": "LL4(1)",
+          "value": "C30",
+          "declared_refs": [
+            "399/3FB",
+            "NOTES:1FB86",
+            "NOTES:1FBD7",
+            "NOTES:1FBF1"
+          ],
+          "independent_refs": [
+            "9B88/9B7B",
+            "399/3F1",
+            "399/402",
+            "399/403"
+          ],
+          "classification": "LL_WRONG_SOURCE_COLUMN",
+          "label_refs": [
+            "AAB0"
+          ]
+        },
+        {
+          "id": "L05-B-0048",
+          "guid": "4d6ec160-4d22-4861-b488-ac2d8f244872",
+          "category": "梁",
+          "name": "LL3(1)",
+          "value": "C30",
+          "declared_refs": [
+            "399/3FB",
+            "NOTES:1FB86",
+            "NOTES:1FBD7",
+            "NOTES:1FBF1"
+          ],
+          "independent_refs": [
+            "9B88/9B7B",
+            "399/3F1",
+            "399/402",
+            "399/403"
+          ],
+          "classification": "LL_WRONG_SOURCE_COLUMN",
+          "label_refs": [
+            "ABEA"
+          ]
+        },
+        {
+          "id": "L05-B-0061",
+          "guid": "f0e3c5ce-f223-462e-8bc5-5b3321f4f2c8",
+          "category": "梁",
+          "name": "LL3(1)",
+          "value": "C30",
+          "declared_refs": [
+            "399/3FB",
+            "NOTES:1FB86",
+            "NOTES:1FBD7",
+            "NOTES:1FBF1"
+          ],
+          "independent_refs": [
+            "9B88/9B7B",
+            "399/3F1",
+            "399/402",
+            "399/403"
+          ],
+          "classification": "LL_WRONG_SOURCE_COLUMN",
+          "label_refs": [
+            "ABE1"
+          ]
+        },
+        {
+          "id": "L05-B-0076",
+          "guid": "9e243218-1de3-433d-aaca-f643c2e3fa29",
+          "category": "梁",
+          "name": "LL2(1)",
+          "value": "C30",
+          "declared_refs": [
+            "399/3FB",
+            "NOTES:1FB86",
+            "NOTES:1FBD7",
+            "NOTES:1FBF1"
+          ],
+          "independent_refs": [
+            "9B88/9B7B",
+            "399/3F1",
+            "399/402",
+            "399/403"
+          ],
+          "classification": "LL_WRONG_SOURCE_COLUMN",
+          "label_refs": [
+            "AACD"
+          ]
+        },
+        {
+          "id": "L05-B-0089",
+          "guid": "5a8e14eb-573b-473b-a6e6-45e3a4638edd",
+          "category": "梁",
+          "name": "LL1(1)",
+          "value": "C30",
+          "declared_refs": [
+            "399/3FB",
+            "NOTES:1FB86",
+            "NOTES:1FBD7",
+            "NOTES:1FBF1"
+          ],
+          "independent_refs": [
+            "9B88/9B7B",
+            "399/3F1",
+            "399/402",
+            "399/403"
+          ],
+          "classification": "LL_WRONG_SOURCE_COLUMN",
+          "label_refs": [
+            "AB73"
+          ]
+        },
+        {
+          "id": "L05-B-0112",
+          "guid": "50a681d2-ed58-4724-b911-48eb3d1c5ae4",
+          "category": "梁",
+          "name": "LL6(1)",
+          "value": "C30",
+          "declared_refs": [
+            "399/3FB",
+            "NOTES:1FB86",
+            "NOTES:1FBD7",
+            "NOTES:1FBF1"
+          ],
+          "independent_refs": [
+            "9B88/9B7B",
+            "399/3F1",
+            "399/402",
+            "399/403"
+          ],
+          "classification": "LL_WRONG_SOURCE_COLUMN",
+          "label_refs": [
+            "ABA8"
+          ]
+        },
+        {
+          "id": "L05-B-0140",
+          "guid": "1126b7e2-ab92-48b1-b356-8358cded9634",
+          "category": "梁",
+          "name": "LL7(1)",
+          "value": "C30",
+          "declared_refs": [
+            "399/3FB",
+            "NOTES:1FB86",
+            "NOTES:1FBD7",
+            "NOTES:1FBF1"
+          ],
+          "independent_refs": [
+            "9B88/9B7B",
+            "399/3F1",
+            "399/402",
+            "399/403"
+          ],
+          "classification": "LL_WRONG_SOURCE_COLUMN",
+          "label_refs": [
+            "AB89"
+          ]
+        },
+        {
+          "id": "L05-B-0141",
+          "guid": "ea350269-7f97-411b-9ae4-a6f92d61b99b",
+          "category": "梁",
+          "name": "LL8(1)",
+          "value": "C30",
+          "declared_refs": [
+            "399/3FB",
+            "NOTES:1FB86",
+            "NOTES:1FBD7",
+            "NOTES:1FBF1"
+          ],
+          "independent_refs": [
+            "9B88/9B7B",
+            "399/3F1",
+            "399/402",
+            "399/403"
+          ],
+          "classification": "LL_WRONG_SOURCE_COLUMN",
+          "label_refs": [
+            "AB8D"
+          ]
+        },
+        {
+          "id": "L05-B-0145",
+          "guid": "e30aa1d0-d1fd-4963-af90-556e90a24900",
+          "category": "梁",
+          "name": "LL9(1)",
+          "value": "C30",
+          "declared_refs": [
+            "399/3FB",
+            "NOTES:1FB86",
+            "NOTES:1FBD7",
+            "NOTES:1FBF1"
+          ],
+          "independent_refs": [
+            "9B88/9B7B",
+            "399/3F1",
+            "399/402",
+            "399/403"
+          ],
+          "classification": "LL_WRONG_SOURCE_COLUMN",
+          "label_refs": [
+            "AB92"
+          ]
+        },
+        {
+          "id": "L05-B-0148",
+          "guid": "74746af6-67b0-4d5a-b518-d9303edfd78e",
+          "category": "梁",
+          "name": "LL11(1)",
+          "value": "C30",
+          "declared_refs": [
+            "399/3FB",
+            "NOTES:1FB86",
+            "NOTES:1FBD7",
+            "NOTES:1FBF1"
+          ],
+          "independent_refs": [
+            "9B88/9B7B",
+            "399/3F1",
+            "399/402",
+            "399/403"
+          ],
+          "classification": "LL_WRONG_SOURCE_COLUMN",
+          "label_refs": [
+            "ABF4"
+          ]
+        },
+        {
+          "id": "L05-B-0153",
+          "guid": "4c3d6764-6e88-47b7-9e8c-08252106856e",
+          "category": "梁",
+          "name": "LL10(1)",
+          "value": "C30",
+          "declared_refs": [
+            "399/3FB",
+            "NOTES:1FB86",
+            "NOTES:1FBD7",
+            "NOTES:1FBF1"
+          ],
+          "independent_refs": [
+            "9B88/9B7B",
+            "399/3F1",
+            "399/402",
+            "399/403"
+          ],
+          "classification": "LL_WRONG_SOURCE_COLUMN",
+          "label_refs": [
+            "ABA1"
+          ]
+        }
+      ],
+      "rebar_source_rows_by_layer": {
+        "beam/梁附加吊筋标注": {
+          "source": 6,
+          "bound_sources": 0,
+          "unbound_sources": 6,
+          "example_unbound": [
+            "99C2",
+            "99C7",
+            "99CA"
+          ]
+        },
+        "beam/0": {
+          "source": 3,
+          "bound_sources": 0,
+          "unbound_sources": 3,
+          "example_unbound": [
+            "9B88/9B75",
+            "9B88/9B7C",
+            "9B88/9B80"
+          ]
+        },
+        "beam/梁集中标注": {
+          "source": 188,
+          "bound_sources": 185,
+          "unbound_sources": 3,
+          "example_unbound": [
+            "ABC6",
+            "ABC7",
+            "BB0B"
+          ]
+        },
+        "beam/梁原位标注": {
+          "source": 162,
+          "bound_sources": 95,
+          "unbound_sources": 67,
+          "example_unbound": [
+            "AB7C",
+            "AB7E",
+            "AB83"
+          ]
+        },
+        "slab_rebar/FSK_FTEXT": {
+          "source": 60,
+          "bound_sources": 54,
+          "unbound_sources": 6,
+          "example_unbound": [
+            "224B",
+            "224D",
+            "224E"
+          ]
+        },
+        "slab_rebar/FSK_ZTEXT": {
+          "source": 6,
+          "bound_sources": 6,
+          "unbound_sources": 0,
+          "example_unbound": []
+        },
+        "slab_rebar/0": {
+          "source": 5,
+          "bound_sources": 4,
+          "unbound_sources": 1,
+          "example_unbound": [
+            "2297"
+          ]
+        }
+      },
+      "rebar_geometry_screen": {
+        "eligible_source_records": 66,
+        "paired": 49,
+        "counts": {
+          "BOUND_HOST_INTERSECTS_BAR": 18,
+          "PARTIAL_HOST_COVERAGE": 29,
+          "UNVERIFIED_PAIR": 17,
+          "NO_BOUND_HOST_WITH_BAR_IN_SLAB": 1,
+          "BOUND_OUTSIDE_BAR_WITH_OTHER_HOST": 1
+        },
+        "confirmed_wrong_host_examples": [
+          {
+            "source": "B7B6",
+            "raw": "%%1328@200",
+            "model_hosts": [
+              "L05-P-0144-1"
+            ],
+            "sheet": "A240",
+            "class_": "BOUND_OUTSIDE_BAR_WITH_OTHER_HOST",
+            "line_ref": "B7B5",
+            "offset_mm": 90.0,
+            "source_axis_xy": [
+              [
+                9756.153,
+                18299.987
+              ],
+              [
+                9756.153,
+                17659.987
+              ]
+            ],
+            "insertion_xy": [
+              9666.153,
+              17429.558
+            ],
+            "align_xy": [
+              9666.153,
+              18414.943
+            ],
+            "intersections_mm": {
+              "L05-P-0168-1": 499.99
+            },
+            "outside_bound_hosts": [
+              "L05-P-0144-1"
+            ],
+            "missing_intersected_hosts": [
+              "L05-P-0168-1"
+            ],
+            "dimension_witness": {
+              "ref": "B7B7",
+              "raw": "500"
+            }
+          }
+        ],
+        "unbound_despite_bar_in_a_slab": [
+          {
+            "source": "B7AB",
+            "raw": "附加%%1328@400",
+            "model_hosts": [],
+            "sheet": "A240",
+            "class_": "NO_BOUND_HOST_WITH_BAR_IN_SLAB",
+            "line_ref": "B7AA",
+            "offset_mm": 90.0,
+            "source_axis_xy": [
+              [
+                7747.315,
+                15668.675
+              ],
+              [
+                8800.0,
+                15668.675
+              ]
+            ],
+            "insertion_xy": [
+              7771.832,
+              15758.675
+            ],
+            "align_xy": [
+              9177.217,
+              15758.675
+            ],
+            "intersections_mm": {
+              "L05-P-0144-1": 900.0
+            },
+            "outside_bound_hosts": [],
+            "missing_intersected_hosts": [
+              "L05-P-0144-1"
+            ],
+            "dimension_witness": {
+              "ref": "B7AC",
+              "raw": "900"
+            }
+          }
+        ],
+        "partial_coverage": 29
+      },
+      "scope_limit": "局部错绑分母只用可独立配对的板筋几何；其余绑定原文逐对还原，不给全域宿主错绑率。"
+    }
+  }
+}

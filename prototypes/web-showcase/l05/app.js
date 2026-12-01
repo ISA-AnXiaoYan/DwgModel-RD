@@ -385,7 +385,15 @@
     if (matchMedia("(max-width:760px)").matches && !el.hidden)
       el.scrollIntoView({ block: "start" });
   }
-  function pick(o) {
+  function pick(o, preserveRoute = false) {
+    if (!preserveRoute) {
+      const url = new URL(location.href);
+      if (o) url.searchParams.set("object", o.guid);
+      else url.searchParams.delete("object");
+      url.searchParams.delete("source");
+      url.searchParams.delete("field");
+      try { history.replaceState(null, "", url); } catch {}
+    }
     selected = o;
     issuesOpen = false;
     scene?.select(o?.guid || null);
@@ -504,7 +512,7 @@
     menuState();
     if (show) mobileScroll($("paper"));
   }
-  function chooseGuid(guid) {
+  function chooseGuid(guid, preserveRoute = false) {
     const o =
       batch?.objects.find((x) => x.guid === guid) ||
       batch?.objects.find((x) => x.id === guid);
@@ -517,10 +525,11 @@
         if (box.parentElement.childNodes[1].textContent === l)
           box.checked = true;
     }
-    pick(o);
+    pick(o, preserveRoute);
     scene.frame(o);
   }
-  async function selectBatch() {
+  async function selectBatch(focus) {
+    const target = focus?.object ? focus : null;
     const ticket = ++epoch;
     resetPage();
     entry = null;
@@ -530,6 +539,10 @@
     $("viewTag").textContent = floor() + " / " + name();
     $("workspaceName").textContent = name() + "模型";
     const url = new URL(location.href);
+    for (const key of ["object","field","source"]) {
+      if (target?.[key]) url.searchParams.set(key, target[key]);
+      else url.searchParams.delete(key);
+    }
     url.searchParams.set("floor", floor());
     url.searchParams.set("discipline", $("discipline").value);
     const chosen = catalogue().find((record) => record.key === $("version").value);
@@ -738,6 +751,26 @@
         evidenceState;
       for (const btn of document.querySelectorAll(".bar button"))
         btn.disabled = false;
+      if (target) {
+        const matches = batch.objects.filter(o => o.guid === target.object || o.id === target.object);
+        if (matches.length === 1) {
+          chooseGuid(matches[0].guid, true);
+          if (target.field) {
+            const rows = [...$("detailContent").querySelectorAll("details[data-field-name]")];
+            const field = target.field.replace(/^parameter\./, "");
+            const row = rows.find(r => r.dataset.fieldName === target.field) ||
+                        rows.find(r => r.dataset.fieldName === field && r.dataset.fieldKind === "parameter") ||
+                        rows.find(r => r.dataset.fieldName === "parameter." + field);
+            if (row) row.open = true;
+          }
+          if (target.source) evidence.focusReference(target.source);
+        } else {
+          $("objects").hidden = false;
+          $("search").value = target.object;
+          renderObjects(); menuState();
+          $("stageStatus").textContent += matches.length ? " · 此编号有多个对象，请选择" : " · 此版无唯一匹配，请核对编号";
+        }
+      }
     } catch (err) {
       if (ticket !== epoch) return;
       resetPage();
@@ -828,5 +861,7 @@
         ? "architecture"
         : "structure";
   setVersions(directRun?.key || params.get("version"));
-  selectBatch();
+  const focus = directRun && params.get("object") ? Object.fromEntries(
+    ["object","field","source"].map(key=>[key,params.get(key)])) : null;
+  selectBatch(focus);
 })();
