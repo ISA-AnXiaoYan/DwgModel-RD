@@ -1,0 +1,493 @@
+{
+  "purpose": "输入覆盖清点，不是生成选图配置或工程核定",
+  "source_title_ledger": {
+    "path": "E:\\00DWG\\L05-validation-20261202\\input\\all-drawing-title-evidence.json",
+    "sha256": "614d5b93f548f995a280ffb3c8fa279290fedd630e253b15153d2e080131002d"
+  },
+  "families": [
+    {
+      "family_id": "ARCH-PLAN-LOWER",
+      "discipline": "architecture",
+      "building_id": "B01",
+      "building_name": "1#楼",
+      "observed_unit_labels": [
+        "B01"
+      ],
+      "source_ids": [
+        "ARCH-ROOT"
+      ],
+      "expected_title_labels": [
+        "负一层平面图"
+      ],
+      "observed_title_labels": [
+        "负一层平面图"
+      ],
+      "title_record_count": 2,
+      "coverage_role": "建筑本层平面",
+      "status": "TITLE_EVIDENCE_PRESENT",
+      "limitation": "图名存在不代表已生成或已归属所有构件；天正私有几何部分未完整读取",
+      "not_generator_selection_config": true
+    },
+    {
+      "family_id": "ARCH-PLAN-L01",
+      "discipline": "architecture",
+      "building_id": "B01",
+      "building_name": "1#楼",
+      "observed_unit_labels": [
+        "L01"
+      ],
+      "source_ids": [
+        "ARCH-ROOT"
+      ],
+      "expected_title_labels": [
+        "一层平面图"
+      ],
+      "observed_title_labels": [
+        "一层平面图"
+      ],
+      "title_record_count": 2,
+      "coverage_role": "建筑本层平面",
+      "status": "TITLE_EVIDENCE_PRESENT",
+      "limitation": "图名存在不代表已生成或已归属所有构件；天正私有几何部分未完整读取",
+      "not_generator_selection_config": true
+    },
+    {
+      "family_id": "ARCH-PLAN-L05",
+      "discipline": "architecture",
+      "building_id": "B01",
+      "building_name": "1#楼",
+      "observed_unit_labels": [
+        "L05"
+      ],
+      "source_ids": [
+        "ARCH-ROOT"
+      ],
+      "expected_title_labels": [
+        "五层平面图"
+      ],
+      "observed_title_labels": [
+        "五层平面图"
+      ],
+      "title_record_count": 2,
+      "coverage_role": "建筑本层平面",
+      "status": "TITLE_EVIDENCE_PRESENT",
+      "limitation": "图名存在不代表已生成或已归属所有构件；天正私有几何部分未完整读取",
+      "not_generator_selection_config": true
+    },
+    {
+      "family_id": "ARCH-PLAN-ROOF",
+      "discipline": "architecture",
+      "building_id": "B01",
+      "building_name": "1#楼",
+      "observed_unit_labels": [
+        "RF"
+      ],
+      "source_ids": [
+        "ARCH-ROOT"
+      ],
+      "expected_title_labels": [
+        "屋顶层平面图"
+      ],
+      "observed_title_labels": [
+        "屋顶层平面图"
+      ],
+      "title_record_count": 2,
+      "coverage_role": "建筑本层平面",
+      "status": "TITLE_EVIDENCE_PRESENT",
+      "limitation": "图名存在不代表已生成或已归属所有构件；天正私有几何部分未完整读取",
+      "not_generator_selection_config": true
+    },
+    {
+      "family_id": "ARCH-PLAN-SHARED-L02-L04",
+      "discipline": "architecture",
+      "building_id": "B01",
+      "building_name": "1#楼",
+      "observed_unit_labels": [
+        "L02",
+        "L03",
+        "L04"
+      ],
+      "source_ids": [
+        "ARCH-ROOT"
+      ],
+      "expected_title_labels": [
+        "二~四层平面图"
+      ],
+      "observed_title_labels": [
+        "二~四层平面图"
+      ],
+      "title_record_count": 2,
+      "coverage_role": "同图多层，逐层实例化",
+      "status": "TITLE_EVIDENCE_PRESENT",
+      "limitation": "必须使用真实层身份，不能把一个模型副本计成三次新生成",
+      "not_generator_selection_config": true
+    },
+    {
+      "family_id": "ARCH-ROOF-PV",
+      "discipline": "architecture",
+      "building_id": "B01",
+      "building_name": "1#楼",
+      "observed_unit_labels": [
+        "RF"
+      ],
+      "source_ids": [
+        "ARCH-ROOT"
+      ],
+      "expected_title_labels": [
+        "屋顶层光伏平面布置图"
+      ],
+      "observed_title_labels": [
+        "屋顶层光伏平面布置图"
+      ],
+      "title_record_count": 2,
+      "coverage_role": "屋面其他专业参考",
+      "status": "TITLE_EVIDENCE_PRESENT",
+      "limitation": "仅旁证，不自动将光伏纳入建筑主体模型",
+      "not_generator_selection_config": true
+    },
+    {
+      "family_id": "ARCH-ELEVATION-SECTION",
+      "discipline": "architecture",
+      "building_id": "B01",
+      "building_name": "1#楼",
+      "observed_unit_labels": [
+        "B01",
+        "L01",
+        "L02",
+        "L03",
+        "L04",
+        "L05",
+        "RF"
+      ],
+      "source_ids": [
+        "ARCH-ROOT"
+      ],
+      "expected_title_labels": [
+        "1-1剖立面图",
+        "1轴~15轴立面图",
+        "15轴~1轴立面图",
+        "A轴~H轴立面图",
+        "G轴~A轴立面图",
+        "A-A剖面图",
+        "B-B剖面图",
+        "C-C剖面图",
+        "D-D剖面图"
+      ],
+      "observed_title_labels": [
+        "1-1剖立面图",
+        "15轴~1轴立面图",
+        "1轴~15轴立面图",
+        "A-A剖面图",
+        "A轴~H轴立面图",
+        "B-B剖面图",
+        "C-C剖面图",
+        "D-D剖面图",
+        "G轴~A轴立面图"
+      ],
+      "title_record_count": 14,
+      "coverage_role": "竖向边界/楼梯及界面来源",
+      "status": "TITLE_EVIDENCE_PRESENT",
+      "limitation": "使用范围按图据判断；不预设具体采用标高",
+      "not_generator_selection_config": true
+    },
+    {
+      "family_id": "STRUCT-PLAN-L01",
+      "discipline": "structure",
+      "building_id": "B01",
+      "building_name": "1#楼",
+      "observed_unit_labels": [
+        "L01"
+      ],
+      "source_ids": [
+        "STRUCT-T3"
+      ],
+      "expected_title_labels": [
+        "一层结构平面布置图",
+        "一层梁平法施工图",
+        "一层楼板配筋图"
+      ],
+      "observed_title_labels": [
+        "一层梁平法施工图",
+        "一层楼板配筋图",
+        "一层结构平面布置图"
+      ],
+      "title_record_count": 9,
+      "coverage_role": "结构梁板与配筋图族",
+      "status": "TITLE_EVIDENCE_PRESENT",
+      "limitation": "原版对照仍保留；生成规则不在input线修改",
+      "not_generator_selection_config": true
+    },
+    {
+      "family_id": "STRUCT-PLAN-L02",
+      "discipline": "structure",
+      "building_id": "B01",
+      "building_name": "1#楼",
+      "observed_unit_labels": [
+        "L02"
+      ],
+      "source_ids": [
+        "STRUCT-T3"
+      ],
+      "expected_title_labels": [
+        "二层结构平面布置图",
+        "二层梁平法施工图",
+        "二层楼板配筋图"
+      ],
+      "observed_title_labels": [
+        "二层梁平法施工图",
+        "二层楼板配筋图",
+        "二层结构平面布置图"
+      ],
+      "title_record_count": 9,
+      "coverage_role": "结构梁板与配筋图族",
+      "status": "TITLE_EVIDENCE_PRESENT",
+      "limitation": "原版对照仍保留；生成规则不在input线修改",
+      "not_generator_selection_config": true
+    },
+    {
+      "family_id": "STRUCT-PLAN-SHARED-L03-L04",
+      "discipline": "structure",
+      "building_id": "B01",
+      "building_name": "1#楼",
+      "observed_unit_labels": [
+        "L03",
+        "L04"
+      ],
+      "source_ids": [
+        "STRUCT-T3"
+      ],
+      "expected_title_labels": [
+        "三层、四层结构平面布置图",
+        "三层、四层梁平法施工图",
+        "三层、四层楼板配筋图"
+      ],
+      "observed_title_labels": [
+        "三层、四层梁平法施工图",
+        "三层、四层楼板配筋图",
+        "三层、四层结构平面布置图"
+      ],
+      "title_record_count": 9,
+      "coverage_role": "结构梁板与配筋图族",
+      "status": "TITLE_EVIDENCE_PRESENT",
+      "limitation": "原版对照仍保留；生成规则不在input线修改",
+      "not_generator_selection_config": true
+    },
+    {
+      "family_id": "STRUCT-PLAN-L05",
+      "discipline": "structure",
+      "building_id": "B01",
+      "building_name": "1#楼",
+      "observed_unit_labels": [
+        "L05"
+      ],
+      "source_ids": [
+        "STRUCT-T3"
+      ],
+      "expected_title_labels": [
+        "五层结构平面布置图",
+        "五层梁平法施工图",
+        "五层楼板配筋图"
+      ],
+      "observed_title_labels": [
+        "五层梁平法施工图",
+        "五层楼板配筋图",
+        "五层结构平面布置图"
+      ],
+      "title_record_count": 9,
+      "coverage_role": "结构梁板与配筋图族",
+      "status": "TITLE_EVIDENCE_PRESENT",
+      "limitation": "原版对照仍保留；生成规则不在input线修改",
+      "not_generator_selection_config": true
+    },
+    {
+      "family_id": "STRUCT-PLAN-ROOF",
+      "discipline": "structure",
+      "building_id": "B01",
+      "building_name": "1#楼",
+      "observed_unit_labels": [
+        "RF"
+      ],
+      "source_ids": [
+        "STRUCT-T3"
+      ],
+      "expected_title_labels": [
+        "屋面结构平面布置图",
+        "屋面梁平法施工图",
+        "屋面楼板配筋图"
+      ],
+      "observed_title_labels": [
+        "屋面梁平法施工图",
+        "屋面楼板配筋图",
+        "屋面结构平面布置图"
+      ],
+      "title_record_count": 9,
+      "coverage_role": "结构梁板与配筋图族",
+      "status": "TITLE_EVIDENCE_PRESENT",
+      "limitation": "原版对照仍保留；生成规则不在input线修改",
+      "not_generator_selection_config": true
+    },
+    {
+      "family_id": "STRUCT-FOUNDATION",
+      "discipline": "structure",
+      "building_id": "B01",
+      "building_name": "1#楼",
+      "observed_unit_labels": [
+        "FOUNDATION"
+      ],
+      "source_ids": [
+        "STRUCT-T3"
+      ],
+      "expected_title_labels": [
+        "基础平面布置图"
+      ],
+      "observed_title_labels": [
+        "基础平面布置图"
+      ],
+      "title_record_count": 3,
+      "coverage_role": "基础本体",
+      "status": "TITLE_EVIDENCE_PRESENT",
+      "limitation": "必须按基础族能力实际执行；不能仅有源图就计完成。局部深度/剖面或归属仍可能不确定",
+      "not_generator_selection_config": true
+    },
+    {
+      "family_id": "STRUCT-VERTICAL-BASE-L01",
+      "discipline": "structure",
+      "building_id": "B01",
+      "building_name": "1#楼",
+      "observed_unit_labels": [
+        "FOUNDATION",
+        "B01",
+        "L01"
+      ],
+      "source_ids": [
+        "STRUCT-T3"
+      ],
+      "expected_title_labels": [
+        "基顶～一层板面竖向构件平面布置图",
+        "基顶～一层板面竖向构件配筋详图"
+      ],
+      "observed_title_labels": [
+        "基顶～一层板面竖向构件平面布置图",
+        "基顶～一层板面竖向构件配筋详图"
+      ],
+      "title_record_count": 4,
+      "coverage_role": "跨层竖向图族",
+      "status": "TITLE_EVIDENCE_PRESENT",
+      "limitation": "层段与楼层分别记录；基顶不等于负一层完成面；共享引用须唯一物理归属",
+      "not_generator_selection_config": true
+    },
+    {
+      "family_id": "STRUCT-VERTICAL-L01-L04",
+      "discipline": "structure",
+      "building_id": "B01",
+      "building_name": "1#楼",
+      "observed_unit_labels": [
+        "L01",
+        "L02",
+        "L03",
+        "L04"
+      ],
+      "source_ids": [
+        "STRUCT-T3"
+      ],
+      "expected_title_labels": [
+        "一层板面～四层板面竖向构件平面布置图",
+        "一层板面～四层板面竖向构件配筋详图"
+      ],
+      "observed_title_labels": [
+        "一层板面～四层板面竖向构件平面布置图",
+        "一层板面～四层板面竖向构件配筋详图"
+      ],
+      "title_record_count": 4,
+      "coverage_role": "跨层竖向图族",
+      "status": "TITLE_EVIDENCE_PRESENT",
+      "limitation": "层段与楼层分别记录；基顶不等于负一层完成面；共享引用须唯一物理归属",
+      "not_generator_selection_config": true
+    },
+    {
+      "family_id": "STRUCT-VERTICAL-L04-L05",
+      "discipline": "structure",
+      "building_id": "B01",
+      "building_name": "1#楼",
+      "observed_unit_labels": [
+        "L04",
+        "L05"
+      ],
+      "source_ids": [
+        "STRUCT-T3"
+      ],
+      "expected_title_labels": [
+        "四层板面～五层板面竖向构件平面布置图",
+        "四层板面～五层板面竖向构件配筋详图"
+      ],
+      "observed_title_labels": [
+        "四层板面～五层板面竖向构件平面布置图",
+        "四层板面～五层板面竖向构件配筋详图"
+      ],
+      "title_record_count": 4,
+      "coverage_role": "跨层竖向图族",
+      "status": "TITLE_EVIDENCE_PRESENT",
+      "limitation": "层段与楼层分别记录；基顶不等于负一层完成面；共享引用须唯一物理归属",
+      "not_generator_selection_config": true
+    },
+    {
+      "family_id": "STRUCT-VERTICAL-L05-RF",
+      "discipline": "structure",
+      "building_id": "B01",
+      "building_name": "1#楼",
+      "observed_unit_labels": [
+        "L05",
+        "RF"
+      ],
+      "source_ids": [
+        "STRUCT-T3"
+      ],
+      "expected_title_labels": [
+        "五层板面～屋面竖向构件平面布置图",
+        "五层板面～屋面竖向构件配筋详图"
+      ],
+      "observed_title_labels": [
+        "五层板面～屋面竖向构件平面布置图",
+        "五层板面～屋面竖向构件配筋详图"
+      ],
+      "title_record_count": 4,
+      "coverage_role": "跨层竖向图族",
+      "status": "TITLE_EVIDENCE_PRESENT",
+      "limitation": "层段与楼层分别记录；基顶不等于负一层完成面；共享引用须唯一物理归属",
+      "not_generator_selection_config": true
+    },
+    {
+      "family_id": "STRUCT-STAIRS",
+      "discipline": "structure",
+      "building_id": "B01",
+      "building_name": "1#楼",
+      "observed_unit_labels": [
+        "B01",
+        "L01",
+        "L02",
+        "L03",
+        "L04",
+        "L05",
+        "RF"
+      ],
+      "source_ids": [
+        "STRUCT-T3"
+      ],
+      "expected_title_labels": [
+        "LT-1楼梯大样",
+        "LT-2楼梯大样",
+        "楼梯剖面图"
+      ],
+      "observed_title_labels": [
+        "LT-1楼梯大样",
+        "LT-2楼梯大样",
+        "楼梯剖面图"
+      ],
+      "title_record_count": 6,
+      "coverage_role": "楼梯跨层接口",
+      "status": "TITLE_EVIDENCE_PRESENT",
+      "limitation": "实际梯段起讫由源图/冻结规则确定；图名不能证明每个接口已覆盖",
+      "not_generator_selection_config": true
+    }
+  ]
+}

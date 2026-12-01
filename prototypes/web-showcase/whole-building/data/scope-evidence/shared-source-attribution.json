@@ -1,0 +1,218 @@
+[
+  {
+    "source_id": "STRUCT-NOTES-ROOT",
+    "file_name": "-图纸目录及设计说明.dwg",
+    "path": "E:\\00DWG\\L05-validation-20261202\\input\\frozen\\STRUCT-NOTES-ROOT\\-图纸目录及设计说明.dwg",
+    "sha256": "34c544c1eeee592effa2d71a13d462dbd59112126ad1d44ba5b2d24e064e5d57",
+    "applicability": {
+      "building_scope": [
+        "project_shared_or_unverified"
+      ],
+      "b01_membership": "APPLICABILITY_NOT_AUTO_CONFIRMED",
+      "direct_1_building_input": false,
+      "allowed_use": "共用说明/协调候选；适用1#条款需有源证据"
+    },
+    "explicit_b01_assignment": [],
+    "shared_owner_id": null,
+    "policy": "只有经图签、轴网、剖面和楼栋范围证实属1#的内容可进入1#；其他楼栋/未归属保持独立，不以本清单代替构件归属判定"
+  },
+  {
+    "source_id": "STRUCT-NOTES-FULL",
+    "file_name": "-图纸目录及设计说明.dwg",
+    "path": "E:\\00DWG\\L05-validation-20261202\\input\\frozen\\STRUCT-NOTES-FULL\\-图纸目录及设计说明.dwg",
+    "sha256": "34c544c1eeee592effa2d71a13d462dbd59112126ad1d44ba5b2d24e064e5d57",
+    "applicability": {
+      "building_scope": [
+        "project_shared_or_unverified"
+      ],
+      "b01_membership": "APPLICABILITY_NOT_AUTO_CONFIRMED",
+      "direct_1_building_input": false,
+      "allowed_use": "共用说明/协调候选；适用1#条款需有源证据"
+    },
+    "explicit_b01_assignment": [],
+    "shared_owner_id": null,
+    "policy": "只有经图签、轴网、剖面和楼栋范围证实属1#的内容可进入1#；其他楼栋/未归属保持独立，不以本清单代替构件归属判定"
+  },
+  {
+    "source_id": "ARCH-NOTES-FULL",
+    "file_name": "目录说明工程做法表.dwg",
+    "path": "E:\\00DWG\\L05-validation-20261202\\input\\frozen\\ARCH-NOTES-FULL\\目录说明工程做法表.dwg",
+    "sha256": "b62099e2b6a5fc816e3bb9a29c26b420b4820698282d0dfb58c9b16852f9ba92",
+    "applicability": {
+      "building_scope": [
+        "project_shared_or_unverified"
+      ],
+      "b01_membership": "APPLICABILITY_NOT_AUTO_CONFIRMED",
+      "direct_1_building_input": false,
+      "allowed_use": "共用说明/协调候选；适用1#条款需有源证据"
+    },
+    "explicit_b01_assignment": [],
+    "shared_owner_id": null,
+    "policy": "只有经图签、轴网、剖面和楼栋范围证实属1#的内容可进入1#；其他楼栋/未归属保持独立，不以本清单代替构件归属判定"
+  },
+  {
+    "source_id": "ARCH-SITE-FULL",
+    "file_name": "QA-总平图.dwg",
+    "path": "E:\\00DWG\\L05-validation-20261202\\input\\frozen\\ARCH-SITE-FULL\\QA-总平图.dwg",
+    "sha256": "ee19bb6e3660c85794c8d122d88a72966afe75fdc8316e4f1ed61251fb680eab",
+    "applicability": {
+      "building_scope": [
+        "project_shared_or_unverified"
+      ],
+      "b01_membership": "APPLICABILITY_NOT_AUTO_CONFIRMED",
+      "direct_1_building_input": false,
+      "allowed_use": "共用说明/协调候选；适用1#条款需有源证据"
+    },
+    "explicit_b01_assignment": [],
+    "shared_owner_id": null,
+    "policy": "只有经图签、轴网、剖面和楼栋范围证实属1#的内容可进入1#；其他楼栋/未归属保持独立，不以本清单代替构件归属判定"
+  },
+  {
+    "source_id": "ARCH-BASEMENT-FULL",
+    "file_name": "QA-建施-地下室.dwg",
+    "path": "E:\\00DWG\\L05-validation-20261202\\input\\frozen\\ARCH-BASEMENT-FULL\\QA-建施-地下室.dwg",
+    "sha256": "54b83d6737b3034426f32497179e7049636353f43bf09a15cc7e22257d328848",
+    "applicability": {
+      "building_scope": [
+        "project_shared_or_unverified"
+      ],
+      "b01_membership": "APPLICABILITY_NOT_AUTO_CONFIRMED",
+      "direct_1_building_input": false,
+      "allowed_use": "共用说明/协调候选；适用1#条款需有源证据"
+    },
+    "explicit_b01_assignment": [],
+    "shared_owner_id": null,
+    "policy": "只有经图签、轴网、剖面和楼栋范围证实属1#的内容可进入1#；其他楼栋/未归属保持独立，不以本清单代替构件归属判定"
+  },
+  {
+    "source_id": "STRUCT-DAMPING-FULL",
+    "file_name": "仁寿县普惠型养老项目-减震部分施工图-出图.dwg",
+    "path": "E:\\00DWG\\L05-validation-20261202\\input\\frozen\\STRUCT-DAMPING-FULL\\仁寿县普惠型养老项目-减震部分施工图-出图.dwg",
+    "sha256": "afa13864c43c7744fb75d6cda9721aa36689a6008c1e6aa94dbf413d97884561",
+    "applicability": {
+      "building_scope": [
+        "project_shared_or_unverified"
+      ],
+      "b01_membership": "APPLICABILITY_NOT_AUTO_CONFIRMED",
+      "direct_1_building_input": false,
+      "allowed_use": "共用说明/协调候选；适用1#条款需有源证据"
+    },
+    "explicit_b01_assignment": [],
+    "shared_owner_id": null,
+    "policy": "只有经图签、轴网、剖面和楼栋范围证实属1#的内容可进入1#；其他楼栋/未归属保持独立，不以本清单代替构件归属判定"
+  },
+  {
+    "source_id": "SUP-006",
+    "file_name": "SX-仁寿-地下室、5#、6#楼-基础平面布置图.dwg",
+    "path": "E:\\00DWG\\L05-validation-20261202\\input\\frozen\\SUP-006\\SX-仁寿-地下室、5#、6#楼-基础平面布置图.dwg",
+    "sha256": "71908c3519e4ed1434be0f278def9e1c1fee53f0d79e1ab5d2d04b3b03edf95f",
+    "applicability": {
+      "building_scope": [
+        "shared_basement",
+        "5#",
+        "6#"
+      ],
+      "b01_membership": "UNRESOLVED_REQUIRE_POSITIVE_1#_ATTRIBUTION",
+      "direct_1_building_input": false,
+      "allowed_use": "原图归属判断；仅已证属1#的部分可消费，不将全部内容纳入1#"
+    },
+    "explicit_b01_assignment": [],
+    "shared_owner_id": null,
+    "policy": "只有经图签、轴网、剖面和楼栋范围证实属1#的内容可进入1#；其他楼栋/未归属保持独立，不以本清单代替构件归属判定"
+  },
+  {
+    "source_id": "SUP-007",
+    "file_name": "SX-仁寿-地下室、5#、6#楼梁平法施工图.dwg",
+    "path": "E:\\00DWG\\L05-validation-20261202\\input\\frozen\\SUP-007\\SX-仁寿-地下室、5#、6#楼梁平法施工图.dwg",
+    "sha256": "3fc8bf6b2b9da467d8b605f31c136c672eaa35406ed37f0b59b994c9dd0a51c9",
+    "applicability": {
+      "building_scope": [
+        "shared_basement",
+        "5#",
+        "6#"
+      ],
+      "b01_membership": "UNRESOLVED_REQUIRE_POSITIVE_1#_ATTRIBUTION",
+      "direct_1_building_input": false,
+      "allowed_use": "原图归属判断；仅已证属1#的部分可消费，不将全部内容纳入1#"
+    },
+    "explicit_b01_assignment": [],
+    "shared_owner_id": null,
+    "policy": "只有经图签、轴网、剖面和楼栋范围证实属1#的内容可进入1#；其他楼栋/未归属保持独立，不以本清单代替构件归属判定"
+  },
+  {
+    "source_id": "SUP-008",
+    "file_name": "SX-仁寿-地下室、5#、6#楼梯详图.dwg",
+    "path": "E:\\00DWG\\L05-validation-20261202\\input\\frozen\\SUP-008\\SX-仁寿-地下室、5#、6#楼梯详图.dwg",
+    "sha256": "2db6a2223bfe7a6eff613ab89ba603d65aaaffb5a579b06ca9add7e9156a3198",
+    "applicability": {
+      "building_scope": [
+        "shared_basement",
+        "5#",
+        "6#"
+      ],
+      "b01_membership": "UNRESOLVED_REQUIRE_POSITIVE_1#_ATTRIBUTION",
+      "direct_1_building_input": false,
+      "allowed_use": "原图归属判断；仅已证属1#的部分可消费，不将全部内容纳入1#"
+    },
+    "explicit_b01_assignment": [],
+    "shared_owner_id": null,
+    "policy": "只有经图签、轴网、剖面和楼栋范围证实属1#的内容可进入1#；其他楼栋/未归属保持独立，不以本清单代替构件归属判定"
+  },
+  {
+    "source_id": "SUP-009",
+    "file_name": "SX-仁寿-地下室、5#、6#楼竖向构件平面布置图.dwg",
+    "path": "E:\\00DWG\\L05-validation-20261202\\input\\frozen\\SUP-009\\SX-仁寿-地下室、5#、6#楼竖向构件平面布置图.dwg",
+    "sha256": "b5c54ac6b04131ed130cb3d2a96ba337809aa22a1b5c73f777072fd9a90513a1",
+    "applicability": {
+      "building_scope": [
+        "shared_basement",
+        "5#",
+        "6#"
+      ],
+      "b01_membership": "UNRESOLVED_REQUIRE_POSITIVE_1#_ATTRIBUTION",
+      "direct_1_building_input": false,
+      "allowed_use": "原图归属判断；仅已证属1#的部分可消费，不将全部内容纳入1#"
+    },
+    "explicit_b01_assignment": [],
+    "shared_owner_id": null,
+    "policy": "只有经图签、轴网、剖面和楼栋范围证实属1#的内容可进入1#；其他楼栋/未归属保持独立，不以本清单代替构件归属判定"
+  },
+  {
+    "source_id": "SUP-010",
+    "file_name": "SX-仁寿-地下室、5#、6#楼结构平面布置图.dwg",
+    "path": "E:\\00DWG\\L05-validation-20261202\\input\\frozen\\SUP-010\\SX-仁寿-地下室、5#、6#楼结构平面布置图.dwg",
+    "sha256": "aff341ef0ac32f1754600b238fe843b3d1269b7f6e44e3e764d8db31d8971b0c",
+    "applicability": {
+      "building_scope": [
+        "shared_basement",
+        "5#",
+        "6#"
+      ],
+      "b01_membership": "UNRESOLVED_REQUIRE_POSITIVE_1#_ATTRIBUTION",
+      "direct_1_building_input": false,
+      "allowed_use": "原图归属判断；仅已证属1#的部分可消费，不将全部内容纳入1#"
+    },
+    "explicit_b01_assignment": [],
+    "shared_owner_id": null,
+    "policy": "只有经图签、轴网、剖面和楼栋范围证实属1#的内容可进入1#；其他楼栋/未归属保持独立，不以本清单代替构件归属判定"
+  },
+  {
+    "source_id": "SUP-011",
+    "file_name": "结施-5#6#-D0X-墙身大样.dwg",
+    "path": "E:\\00DWG\\L05-validation-20261202\\input\\frozen\\SUP-011\\结施-5#6#-D0X-墙身大样.dwg",
+    "sha256": "72f3f4805a4dca9dc76cc2e452504863b88dd001d4e3204db67b2c0951a688b9",
+    "applicability": {
+      "building_scope": [
+        "shared_basement",
+        "5#",
+        "6#"
+      ],
+      "b01_membership": "UNRESOLVED_REQUIRE_POSITIVE_1#_ATTRIBUTION",
+      "direct_1_building_input": false,
+      "allowed_use": "原图归属判断；仅已证属1#的部分可消费，不将全部内容纳入1#"
+    },
+    "explicit_b01_assignment": [],
+    "shared_owner_id": null,
+    "policy": "只有经图签、轴网、剖面和楼栋范围证实属1#的内容可进入1#；其他楼栋/未归属保持独立，不以本清单代替构件归属判定"
+  }
+]

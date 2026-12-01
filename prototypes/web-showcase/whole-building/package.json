@@ -1,0 +1,116 @@
+{
+  "modelVersions": 26,
+  "models": {
+    "structure:WB-STRUCT-L01-first:first:c6dc46d4bf428c49": "c6dc46d4bf428c49c6c0a0490b9d14d3dcad7ce56f07326514602fb755603415",
+    "structure:WB-STRUCT-L02-first:first:9e43b569a93ad569": "9e43b569a93ad569954246d0952c52782206a82fb9ada1ed42d64cb87db0019e",
+    "structure:WB-STRUCT-L03-first:first:1f9e91138d786d12": "1f9e91138d786d12297239d3e699eafa3c45719284cac7557470899abc5bbfa1",
+    "structure:WB-STRUCT-L04-first:first:27768b0ea2e0bf62": "27768b0ea2e0bf623b09413dc528fcf808149e1cda76060b95ee1fc1218ba0f1",
+    "structure:WB-STRUCT-L05-first:first:43a5754fee257993": "43a5754fee257993f32f81e8af31dc7165753281cef02f809a0c52beeed41a37",
+    "structure:WB-STRUCT-RF-boundary-modules:boundary-modules:82985183b12b605c": "82985183b12b605c11ecefe49fae8d6091c644157fa0e086364528654ccdd48c",
+    "structure:B01-WHOLE-FOUNDATION-SPECIAL-R1:specialist-R1:dc33f40ac4175002": "dc33f40ac41750027dc3f167b792c08017d944295a453c3c29cfd5f1e1ead10d",
+    "structure:B01-WHOLE-B01-SPECIAL-R1:specialist-R1:4f64db2e3506cc8d": "4f64db2e3506cc8d649c8d21b2f3e40101c5792c1b08c72aa9e32cc6c44f344f",
+    "architecture:B01-A0:B01-A0:81c31b8c55be999c": "81c31b8c55be999cce3f502f5df5f2ef90b4b8e9445325f65d2ce2e64c2eaaa8",
+    "architecture:B01-A1:B01-A1:4bd9e1be01dccf58": "4bd9e1be01dccf58f338f6510773fa3005ebdc8060f2111f6f5e47f0c3ea1a2f",
+    "architecture:B01-A2:B01-A2:886a26aa22ade218": "886a26aa22ade21878db9515344426f64a1036bdddfc6b8ffa1e122874ac730e",
+    "architecture:L01-A0:L01-A0:7c1029b692aefacc": "7c1029b692aefacc1875ab964e55146927e0457c0af93380b75b863f31451442",
+    "architecture:L01-A1:L01-A1:069ecfec42202ee7": "069ecfec42202ee7f8d63a8fb7ab42f2e1220908760eec93cd4ddb106b955a50",
+    "architecture:L01-A2:L01-A2:4e16258736e31c22": "4e16258736e31c22067a39ff5f81f57e4251540aad69b493aae46486f725db8a",
+    "architecture:L02-A0:L02-A0:f277aa16a076df01": "f277aa16a076df013b01343ca24c0edb70fef216a520af3857aa06984f0538c0",
+    "architecture:L02-A1:L02-A1:d1945883ae819c6c": "d1945883ae819c6c1fd63d5fc7ac79764b94ac199f265481c74c56662f22e7bc",
+    "architecture:L02-A2:L02-A2:c74a92ef4a463995": "c74a92ef4a463995d802559f7d21a959c64a33dfab04b68728a7dbaf5f7404c0",
+    "architecture:L03-A0:L03-A0:60b4c6a24cc2507d": "60b4c6a24cc2507d896a3bbc3b2177983dc7ca3f0a59123499c5b78fa374d33c",
+    "architecture:L03-A1:L03-A1:a38978b5906aea4c": "a38978b5906aea4cf405d75db88dd9eaad4c78ca19b4bd48fb428c5bd6f2aba0",
+    "architecture:L04-A0:L04-A0:d328e99a466d37de": "d328e99a466d37de8059335700da879d825dd6640490ff9d0be08c40dcfb9e9d",
+    "architecture:L04-A1:L04-A1:876bde0c055706b2": "876bde0c055706b20cc4c74af21dd1ad8e390827bea21e6d8553650ba3fff6ce",
+    "architecture:L04-A2:L04-A2:0aac502572637949": "0aac5025726379498eb835f9cee7641501731cd4408b851e98102c65ae7f3594",
+    "architecture:L05-A0:L05-A0:6eb605da74764d65": "6eb605da74764d658ac8c1a7a9ad02306788cfe3d7358580f7deee0e1bbc1d56",
+    "architecture:L05-A1:L05-A1:b218efb18d8d2117": "b218efb18d8d2117cf80e26be5952a81345b23552c50b8b2b4329fbac5520b11",
+    "architecture:L05-A2:L05-A2:b568083f6344708c": "b568083f6344708cbb9778f5863b7a99756bc4c16d19d49713be1ca1a53f5dd8",
+    "architecture:L05-A3:L05-A3:78b3ba0c20bcafdc": "78b3ba0c20bcafdc072504c6efc56fd9363ecc9951cc8ae369277f7be8f685b1"
+  },
+  "producerSelections": {
+    "structure": {
+      "deliverySha256": "0ffded5fbf1d9d10920192e70b159e6aa09180a26efda0ecde4f1ab85f794ee4",
+      "matched": true,
+      "expected": {
+        "FOUNDATION": "dc33f40ac41750027dc3f167b792c08017d944295a453c3c29cfd5f1e1ead10d",
+        "B01": "4f64db2e3506cc8d649c8d21b2f3e40101c5792c1b08c72aa9e32cc6c44f344f",
+        "L01": "c6dc46d4bf428c49c6c0a0490b9d14d3dcad7ce56f07326514602fb755603415",
+        "L02": "9e43b569a93ad569954246d0952c52782206a82fb9ada1ed42d64cb87db0019e",
+        "L03": "1f9e91138d786d12297239d3e699eafa3c45719284cac7557470899abc5bbfa1",
+        "L04": "27768b0ea2e0bf623b09413dc528fcf808149e1cda76060b95ee1fc1218ba0f1",
+        "L05": "43a5754fee257993f32f81e8af31dc7165753281cef02f809a0c52beeed41a37",
+        "RF": "82985183b12b605c11ecefe49fae8d6091c644157fa0e086364528654ccdd48c"
+      },
+      "displayed": {
+        "L01": "c6dc46d4bf428c49c6c0a0490b9d14d3dcad7ce56f07326514602fb755603415",
+        "L02": "9e43b569a93ad569954246d0952c52782206a82fb9ada1ed42d64cb87db0019e",
+        "L03": "1f9e91138d786d12297239d3e699eafa3c45719284cac7557470899abc5bbfa1",
+        "L04": "27768b0ea2e0bf623b09413dc528fcf808149e1cda76060b95ee1fc1218ba0f1",
+        "L05": "43a5754fee257993f32f81e8af31dc7165753281cef02f809a0c52beeed41a37",
+        "RF": "82985183b12b605c11ecefe49fae8d6091c644157fa0e086364528654ccdd48c",
+        "FOUNDATION": "dc33f40ac41750027dc3f167b792c08017d944295a453c3c29cfd5f1e1ead10d",
+        "B01": "4f64db2e3506cc8d649c8d21b2f3e40101c5792c1b08c72aa9e32cc6c44f344f"
+      },
+      "expectedFederation": "17901e4ec6df4f8ed33198227bcc8871fdf4feaab230128db6459c72e6e6a64c",
+      "displayedFederation": "17901e4ec6df4f8ed33198227bcc8871fdf4feaab230128db6459c72e6e6a64c"
+    },
+    "architecture": {
+      "deliverySha256": "495b5e8df044d240d511844e023af6c36dbae43c7be963ae2288afef97b2137c",
+      "matched": true,
+      "expected": {
+        "B01": "886a26aa22ade21878db9515344426f64a1036bdddfc6b8ffa1e122874ac730e",
+        "L01": "4e16258736e31c22067a39ff5f81f57e4251540aad69b493aae46486f725db8a",
+        "L02": "c74a92ef4a463995d802559f7d21a959c64a33dfab04b68728a7dbaf5f7404c0",
+        "L03": "a38978b5906aea4cf405d75db88dd9eaad4c78ca19b4bd48fb428c5bd6f2aba0",
+        "L04": "0aac5025726379498eb835f9cee7641501731cd4408b851e98102c65ae7f3594",
+        "L05": "78b3ba0c20bcafdc072504c6efc56fd9363ecc9951cc8ae369277f7be8f685b1"
+      },
+      "displayed": {
+        "B01": "886a26aa22ade21878db9515344426f64a1036bdddfc6b8ffa1e122874ac730e",
+        "L01": "4e16258736e31c22067a39ff5f81f57e4251540aad69b493aae46486f725db8a",
+        "L02": "c74a92ef4a463995d802559f7d21a959c64a33dfab04b68728a7dbaf5f7404c0",
+        "L03": "a38978b5906aea4cf405d75db88dd9eaad4c78ca19b4bd48fb428c5bd6f2aba0",
+        "L04": "0aac5025726379498eb835f9cee7641501731cd4408b851e98102c65ae7f3594",
+        "L05": "78b3ba0c20bcafdc072504c6efc56fd9363ecc9951cc8ae369277f7be8f685b1"
+      },
+      "expectedFederation": "16659861e41e1ece2f6e9b17a1a3bf05ad1123b73f7ba58ec51061829564dd1b",
+      "displayedFederation": "16659861e41e1ece2f6e9b17a1a3bf05ad1123b73f7ba58ec51061829564dd1b"
+    }
+  },
+  "federations": {
+    "structure:B01-WHOLE-STRUCTURE-20261202:release-02:17901e4ec6df4f8e": "17901e4ec6df4f8ed33198227bcc8871fdf4feaab230128db6459c72e6e6a64c",
+    "structure:B01-WHOLE-STRUCTURE-20261202:release-01:24bf85d93a135f2a": "24bf85d93a135f2a7474251b4973c2b944f942f496326b7dd5d62ee3cbdd95e9",
+    "architecture:assembly:FINAL:16659861e41e1ece": "16659861e41e1ece2f6e9b17a1a3bf05ad1123b73f7ba58ec51061829564dd1b"
+  },
+  "sourceIndexMatched": true,
+  "sourceDrawings": 5095,
+  "packedSVG": 5069,
+  "coverage": {
+    "structure": {
+      "unitsWithOwnedGeometry": [
+        "B01",
+        "FOUNDATION",
+        "L01",
+        "L02",
+        "L03",
+        "L04",
+        "L05",
+        "RF"
+      ],
+      "modelVersions": 8
+    },
+    "architecture": {
+      "unitsWithOwnedGeometry": [
+        "B01",
+        "L01",
+        "L02",
+        "L03",
+        "L04",
+        "L05"
+      ],
+      "modelVersions": 18
+    }
+  },
+  "engineeringAcceptance": false
+}

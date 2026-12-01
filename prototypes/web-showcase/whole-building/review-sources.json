@@ -1,0 +1,28 @@
+{
+  "rows": 35,
+  "linkedCases": 19,
+  "sourceSha256": {
+    "structure/DELIVERY.json": "0ffded5fbf1d9d10920192e70b159e6aa09180a26efda0ecde4f1ab85f794ee4",
+    "architecture/DELIVERY.json": "495b5e8df044d240d511844e023af6c36dbae43c7be963ae2288afef97b2137c",
+    "review-structure/readbacks/B01/specialist-R1-4f64db2e3506/unit-audit.json": "3a048f13359ce2133f9a78282b4dd77cb9ddf0d0831f254f853c96dd501a089b",
+    "review-structure/readbacks/FOUNDATION/specialist-R1-dc33f40ac417/unit-audit.json": "54d51a8060d3a4bb939fa33aa59267565fe5b0ec3a27dcaf4a1328baa02fed76",
+    "review-structure/readbacks/L01/first-c6dc46d4bf42/unit-audit.json": "60a7f263a3f4b30b981d75105cc8079335983fe01c4627cd3b32394e35fb3a48",
+    "review-structure/readbacks/L02/first-9e43b569a93a/unit-audit.json": "4ea08153898128e890e834cf69c42e6e897def9987fb321c5f9d07558eee7482",
+    "review-structure/readbacks/L03/first-1f9e91138d78/unit-audit.json": "15ae67bca269b69ba9ae3dd029da04682e7e85a662e43b0e8a187ac4fc36d18e",
+    "review-structure/readbacks/L04/first-27768b0ea2e0/unit-audit.json": "5847edea02eb86626d1a71f682f1efb2d83df63012d68a561cb474467746ab96",
+    "review-structure/readbacks/L05/first-43a5754fee25/unit-audit.json": "d88e1eae3a7219830abf76181988c3ea437af094e539240a4fa3288cd1f9da28",
+    "review-structure/readbacks/RF/boundary-modules-82985183b12b/unit-audit.json": "4d5dfceecb58bbc3506697724b856246c5ffcd86b214940094de53a9b9da4529",
+    "review-architecture/STATUS.json": "faf5dcf3471da2b46ce8b697329d84b6cc96a2ff31706ae33cc47e6bb80b40b2",
+    "review-structure/STATUS.json": "1eff7c37b5e2360a328b519686ea5769724bb25e34f6d094bdb2a917a46ad23e",
+    "review-architecture/standard-storeys.json": "e8b6d730f311991253febef6f4e2e697e570fe63451daf99f275679543f7a579",
+    "review-architecture/geometry/runs/B01/B01-A2/886a26aa22ade218/measurements.json": "bea6bfeb70d97cf2404dc8db03e1b915c10556b27a70a349c937c5f49e77aaac",
+    "review-architecture/geometry/runs/L01/L01-A2/4e16258736e31c22/measurements.json": "33404f6b27f4c5f1e770d244dc1238a3e07b4377e714de52d9266e24d1bc1b8a",
+    "review-architecture/geometry/runs/L02/L02-A2/c74a92ef4a463995/measurements.json": "82da5463aa92483bf2250d32afeb844e71275ac987e90150f5774dff5c8f4b4a",
+    "review-architecture/geometry/runs/L03/L03-A1/a38978b5906aea4c/measurements.json": "e9ca8a8ddf26b2fa3fd34b3393b5fedc63f1f92b1e5c64ae10a100bc1155597b",
+    "review-architecture/geometry/runs/L04/L04-A2/0aac502572637949/measurements.json": "0aa38a5ceb7e2e6391fe8a91ff0e81f7120380b09b76c21c9598171c6679be8c",
+    "review-architecture/geometry/runs/L05/L05-A3/78b3ba0c20bcafdc/measurements.json": "575ccd116a586c6483d35af56206e24db14731afb6afdb6b00c9264a8a5beadb",
+    "review-architecture/preview.html": "3f6ea681f5e44b22725074e2de1a642d20ff20f7af46cd05896b1905e7b5923e",
+    "review-architecture/review-priorities.html": "dfb049606897812975157419833d83781d065d18671c6a7fa2495e888506fae5"
+  },
+  "engineeringAcceptance": false
+}

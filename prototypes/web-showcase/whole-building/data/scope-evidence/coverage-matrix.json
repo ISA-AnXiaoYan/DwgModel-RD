@@ -1,0 +1,362 @@
+{
+  "schema_version": "1.0",
+  "range_units": [
+    "FOUNDATION",
+    "B01",
+    "L01",
+    "L02",
+    "L03",
+    "L04",
+    "L05",
+    "RF"
+  ],
+  "scope_kind": "SOURCE_AVAILABILITY_NOT_MODEL_COMPLETION",
+  "unit_count": 8,
+  "units": [
+    {
+      "unit_id": "FOUNDATION",
+      "building_id": "B01",
+      "building_name": "1#楼",
+      "unit_name": "基础",
+      "input_state": "READY_WITH_KNOWN_GAPS",
+      "architecture": {
+        "families": [],
+        "primary_source_ids": [
+          "ARCH-ROOT",
+          "ARCH-NOTES-FULL"
+        ],
+        "additional_source_ids": [
+          "ARCH-BASEMENT-FULL",
+          "ARCH-SITE-FULL"
+        ],
+        "source_scope": "REFERENCE_ONLY_FOR_FOUNDATIONS",
+        "gaps": [
+          "天正私有几何/字段部分未恢复；原文与排版/模型参数分开",
+          "建筑无独立基础结构设计图；仅作空间/界面参考，基础本体来源为结构"
+        ]
+      },
+      "structure": {
+        "families": [
+          "STRUCT-FOUNDATION",
+          "STRUCT-VERTICAL-BASE-L01"
+        ],
+        "primary_source_ids": [
+          "STRUCT-ROOT",
+          "STRUCT-T3",
+          "STRUCT-NOTES-ROOT"
+        ],
+        "source_scope": "PRIMARY_TITLE_SEEN",
+        "gaps": [
+          "结构原版与T3语义等价未完全核定；按冻结程序处理，不新增人工采用值",
+          "基础及基顶深度不能由负一层标高替代；共用地下室归属单列"
+        ]
+      },
+      "generation_status": "NOT_RUN_BY_INPUT_LINE",
+      "models": [],
+      "review_status": "ENGINEER_REVIEW_SEPARATE"
+    },
+    {
+      "unit_id": "B01",
+      "building_id": "B01",
+      "building_name": "1#楼",
+      "unit_name": "负一层",
+      "input_state": "READY_WITH_KNOWN_GAPS",
+      "architecture": {
+        "families": [
+          "ARCH-PLAN-LOWER",
+          "ARCH-ELEVATION-SECTION"
+        ],
+        "primary_source_ids": [
+          "ARCH-ROOT",
+          "ARCH-NOTES-FULL"
+        ],
+        "additional_source_ids": [
+          "ARCH-BASEMENT-FULL",
+          "ARCH-SITE-FULL"
+        ],
+        "source_scope": "PRIMARY_TITLE_SEEN",
+        "gaps": [
+          "天正私有几何/字段部分未恢复；原文与排版/模型参数分开",
+          "有1#负一层平面，但“负一层”不能自动等于全部共享地下室"
+        ]
+      },
+      "structure": {
+        "families": [
+          "STRUCT-VERTICAL-BASE-L01",
+          "STRUCT-STAIRS"
+        ],
+        "primary_source_ids": [
+          "STRUCT-ROOT",
+          "STRUCT-T3",
+          "STRUCT-NOTES-ROOT"
+        ],
+        "source_scope": "LOWER_SEGMENT_SEEN_NO_SEPARATE_B01_SLAB_TITLE",
+        "gaps": [
+          "结构原版与T3语义等价未完全核定；按冻结程序处理，不新增人工采用值",
+          "单体可见基顶至一层竖向图；未见明确以负一层命名的独立梁板图。仅据现有文件不判无设计或不适用"
+        ]
+      },
+      "generation_status": "NOT_RUN_BY_INPUT_LINE",
+      "models": [],
+      "review_status": "ENGINEER_REVIEW_SEPARATE"
+    },
+    {
+      "unit_id": "L01",
+      "building_id": "B01",
+      "building_name": "1#楼",
+      "unit_name": "L01",
+      "input_state": "READY_WITH_KNOWN_GAPS",
+      "architecture": {
+        "families": [
+          "ARCH-PLAN-L01",
+          "ARCH-ELEVATION-SECTION"
+        ],
+        "primary_source_ids": [
+          "ARCH-ROOT",
+          "ARCH-NOTES-FULL"
+        ],
+        "additional_source_ids": [],
+        "source_scope": "PRIMARY_TITLE_SEEN",
+        "gaps": [
+          "天正私有几何/字段部分未恢复；原文与排版/模型参数分开"
+        ]
+      },
+      "structure": {
+        "families": [
+          "STRUCT-PLAN-L01",
+          "STRUCT-VERTICAL-BASE-L01",
+          "STRUCT-VERTICAL-L01-L04",
+          "STRUCT-STAIRS"
+        ],
+        "primary_source_ids": [
+          "STRUCT-ROOT",
+          "STRUCT-T3",
+          "STRUCT-NOTES-ROOT"
+        ],
+        "source_scope": "PRIMARY_TITLE_SEEN",
+        "gaps": [
+          "结构原版与T3语义等价未完全核定；按冻结程序处理，不新增人工采用值"
+        ]
+      },
+      "generation_status": "NOT_RUN_BY_INPUT_LINE",
+      "models": [],
+      "review_status": "ENGINEER_REVIEW_SEPARATE"
+    },
+    {
+      "unit_id": "L02",
+      "building_id": "B01",
+      "building_name": "1#楼",
+      "unit_name": "L02",
+      "input_state": "READY_WITH_KNOWN_GAPS",
+      "architecture": {
+        "families": [
+          "ARCH-PLAN-SHARED-L02-L04",
+          "ARCH-ELEVATION-SECTION"
+        ],
+        "primary_source_ids": [
+          "ARCH-ROOT",
+          "ARCH-NOTES-FULL"
+        ],
+        "additional_source_ids": [],
+        "source_scope": "PRIMARY_TITLE_SEEN",
+        "gaps": [
+          "天正私有几何/字段部分未恢复；原文与排版/模型参数分开",
+          "二至四层共用建筑平面，按层实例与共图图族分别计数"
+        ]
+      },
+      "structure": {
+        "families": [
+          "STRUCT-PLAN-L02",
+          "STRUCT-VERTICAL-L01-L04",
+          "STRUCT-STAIRS"
+        ],
+        "primary_source_ids": [
+          "STRUCT-ROOT",
+          "STRUCT-T3",
+          "STRUCT-NOTES-ROOT"
+        ],
+        "source_scope": "PRIMARY_TITLE_SEEN",
+        "gaps": [
+          "结构原版与T3语义等价未完全核定；按冻结程序处理，不新增人工采用值",
+          "三、四层共用梁板图；二层另图，层号不得混用"
+        ]
+      },
+      "generation_status": "NOT_RUN_BY_INPUT_LINE",
+      "models": [],
+      "review_status": "ENGINEER_REVIEW_SEPARATE"
+    },
+    {
+      "unit_id": "L03",
+      "building_id": "B01",
+      "building_name": "1#楼",
+      "unit_name": "L03",
+      "input_state": "READY_WITH_KNOWN_GAPS",
+      "architecture": {
+        "families": [
+          "ARCH-PLAN-SHARED-L02-L04",
+          "ARCH-ELEVATION-SECTION"
+        ],
+        "primary_source_ids": [
+          "ARCH-ROOT",
+          "ARCH-NOTES-FULL"
+        ],
+        "additional_source_ids": [],
+        "source_scope": "PRIMARY_TITLE_SEEN",
+        "gaps": [
+          "天正私有几何/字段部分未恢复；原文与排版/模型参数分开",
+          "二至四层共用建筑平面，按层实例与共图图族分别计数"
+        ]
+      },
+      "structure": {
+        "families": [
+          "STRUCT-PLAN-SHARED-L03-L04",
+          "STRUCT-VERTICAL-L01-L04",
+          "STRUCT-STAIRS"
+        ],
+        "primary_source_ids": [
+          "STRUCT-ROOT",
+          "STRUCT-T3",
+          "STRUCT-NOTES-ROOT"
+        ],
+        "source_scope": "PRIMARY_TITLE_SEEN",
+        "gaps": [
+          "结构原版与T3语义等价未完全核定；按冻结程序处理，不新增人工采用值",
+          "三、四层共用梁板图；二层另图，层号不得混用"
+        ]
+      },
+      "generation_status": "NOT_RUN_BY_INPUT_LINE",
+      "models": [],
+      "review_status": "ENGINEER_REVIEW_SEPARATE"
+    },
+    {
+      "unit_id": "L04",
+      "building_id": "B01",
+      "building_name": "1#楼",
+      "unit_name": "L04",
+      "input_state": "READY_WITH_KNOWN_GAPS",
+      "architecture": {
+        "families": [
+          "ARCH-PLAN-SHARED-L02-L04",
+          "ARCH-ELEVATION-SECTION"
+        ],
+        "primary_source_ids": [
+          "ARCH-ROOT",
+          "ARCH-NOTES-FULL"
+        ],
+        "additional_source_ids": [],
+        "source_scope": "PRIMARY_TITLE_SEEN",
+        "gaps": [
+          "天正私有几何/字段部分未恢复；原文与排版/模型参数分开",
+          "二至四层共用建筑平面，按层实例与共图图族分别计数"
+        ]
+      },
+      "structure": {
+        "families": [
+          "STRUCT-PLAN-SHARED-L03-L04",
+          "STRUCT-VERTICAL-L01-L04",
+          "STRUCT-VERTICAL-L04-L05",
+          "STRUCT-STAIRS"
+        ],
+        "primary_source_ids": [
+          "STRUCT-ROOT",
+          "STRUCT-T3",
+          "STRUCT-NOTES-ROOT"
+        ],
+        "source_scope": "PRIMARY_TITLE_SEEN",
+        "gaps": [
+          "结构原版与T3语义等价未完全核定；按冻结程序处理，不新增人工采用值",
+          "三、四层共用梁板图；二层另图，层号不得混用"
+        ]
+      },
+      "generation_status": "NOT_RUN_BY_INPUT_LINE",
+      "models": [],
+      "review_status": "ENGINEER_REVIEW_SEPARATE"
+    },
+    {
+      "unit_id": "L05",
+      "building_id": "B01",
+      "building_name": "1#楼",
+      "unit_name": "L05",
+      "input_state": "READY_WITH_KNOWN_GAPS",
+      "architecture": {
+        "families": [
+          "ARCH-PLAN-L05",
+          "ARCH-ELEVATION-SECTION"
+        ],
+        "primary_source_ids": [
+          "ARCH-ROOT",
+          "ARCH-NOTES-FULL"
+        ],
+        "additional_source_ids": [],
+        "source_scope": "PRIMARY_TITLE_SEEN",
+        "gaps": [
+          "天正私有几何/字段部分未恢复；原文与排版/模型参数分开"
+        ]
+      },
+      "structure": {
+        "families": [
+          "STRUCT-PLAN-L05",
+          "STRUCT-VERTICAL-L04-L05",
+          "STRUCT-VERTICAL-L05-RF",
+          "STRUCT-STAIRS"
+        ],
+        "primary_source_ids": [
+          "STRUCT-ROOT",
+          "STRUCT-T3",
+          "STRUCT-NOTES-ROOT"
+        ],
+        "source_scope": "PRIMARY_TITLE_SEEN",
+        "gaps": [
+          "结构原版与T3语义等价未完全核定；按冻结程序处理，不新增人工采用值"
+        ]
+      },
+      "generation_status": "NOT_RUN_BY_INPUT_LINE",
+      "models": [],
+      "review_status": "ENGINEER_REVIEW_SEPARATE"
+    },
+    {
+      "unit_id": "RF",
+      "building_id": "B01",
+      "building_name": "1#楼",
+      "unit_name": "屋面",
+      "input_state": "READY_WITH_KNOWN_GAPS",
+      "architecture": {
+        "families": [
+          "ARCH-PLAN-ROOF",
+          "ARCH-ROOF-PV",
+          "ARCH-ELEVATION-SECTION"
+        ],
+        "primary_source_ids": [
+          "ARCH-ROOT",
+          "ARCH-NOTES-FULL"
+        ],
+        "additional_source_ids": [],
+        "source_scope": "PRIMARY_TITLE_SEEN",
+        "gaps": [
+          "天正私有几何/字段部分未恢复；原文与排版/模型参数分开",
+          "屋面/楼梯终端没有虚构更高层；已有程序若需下一层必须真实报告能力缺口"
+        ]
+      },
+      "structure": {
+        "families": [
+          "STRUCT-PLAN-ROOF",
+          "STRUCT-VERTICAL-L05-RF",
+          "STRUCT-STAIRS"
+        ],
+        "primary_source_ids": [
+          "STRUCT-ROOT",
+          "STRUCT-T3",
+          "STRUCT-NOTES-ROOT"
+        ],
+        "source_scope": "PRIMARY_TITLE_SEEN",
+        "gaps": [
+          "结构原版与T3语义等价未完全核定；按冻结程序处理，不新增人工采用值",
+          "屋面图存在不等于屋面模块可生成；末层越界必须保留失败"
+        ]
+      },
+      "generation_status": "NOT_RUN_BY_INPUT_LINE",
+      "models": [],
+      "review_status": "ENGINEER_REVIEW_SEPARATE"
+    }
+  ]
+}
